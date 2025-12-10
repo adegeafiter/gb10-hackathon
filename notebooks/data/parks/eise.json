@@ -1,0 +1,31 @@
+{
+  "generated_at": "2025-12-10T21:44:37.461032Z",
+  "park": {
+    "name": "Eisenhower National Historic Site",
+    "code": "eise",
+    "state": "PA",
+    "latLong": "lat:39.79577592, long:-77.26508101"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Reception Center Rehabilitation Project",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Eisenhower Reception Center is undergoing a rehabilitation construction project in 2025. This will not impact visitors' ability to tour the Eisenhower home. For more, click here."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:37.461041+00:00"
+}

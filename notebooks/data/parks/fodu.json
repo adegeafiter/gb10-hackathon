@@ -1,0 +1,24 @@
+{
+  "generated_at": "2025-12-10T21:44:43.343922Z",
+  "park": {
+    "name": "Fort Dupont Park",
+    "code": "fodu",
+    "state": "DC",
+    "latLong": "lat:38.87731289, long:-76.94955824"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:43.343930+00:00"
+}

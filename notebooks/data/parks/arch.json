@@ -1,0 +1,25 @@
+{
+  "generated_at": "2025-12-10T21:44:23.876499Z",
+  "park": {
+    "name": "Arches National Park",
+    "code": "arch",
+    "state": "UT",
+    "latLong": "lat:38.72261844, long:-109.5863666"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "webcam_error",
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:23.876508+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "generated_at": "2025-12-10T21:44:48.388230Z",
+  "park": {
+    "name": "First State National Historical Park",
+    "code": "frst",
+    "state": "DE,PA",
+    "latLong": "lat:39.83076929, long:-75.56353942"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:48.388237+00:00"
+}

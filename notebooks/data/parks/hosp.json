@@ -1,0 +1,31 @@
+{
+  "generated_at": "2025-12-10T21:44:55.622853Z",
+  "park": {
+    "name": "Hot Springs National Park",
+    "code": "hosp",
+    "state": "AR",
+    "latLong": "lat:34.52414366, long:-93.06332936"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Phone Lines Down",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The park's public phone for the Fordyce Visitor Center is unable to receive calls at this time. We apologize for the inconvenience and are actively working to solve the issue. To contact park staff with a question, please email the park via our contacts page https://www.nps.gov/h"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:55.622861+00:00"
+}

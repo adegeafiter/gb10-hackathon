@@ -1,0 +1,43 @@
+{
+  "generated_at": "2025-12-10T21:44:44.970193Z",
+  "park": {
+    "name": "Fort Necessity National Battlefield",
+    "code": "fone",
+    "state": "PA",
+    "latLong": "lat:39.81306048, long:-79.59033344"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Weather Notifications - Please call ahead if the weather is bad",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Winter weather in the Allegheny Mountains can cause delays in the park opening or closing, as roads and lots are cleared. Call 724-329-5802 for the latest information on park closures and delays. Just because the weather is nice where you are, doesn't mean it will remain so on th"
+    },
+    {
+      "title": "Seasonal Closures",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Jumonville Glen, Mount Washington Tavern and the Picnic Area have closed for the season. They will reopen on May 1, 2026!"
+    },
+    {
+      "title": "CCC Camp Picnic Pavilions Closed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The pavilions in the CCC Camp Picnic Area are closed for the immediate future for restoration work."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:44.970201+00:00"
+}

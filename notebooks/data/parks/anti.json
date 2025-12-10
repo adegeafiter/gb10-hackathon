@@ -1,0 +1,37 @@
+{
+  "generated_at": "2025-12-10T21:44:22.967411Z",
+  "park": {
+    "name": "Antietam National Battlefield",
+    "code": "anti",
+    "state": "MD",
+    "latLong": "lat:39.46763452, long:-77.73828017"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Sherrick Farm Trail Detour",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "There is a detour on the trail due to downed trees. Our staff is working diligently to remove these from the trail."
+    },
+    {
+      "title": "Artifacts Removed From Museum",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Due to leaks and humidity issues, most of the historic artifacts have been taken off exhibit to protect them until these issues have been resolved. Exhibit area is still open including text panels, maps, and hands-on-exhibits."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:22.967419+00:00"
+}

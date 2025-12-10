@@ -1,0 +1,31 @@
+{
+  "generated_at": "2025-12-10T21:44:43.103165Z",
+  "park": {
+    "name": "Fort Donelson National Battlefield",
+    "code": "fodo",
+    "state": "KY,TN",
+    "latLong": "lat:36.49019078, long:-87.92445695"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Hours",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Visitor Access to Fort Donelson NB Park Lands: Pedestrian Access is from sunrise to sunset. Automobile Access to Fort Donelson NB Park Roads 8:00 AM \u2013 4:30 PM daily. The National Cemetery is open until 5:00 PM daily."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:43.103172+00:00"
+}

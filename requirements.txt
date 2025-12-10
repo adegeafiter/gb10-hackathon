@@ -6,3 +6,4 @@ opencv-python
 streamlit
 ultralytics
 requests
+beautifulsoup4

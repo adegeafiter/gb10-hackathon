@@ -1,0 +1,37 @@
+{
+  "generated_at": "2025-12-10T21:44:17.545119Z",
+  "park": {
+    "name": "Adams National Historical Park",
+    "code": "adam",
+    "state": "MA",
+    "latLong": "lat:42.2553961, long:-71.01160356"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Historic Homes Closed for Season",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The historic homes are closed for the winter season and are expected to open late spring/early summer. Park grounds are open daily sunrise to sunset. The Visitor Center is open 11:00 am to 4:00 pm Mondays through Fridays. The Visitor Center is closed Saturdays and Sundays. The Vi"
+    },
+    {
+      "title": "Intermittent Visitor Center Phone Issues",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The phone system at the Adams National Historical Park Visitor Center is currently experiencing intermittent audio issues."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:17.545141+00:00"
+}

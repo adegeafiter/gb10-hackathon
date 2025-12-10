@@ -1,0 +1,49 @@
+{
+  "generated_at": "2025-12-10T21:44:23.476025Z",
+  "park": {
+    "name": "Apostle Islands National Lakeshore",
+    "code": "apis",
+    "state": "WI",
+    "latLong": "lat:46.96240467, long:-90.66045665"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.5
+  },
+  "top_alerts": [
+    {
+      "title": "Ongoing Closure Notices",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Devils Island dock and campsites, West Bay Club on Sand Island, and the trail on Stockton Island between Presque Isle Bay and Quarry Bay are closed. These closures affect only a small portion of the Lakeshore. Enjoy your visit."
+    },
+    {
+      "title": "Bear Alert",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Black bears inhabit many of the Apostle Islands. Follow safety guidelines: store food and scented items properly, hike in groups, stay attentive, and make noises if you encounter a bear in a visitor area."
+    },
+    {
+      "title": "Meyers Beach Parking Fees: Digital Payments Only",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "All parking fees at Meyers Beach must be paid online through pay.gov. Look for on-site signage with QR codes directing to the payment form. Cash will not be accepted on-site. This change follows the March 25, 2025 Executive Order on modernizing payments."
+    },
+    {
+      "title": "Private Inholdings: Sand & Rocky Islands",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "There are privately occupied residences and docks on the southeast corner of Sand Island, as well as just north of Group Site A on Rocky Island. These areas are closed to the public. Please respect their privacy and do not trespass in these locations."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:23.476032+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "generated_at": "2025-12-10T21:44:23.919828Z",
+  "park": {
+    "name": "Aztec Ruins National Monument",
+    "code": "azru",
+    "state": "NM",
+    "latLong": "lat:36.83682216, long:-107.9999245"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Pet Policy",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Pets are not allowed inside the visitor center at Aztec Ruins, nor are they allowed on the trail through the Aztec West Great House. Pets are welcome in the parking lot, the picnic area, and along the Old Spanish Trail. Service animals are the exception."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:23.919835+00:00"
+}

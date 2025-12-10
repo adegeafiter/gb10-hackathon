@@ -1,0 +1,37 @@
+{
+  "generated_at": "2025-12-10T21:44:37.074679Z",
+  "park": {
+    "name": "Death Valley National Park",
+    "code": "deva",
+    "state": "CA,NV",
+    "latLong": "lat:36.48753731, long:-117.134395"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Many roads closed due to flooding on 11/18/2025",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Several park roads closed after a storm on 11/15 and additional rain on 11/18 produced more flooding. Some open roads may have standing water, minor debris, and road equipment. Drive with caution. Click \"more\" and scroll down for detailed information on road and campground closur"
+    },
+    {
+      "title": "Gas Pumps at Panamint Springs Resort are Closed at Night",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Gasoline is available at Panamint Springs Resort from 7am-9:30pm, daily. Gas is available at Furnace Creek and Stovepipe Wells 24hrs."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:37.074691+00:00"
+}

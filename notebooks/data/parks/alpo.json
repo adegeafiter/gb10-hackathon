@@ -1,0 +1,24 @@
+{
+  "generated_at": "2025-12-10T21:44:20.327876Z",
+  "park": {
+    "name": "Allegheny Portage Railroad National Historic Site",
+    "code": "alpo",
+    "state": "PA",
+    "latLong": "lat:40.42977467, long:-78.57431622"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:20.327888+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "generated_at": "2025-12-10T21:44:40.763899Z",
+  "park": {
+    "name": "Florissant Fossil Beds National Monument",
+    "code": "flfo",
+    "state": "CO",
+    "latLong": "lat:38.91260586, long:-105.2803396"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Visitor Center Hours",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Visitor Center is currently open five days a week, Wednesday to Sunday, from 9:00 AM to 4:00 PM. See Operating Hours and Seasons for more information."
+    },
+    {
+      "title": "Florissant Fossil Beds has moved to cashless fee collection",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Entrance fees and pass purchases must be made with a credit/debit card or payment app on a mobile device. Electronic payment reduces transaction times, saves money, and improves accountability."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:40.763910+00:00"
+}

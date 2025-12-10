@@ -1,0 +1,24 @@
+{
+  "generated_at": "2025-12-10T21:44:41.029192Z",
+  "park": {
+    "name": "Flight 93 National Memorial",
+    "code": "flni",
+    "state": "PA",
+    "latLong": "lat:40.06061476, long:-78.89456905"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:41.029200+00:00"
+}

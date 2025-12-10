@@ -1,0 +1,49 @@
+{
+  "generated_at": "2025-12-10T21:44:26.193546Z",
+  "park": {
+    "name": "Bent's Old Fort National Historic Site",
+    "code": "beol",
+    "state": "CO",
+    "latLong": "lat:38.03977546, long:-103.4266499"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.5
+  },
+  "top_alerts": [
+    {
+      "title": "Capacity Restrictions at the Reconstructed Fort",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "The design of the reconstructed fort fails to meet accessibility, fire, and life-safety requirements of 1976. A lack of code compliant components such as emergency lighting, illuminated exit signage, panic hardware on doors, and outwardly swinging exit doors results in a limitati"
+    },
+    {
+      "title": "Plaza Access to Reconstructed Fort",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Entry into the reconstructed fort is limited to the central plaza on scheduled days. For your safety respect all closures and restrictions. Guided tours provide access into additional areas."
+    },
+    {
+      "title": "Guided Tours at the Reconstructed Fort",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Regularly scheduled guided tours provide access into furnished rooms and explore the fort\u2019s role in Westward Expansion and the reconstruction of the fort in 1976."
+    },
+    {
+      "title": "A Short Walk is Required to Reach the Fort",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "A 1/4 mile (1,275 feet) walk on a paved trail from the parking area is required to reach the gate of the fort. At the end of your visit, you'll return to your vehicle along the same path."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:26.193551+00:00"
+}

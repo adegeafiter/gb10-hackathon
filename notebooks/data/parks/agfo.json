@@ -1,0 +1,37 @@
+{
+  "generated_at": "2025-12-10T21:44:17.986480Z",
+  "park": {
+    "name": "Agate Fossil Beds National Monument",
+    "code": "agfo",
+    "state": "NE",
+    "latLong": "lat:42.42170419, long:-103.753886"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "No Fuel Services",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Fuel up before visiting! Agate Fossil Beds National Monument is 30-50 miles from the nearest service stations."
+    },
+    {
+      "title": "Limited Cell Phone Coverage",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Cell phone voice and data coverage is very limited in the park and surrounding area. Free visitor WiFi is available in the visitor center."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:17.986487+00:00"
+}

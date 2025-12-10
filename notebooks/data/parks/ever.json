@@ -1,0 +1,55 @@
+{
+  "generated_at": "2025-12-10T21:44:40.194332Z",
+  "park": {
+    "name": "Everglades National Park",
+    "code": "ever",
+    "state": "FL",
+    "latLong": "lat:25.37294225, long:-80.88200301"
+  },
+  "stats": {
+    "total_alerts": 7,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.7142857142857142
+  },
+  "top_alerts": [
+    {
+      "title": "Pa-Hay-Okee Overlook Trail closed for construction until January 2026",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Pa-Hay-Okee boardwalk trail, tower and parking lot will be closed for a replacement project until January 2026. This is to replace aging boardwalk and tower. The road remains open as a turnaround."
+    },
+    {
+      "title": "Click on \"view all alerts\" below for important details on accessing the park",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Construction on Tamiami Trail may cause minor delays. If you have a scheduled tour, please plan accordingly. View all alerts for more updates on current conditions in the park."
+    },
+    {
+      "title": "Roadwork may cause delays on US 41/Tamiami Trail",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Current roadwork is ongoing along the park's northern boundary on US Highway 41/Tamiami Trail to raise the road for Everglades Restoration benefits. Drivers may experience up to 15-minute delays and should watch for personnel, equipment and slow downs."
+    },
+    {
+      "title": "Fish cleaning station at Flamingo is temporarily closed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The fish cleaning station at the Flamingo marina is closed from Dec. 1 for a few weeks, while we await a new part for the grinder."
+    },
+    {
+      "title": "Gulf Coast canoe/kayak launch",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Alternate launch sites for backcountry access include the Rod & Gun Club, Outdoor Resorts of Chokoloskee, and Chokoloskee Island Park and Marina. Fees at these sites vary. For more information on tours and local conditions, call (786) 758-0635."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:40.194346+00:00"
+}

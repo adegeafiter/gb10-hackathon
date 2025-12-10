@@ -1,0 +1,49 @@
+{
+  "generated_at": "2025-12-10T21:44:59.483602Z",
+  "park": {
+    "name": "Katahdin Woods and Waters National Monument",
+    "code": "kaww",
+    "state": "ME",
+    "latLong": "lat:45.9567565918, long:-68.7122879028"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 4,
+    "road_closures": 4,
+    "avg_alert_severity": 2.5
+  },
+  "top_alerts": [
+    {
+      "title": "Loop Road and North Entrance Seasonal Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Loop Road and North Entrance are closed to motorized vehicles until May 2026. These areas are accessible by foot, bike, ski, and snowshoe. Restrooms and campsites are accessible but not maintained in the off-season. Learn more about winter recreation and seasonal closures bel"
+    },
+    {
+      "title": "Katahdin Overlook Construction Closure",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Katahdin Overlook is currently closed for construction. Visitors are not permitted in the overlook area due to construction hazards. All other locations on the Loop Road are accessible by motor vehicles seasonally and by foot year round."
+    },
+    {
+      "title": "Increased Logging Activity",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Logging trucks and other large machinery will be active on portions of Swift Brook and Roberts Road for an undetermined amount of time. Please use caution when driving. Always pull over for logging trucks and only continue driving when it is deemed safe."
+    },
+    {
+      "title": "Hunting Season Begins August 23rd",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Hunting season is upon us! Please stay alert and be mindful of the rights of lawful hunters. Hunting is permitted only East of the East Branch of the Penobscot River, but it is advised to wear high visibility clothing on all monument land."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-10T21:44:59.483614+00:00"
+}
