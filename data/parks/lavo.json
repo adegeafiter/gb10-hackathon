@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T19:11:40.924382Z",
+  "park": {
+    "name": "Lassen Volcanic National Park",
+    "code": "lavo",
+    "state": "CA",
+    "latLong": "lat:40.49354575, long:-121.4075993"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 10,
+    "road_closures": 10,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Lassen National Park Highway Closed for Winter",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The main park road (Hwy 89) is closed at Kohm Yah-mah-nee Visitor Center (southwest entrance) and Devastated Area (northwest entrance) for the snow season. Please use caution if driving to the park and check weather forecasts."
+    },
+    {
+      "title": "Roads to Butte Lake, Juniper Lake, and Warner Valley May Be Impassible",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Road access to the Butte Lake, Juniper Lake, and Warner Valley areas of the park may be impassible due to snow and mud. Check local weather forecasts before recreating; be prepared for wet, muddy, or snowy conditions."
+    },
+    {
+      "title": "Lasting Effects from 2021 Dixie Fire",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Some facilities, infrastructure, and areas remain closed; please adhere to all closure signs. In re-opened areas, hazards like fallen trees, loose/falling rock, undefined trails, and hidden stump holes exist. Click more to learn about burned area safety."
+    },
+    {
+      "title": "Visitor Phone Line Intermittent",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "You may experience problems reaching park staff via the main visitor phone line which functions intermittently. You may email the park at lavo_information@nps.gov with general park questions."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 10.0,
+    "conditions": "Sunny",
+    "wind": "3 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:40.924391+00:00"
+}

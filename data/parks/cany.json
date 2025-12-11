@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T19:11:27.511185Z",
+  "park": {
+    "name": "Canyonlands National Park",
+    "code": "cany",
+    "state": "UT",
+    "latLong": "lat:38.24555783, long:-109.8801624"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.3333333333333335
+  },
+  "top_alerts": [
+    {
+      "title": "Green River Overlook Closing for Construction December 15-19",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "New vault toilets will be installed at Green River Overlook during the week of December 15\u201319. The overlook will be closed to all vehicles, bicycles, and pedestrians during construction. The nearby campground will remain open. Buses should not turn down the overlook road at all, "
+    },
+    {
+      "title": "Shafer Trail 4WD Recommended",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Icy conditions are present on the Shafer switchbacks. Reduced traction. Caution is advised."
+    },
+    {
+      "title": "Difficult Conditions Complicate Cataract Canyon Takeouts",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Hite Ramp is closed. The North Wash take-out is a primitive, unimproved dirt take-out. You will not be able to back a trailer down the dirt slope. Recent washouts have further deteriorated conditions."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 13.88888888888889,
+    "conditions": "Sunny",
+    "wind": "0 mph",
+    "wind_direction": "",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:27.511196+00:00"
+}

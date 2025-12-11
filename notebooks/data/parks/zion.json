@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T14:28:33.865522Z",
+  "park": {
+    "name": "Zion National Park",
+    "code": "zion",
+    "state": "UT",
+    "latLong": "lat:37.29839254, long:-113.0265138"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.25
+  },
+  "top_alerts": [
+    {
+      "title": "Toxic Cyanobacteria in the Virgin River and the streams of Zion National Park",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Do not submerge your head in or filter drinking water from still or moving water."
+    },
+    {
+      "title": "Fire Restrictions Are In Effect Throughout Zion National Park",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Fire Restrictions are in effect throughout Zion National Park."
+    },
+    {
+      "title": "Angels Landing Pilot Permit Program",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Everyone who hikes Angels Landing needs to have a permit. Learn why you need a permit and how to get one. This requirement does not affect entering the park or riding the park shuttle (when it is running)."
+    },
+    {
+      "title": "Please park legally and responsibly in Zion National Park and the Town of Springdale",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Zion has limited parking space. Park only in designated stalls. Vehicles parked outside of designated stalls are subject to citation and may be towed. Once all designated parking stalls in Zion are full, visitors should park in Springdale."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 16.11111111111111,
+    "conditions": "Sunny",
+    "wind": "6 mph",
+    "wind_direction": "NNE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:33.865532+00:00"
+}

@@ -1,40 +1,39 @@
 # National Parks Situational Context
 
-## Arlington House, The Robert E. Lee Memorial (ARHO)
-_Data fetched at: 2025-12-10T21:44:23.886472Z_
+## Black Canyon Of The Gunnison National Park (BLCA)
+_Data fetched at: 2025-12-11T13:59:48.775097Z_
 
-- State: VA
-- Location: lat:38.8822021484, long:-77.0734786987
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
+- State: CO
+- Location: lat:38.57779869, long:-107.7242756
+- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: low_activity
 - Weather: 2°C, snow
+
+Top alerts:
+- **Winter Closures** (Park Closure, severity 3): The following areas are closed for the winter season: [1] South Rim Road beyond the visitor center. [2] All North Rim facilities and vehicle access. North Rim Road is closed to vehicles and gated at the park boundary. [3] East Portal Road--the road and its closure are managed by ...
+- **Long-term Closures Due to Wildfires** (Park Closure, severity 3): Due to the effects of the 2025 South Rim Fire, the following are closed until further notice: South Rim Campground, East Portal Campground, and Rim Rock Trail from South Rim Campground to Tomichi Point....
+- **No Water Available in Park** (Information, severity 1): Water systems throughout the park have been shut off for the winter season, October to April. Please plan ahead and bring your own drinking water....
+- **Cashless Operations** (Information, severity 1): Black Canyon's operations are now cashless. South Rim Campground is by reservation only via Recreation.gov. East Portal & North Rim campgrounds accept payment for first-come first-served sites ONLY using Scan & Pay through Recreation.gov's mobile app....
 
 ---
 
-## Fort Foote Park (FOFO)
-_Data fetched at: 2025-12-10T21:44:43.563398Z_
+## Great Sand Dunes National Park & Preserve (GRSA)
+_Data fetched at: 2025-12-11T14:00:17.882617Z_
 
-- State: MD
-- Location: lat:38.76901785, long:-77.02812387
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
+- State: CO
+- Location: lat:37.79256812, long:-105.5919572
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.0
+- Webcam tags: low_activity
 - Weather: 2°C, snow
 
----
-
-## Alaska Public Lands (ANCH)
-_Data fetched at: 2025-12-10T21:44:21.089921Z_
-
-- State: AK
-- Location: lat:61.2188, long:-149.894536
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
+Top alerts:
+- **Medano Pass Winter Season Closures in Effect** (Information, severity 1): The Medano Pass Primitive Road is closed to through traffic for the winter season....
+- **Piñon Flats Campground, sites can be reserved 3 months in advance for 2026** (Information, severity 1): Due to the need for improvements in Piñon Flats Campground, sites can be reserved 3 months in advance beginning in 2026....
 
 ---
 
 ## Kobuk Valley National Park (KOVA)
-_Data fetched at: 2025-12-10T21:45:00.957175Z_
+_Data fetched at: 2025-12-11T14:00:24.199938Z_
 
 - State: AK
 - Location: lat:67.35631336, long:-159.2002293
@@ -45,7 +44,7 @@ _Data fetched at: 2025-12-10T21:45:00.957175Z_
 ---
 
 ## Acadia National Park (ACAD)
-_Data fetched at: 2025-12-10T21:44:18.233450Z_
+_Data fetched at: 2025-12-11T13:59:49.002688Z_
 
 - State: ME
 - Location: lat:44.409286, long:-68.247501
@@ -55,118 +54,92 @@ _Data fetched at: 2025-12-10T21:44:18.233450Z_
 
 ---
 
-## Fort Monroe National Monument (FOMR)
-_Data fetched at: 2025-12-10T21:44:44.838321Z_
+## Grand Teton National Park (GRTE)
+_Data fetched at: 2025-12-11T14:00:16.024705Z_
 
-- State: VA
-- Location: lat:37.01733343, long:-76.30103195
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Road Closure and Fishing Pier Impact** (Park Closure, severity 3): The Engineer Wharf, one of two fishing piers at Fort Monroe is temporarily closed. The Finger Pier remains open. Also closed is the section of Fenwick Road between Ingalls and the East Gate of the fort. Detour signs will aid travelers around the closure....
-- **Reminder: Look Before Parking** (Information, severity 1): Visitors are reminded to park in marked parking spaces. Parking in the grass or other alternative areas is unauthorized. Please help us #KeepFortMonroeBeautiful....
-
----
-
-## Abraham Lincoln Birthplace National Historical Park (ABLI)
-_Data fetched at: 2025-12-10T21:44:17.985178Z_
-
-- State: KY
-- Location: lat:37.5858662, long:-85.67330523
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Alagnak Wild River (ALAG)
-_Data fetched at: 2025-12-10T21:44:17.985889Z_
-
-- State: AK
-- Location: lat:59.05180188, long:-156.112002
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Alibates Flint Quarries National Monument (ALFL)
-_Data fetched at: 2025-12-10T21:44:17.885021Z_
-
-- State: TX
-- Location: lat:35.5819662, long:-101.6717008
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Knife River Indian Villages National Historic Site (KNRI)
-_Data fetched at: 2025-12-10T21:45:00.292930Z_
-
-- State: ND
-- Location: lat:47.3540219, long:-101.3860533
+- State: WY
+- Location: lat:43.81853565, long:-110.7054666
 - Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Winter Seasonal Road Closures** (Information, severity 1): Portions of the Teton Park Road (Taggart Lake TH to Signal Mt.), Moose-Wilson Road (Granite Canyon TH to Death Canyon Road), and other roads are closed to vehicles. Check the Grand Teton Roads page for the latest seasonal and weather related closures. When free of snow, Teton Par...
+
+---
+
+## Great Smoky Mountains National Park (GRSM)
+_Data fetched at: 2025-12-11T14:00:19.093741Z_
+
+- State: NC,TN
+- Location: lat:35.60116374, long:-83.50818326
+- Alerts: 6, Road events: 23, Road closures: 23, Avg alert severity: 2.6666666666666665
+- Webcam tags: low_activity, webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **Highway 441/Newfound Gap Road is closed.** (Park Closure, severity 3): US 441/Newfound Gap Road between Gatlinburg, TN and Cherokee, NC is closed due to weather conditions....
+- **Seasonal road closures** (Park Closure, severity 3): The following roads are closed for the season: Kuwohi Road, Roaring Fork Motor Nature Trail, Little Greenbrier Road, Heintooga Ridge Road, Parson Branch Road, and Rich Mountain Road....
+- **Park Headquarters Road closed** (Park Closure, severity 3): Park Headquarters Road is closed due to rehabilitation work on the Sugarlands water and wastewater systems. The Gatlinburg Trail is partially open. Visitors can access this trail from the Gatlinburg trailhead....
+- **Straight Fork and the one-way section of Balsam Mountain Road closed.** (Park Closure, severity 3): Straight Fork and the one-way section of Balsam Mountain Road (Heintooga Round-Bottom Road) are closed....
+- **Old NC 284 is closed from Cataloochee Creek to Cataloochee Valley** (Park Closure, severity 3): Old NC 284 is open from Big Creek to Cataloochee creek, however there is no access to Cataloochee Valley via Old NC 284 due to road damage. Visitors may access Cataloochee Valley via Old Cataloochee Turnpike....
+
+---
+
+## Isle Royale National Park (ISRO)
+_Data fetched at: 2025-12-11T14:00:31.522103Z_
+
+- State: MI
+- Location: lat:48.01145819, long:-88.82780657
+- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.6666666666666665
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Visitor Centers are Closed for the Season** (Park Closure, severity 3): All park visitor centers have closed for the season. This includes the Houghton, Rock Harbor, & Windigo/Ozaagaateng Visitor Centers....
+- **Isle Royale National Park to Reopen April 16, 2026** (Park Closure, severity 3): From November 1 - April 15 annually, Isle Royale and its surrounding islands are closed to all visitors. Lake Superior waters are open to navigation. All islands reopen April 16. Call (906) 482-0984 to discuss trip planning, obtain permits, or pay fees....
+- **New Food Storage Guidelines to Reduce Human - Wildlife Interactions** (Caution, severity 2): In response to wolves accessing human food and garbage in and around Rock Harbor and campgrounds located on the east end of the island, new food storage guidelines to ensure the safety of visitors and wildlife are in effect....
+
+---
+
+## Olympic National Park (OLYM)
+_Data fetched at: 2025-12-11T14:00:25.836560Z_
+
+- State: WA
+- Location: lat:47.80392754, long:-123.6663848
+- Alerts: 6, Road events: 0, Road closures: 0, Avg alert severity: 1.8333333333333333
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Hoh Rain Forest Closed 12/10/25** (Danger, severity 3): The Hoh Rain Forest area is closed due to localized flooding on the roadway. This alert will be updated as conditions change....
+- **North Shore Road Closed 12/10/25** (Danger, severity 3): North Shore Road is closed at mile marker 8 due to localized flooding. This alert will be updated as conditions change....
+- **Hurricane Ridge Road Status 12/8 - 12/11 - Closed** (Caution, severity 2): Hurricane Ridge Road is closed Monday, December 8 through Thursday, December 11, 2025....
+- **Staircase and Surrounding Wilderness Areas Closed due to Bear Gulch Fire** (Information, severity 1): For a full list of closed trails and campsites, visit our Fire Conditions and Updates page. For fire news releases and maps, visit the Bear Gulch Fire InciWeb page....
+- **South Shore Quinault Road Closed Outside of Park Boundary** (Information, severity 1): South Shore Road – which is maintained by Jefferson County – is closed due to a major wash-out. For more information, visit the Jefferson County website....
+
+---
+
+## North Cascades National Park (NOCA)
+_Data fetched at: 2025-12-11T14:00:24.866214Z_
+
+- State: WA
+- Location: lat:48.71171756, long:-121.2069423
+- Alerts: 7, Road events: 0, Road closures: 0, Avg alert severity: 2.5714285714285716
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Closure: Portion of the Awatixa Trail** (Information, severity 1): The river bank section of trail below the Sakakawea Village and continuing upriver to the parking access with is currently closed due to ongoing erosion and project work....
-
----
-
-## Agate Fossil Beds National Monument (AGFO)
-_Data fetched at: 2025-12-10T21:44:17.986480Z_
-
-- State: NE
-- Location: lat:42.42170419, long:-103.753886
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **No Fuel Services** (Information, severity 1): Fuel up before visiting! Agate Fossil Beds National Monument is 30-50 miles from the nearest service stations....
-- **Limited Cell Phone Coverage** (Information, severity 1): Cell phone voice and data coverage is very limited in the park and surrounding area. Free visitor WiFi is available in the visitor center....
-
----
-
-## Fort Union Trading Post National Historic Site (FOUS)
-_Data fetched at: 2025-12-10T21:44:47.069965Z_
-
-- State: MT,ND
-- Location: lat:48.00075828, long:-104.0375238
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## El Camino Real de los Tejas National Historic Trail (ELTE)
-_Data fetched at: 2025-12-10T21:44:39.105581Z_
-
-- State: TX,LA
-- Location: lat:30.0922964581, long:-97.3397666725
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## First State National Historical Park (FRST)
-_Data fetched at: 2025-12-10T21:44:48.388230Z_
-
-- State: DE,PA
-- Location: lat:39.83076929, long:-75.56353942
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
+- **Cascade River Road Winter Closure** (Park Closure, severity 3): Cascade River Road is closed to vehicles at milepost 21 (Johnson Cabin) two miles before the trailhead. Foot and bicycle traffic is permitted beyond the gate....
+- **State Route 20 Closed MP 134 for the Winter Season** (Park Closure, severity 3): State Route 20 is closed at MP 134 (Ross Dam Trailhead) for the winter season. For more information click the link to the WSDOT real time map....
+- **Hozomeen Gate Remains Closed** (Park Closure, severity 3): Until further notice, the gate at Hozomeen will remain closed; vehicle and foot traffic across the US/Canada border is prohibited. Visitors must enter through a designated port of entry....
+- **Fire Closures - Trail, Area, and Camp Closures** (Park Closure, severity 3): For closures due to fire activity visit the Fire Closures page, including trail, area, and camp closures for current and post fire conditions....
+- **Stehekin Flash Flood and Debris Flow Area** (Caution, severity 2): The Stehekin area is prone to flooding, which increases in a post-fire environment. Know before you go – visit the Post Fire Safety page for information on what to do in a flash flood and debris flow area...
 
 ---
 
 ## Lake Clark National Park & Preserve (LACL)
-_Data fetched at: 2025-12-10T21:45:01.135908Z_
+_Data fetched at: 2025-12-11T14:00:23.836709Z_
 
 - State: AK
 - Location: lat:60.57405857, long:-153.55535
@@ -179,145 +152,123 @@ Top alerts:
 
 ---
 
-## Arches National Park (ARCH)
-_Data fetched at: 2025-12-10T21:44:23.876499Z_
+## Saguaro National Park (SAGU)
+_Data fetched at: 2025-12-11T14:00:26.977273Z_
 
-- State: UT
-- Location: lat:38.72261844, long:-109.5863666
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: webcam_error, low_activity
-- Weather: 2°C, snow
-
----
-
-## Katahdin Woods and Waters National Monument (KAWW)
-_Data fetched at: 2025-12-10T21:44:59.483602Z_
-
-- State: ME
-- Location: lat:45.9567565918, long:-68.7122879028
-- Alerts: 4, Road events: 4, Road closures: 4, Avg alert severity: 2.5
+- State: AZ
+- Location: lat:32.20909636, long:-110.7574974
+- Alerts: 5, Road events: 0, Road closures: 0, Avg alert severity: 1.4
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Loop Road and North Entrance Seasonal Closures** (Park Closure, severity 3): The Loop Road and North Entrance are closed to motorized vehicles until May 2026. These areas are accessible by foot, bike, ski, and snowshoe. Restrooms and campsites are accessible but not maintained in the off-season. Learn more about winter recreation and seasonal closures bel...
-- **Katahdin Overlook Construction Closure** (Park Closure, severity 3): The Katahdin Overlook is currently closed for construction. Visitors are not permitted in the overlook area due to construction hazards. All other locations on the Loop Road are accessible by motor vehicles seasonally and by foot year round....
-- **Increased Logging Activity** (Caution, severity 2): Logging trucks and other large machinery will be active on portions of Swift Brook and Roberts Road for an undetermined amount of time. Please use caution when driving. Always pull over for logging trucks and only continue driving when it is deemed safe....
-- **Hunting Season Begins August 23rd** (Caution, severity 2): Hunting season is upon us! Please stay alert and be mindful of the rights of lawful hunters. Hunting is permitted only East of the East Branch of the Penobscot River, but it is advised to wear high visibility clothing on all monument land....
+- **Rabies potential in and around the park** (Caution, severity 2): Incidents of rabies are on the rise across Arizona. Beware of your surroundings & take caution when out with pets. Report unusual wildlife behavior to park staff. All pets must be on leash and on pet friendly trails while in the park....
+- **Mica View Trail work** (Caution, severity 2): Resurfacing of Mica View Trail has been postponed due to material delays. This project is a high priority & we will resume work as soon as we are able. The trail will remain open as we wait, though surfacing work has already begun. Proceed with caution....
+- **RV and trailer precautions: be aware of vehicle restrictions before visit.** (Information, severity 1): As the busy season ramps up, traffic will be denser and can result in delays and complications particularly for owners of longer vehicles. The Tucson Mountain District (west side) of the park can accommodate vehicles up to 28 ft in total length on the loop drive and has RV parkin...
+- **Vehicle Break-Ins** (Information, severity 1): Saguaro National Park is an urban park. Vehicle break-ins have occurred at trailheads around the park. Don't make yourself a target. Leave valuables at home, secure your vehicle, and report any suspicious activity....
+- **Rideshare services should be used with caution if visiting the Tucson Mountain District** (Information, severity 1): Rideshare services will drop visitors off at the park, but usually will not pick them back up. To avoid being stranded in the park, coordinate two-way trips before using rideshares to visit the West side. No major trails start at the visitor center....
 
 ---
 
-## Thomas Edison National Historical Park (EDIS)
-_Data fetched at: 2025-12-10T21:44:38.018512Z_
+## Wind Cave National Park (WICA)
+_Data fetched at: 2025-12-11T14:00:29.506407Z_
 
-- State: NJ
-- Location: lat:40.78549896, long:-74.23821139
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Bent's Old Fort National Historic Site (BEOL)
-_Data fetched at: 2025-12-10T21:44:26.193546Z_
-
-- State: CO
-- Location: lat:38.03977546, long:-103.4266499
-- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 1.5
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Capacity Restrictions at the Reconstructed Fort** (Caution, severity 2): The design of the reconstructed fort fails to meet accessibility, fire, and life-safety requirements of 1976. A lack of code compliant components such as emergency lighting, illuminated exit signage, panic hardware on doors, and outwardly swinging exit doors results in a limitati...
-- **Plaza Access to Reconstructed Fort** (Caution, severity 2): Entry into the reconstructed fort is limited to the central plaza on scheduled days. For your safety respect all closures and restrictions. Guided tours provide access into additional areas....
-- **Guided Tours at the Reconstructed Fort** (Information, severity 1): Regularly scheduled guided tours provide access into furnished rooms and explore the fort’s role in Westward Expansion and the reconstruction of the fort in 1976....
-- **A Short Walk is Required to Reach the Fort** (Information, severity 1): A 1/4 mile (1,275 feet) walk on a paved trail from the parking area is required to reach the gate of the fort. At the end of your visit, you'll return to your vehicle along the same path....
-
----
-
-## Flight 93 National Memorial (FLNI)
-_Data fetched at: 2025-12-10T21:44:41.029192Z_
-
-- State: PA
-- Location: lat:40.06061476, long:-78.89456905
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Appalachian National Scenic Trail (APPA)
-_Data fetched at: 2025-12-10T21:44:23.271264Z_
-
-- State: CT,GA,MA,MD,ME,NC,NH,NJ,NY,PA,TN,VA,VT,WV
-- Location: lat:40.41029575, long:-76.4337548
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.5
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **List of trail closures post-Hurricane Helene** (Park Closure, severity 3): Many closures remain on the Trail following Hurricane Helene's devastation. This will remain true for the foreseeable future. Visit the Appalachian Trail Conservancy (ATC) website for an up-to-date list of closures. OBSERVE ALL CLOSURES. Stay safe!...
-- **Black Bears Frequenting the McAfee Knob Area in Virginia** (Caution, severity 2): Human-habituated bears have been frequently spotted in the McAfee Knob Area. Allowing bears access to human food or garbage causes it to lose its fear of humans. Follow all food storage regulations, use provided food lockers and never feed a bear....
-
----
-
-## Anacostia Park (ANAC)
-_Data fetched at: 2025-12-10T21:44:21.080030Z_
-
-- State: DC
-- Location: lat:38.8782, long:-76.9703
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Eugene O'Neill National Historic Site (EUON)
-_Data fetched at: 2025-12-10T21:44:40.374184Z_
-
-- State: CA
-- Location: lat:37.82604456, long:-122.0271566
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Amache National Historic Site (AMCH)
-_Data fetched at: 2025-12-10T21:44:20.511678Z_
-
-- State: CO
-- Location: lat:38.04962, long:-102.32903
+- State: SD
+- Location: lat:43.58012365, long:-103.4394709
 - Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 1.3333333333333333
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Road Damage** (Caution, severity 2): Due to damage from heavy rains, some roads may require high clearance or 4x4 vehicles for passage. Please use caution when approaching and driving on roadways. Trailers over 30 feet not advised....
-- **No Visitor Center** (Information, severity 1): Currently, there is no visitor center for Amache National Historic Site. There is a museum in the town of Granada that is operated by Amache Preservation Society. Learn more at amache.org...
-- **Limited Cell Phone Coverage** (Information, severity 1): Cell phone voice and data coverage is very limited in the park and surrounding area....
+- **Tree Thinning Project Will Cause Short Delays Starting September 28, 2025** (Caution, severity 2): Expect one-way traffic with short delays along Highways 87 and 385 while contractors remove pine saplings to improve visibility and safety along roadways. A pilot car will lead vehicles through the project area. The project begins on Sunday, September 28, and continues until comp...
+- **Centennial Trailhead Parking** (Information, severity 1): Reminder: Overnight parking without a camping permit is prohibited. Permits are not issued specifically for parking. Shuttles are available in the Black Hills for through hikers on the Centennial Trail....
+- **Wind Cave moves to cashless fee collection** (Information, severity 1): Payments for cave tours, campground fees, as well as Interagency Passes at Wind Cave National Park, will be by credit/ debit cards or digital payments only. Cash and check payments will no longer be accepted....
 
 ---
 
-## Fort Davis National Historic Site (FODA)
-_Data fetched at: 2025-12-10T21:44:42.246751Z_
+## Haleakalā National Park (HALE)
+_Data fetched at: 2025-12-11T14:00:18.916936Z_
 
-- State: TX
-- Location: lat:30.59930381, long:-103.8961904
+- State: HI
+- Location: lat:20.70693015, long:-156.1591775
 - Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 1.5
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **No Water at Hosmer Campground** (Caution, severity 2): As of September 30, 2025, water at Hosmer Campground in the Summit District is shutoff due to a waterline break. Water is available 24-hours at Headquarters Visitor Center one mile up the road. At this point we don't have an estimate for when repairs will be complete....
+- **Expect Long Waits at the Summit Entrance Station Before Sunset** (Caution, severity 2): Due to a high volume of traffic, cars may be temporarily turned around at the gate when capacity is reached. Purchasing a pass online does not guarantee entry at sunset. To ensure timely access, arrive 3 hours before sunset. ...
+- **Paving on Crater Road (Route 378)** (Information, severity 1): Paving has begun on the road to the Summit District. Work will be done in sections between Mile Post 0 in Kula and Haleakalā entrance through November. Expect delays and leave extra time Monday through Friday, 8 a.m. to 5 p.m....
+- **Drive Cautiously - Endangered Birds on Roadway** (Information, severity 1): Nēnē (Hawaiian geese) and ʻuaʻu (Hawaiian petrel) are nesting in the park and may land on or frequent park roads, parking lots, and road leading up to the park. Drivers are reminded to drive at the posted speed limits and exercise caution....
+
+---
+
+## Bryce Canyon National Park (BRCA)
+_Data fetched at: 2025-12-11T13:59:47.628514Z_
+
+- State: UT
+- Location: lat:37.58399144, long:-112.1826689
+- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 3.0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Winter Season Closures** (Park Closure, severity 3): The Wall Street side of the Navajo Loop Trail is closed. The roads to Paria View and Fairyland Point are closed to vehicles....
+
+---
+
+## Sequoia & Kings Canyon National Parks (SEKI)
+_Data fetched at: 2025-12-11T14:00:28.129215Z_
+
+- State: CA
+- Location: lat:36.71277299, long:-118.587429
+- Alerts: 2, Road events: 28, Road closures: 28, Avg alert severity: 3.0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Winter Seasonal Road Closures** (Park Closure, severity 3): The following roads are closed for the winter season or due to current snow conditions: Mineral King Rd, Highway 180 between Grant Grove and Cedar Grove, Main Sherman Tree Parking, and Panoramic Point Road....
+- **A Few Small Roads Closed Due to Roadway Damage** (Park Closure, severity 3): These roads are closed due to roadway damage during past storm events and/or repairs to roadway damage: Middle Fork Rd, Redwood Canyon Rd, South Fork Rd, Crystal Cave Rd...
+
+---
+
+## Indiana Dunes National Park (INDU)
+_Data fetched at: 2025-12-11T14:00:18.466058Z_
+
+- State: IN
+- Location: lat:41.63765525, long:-87.09647445
+- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 2.25
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Park Closed Christmas Day** (Park Closure, severity 3): Fort Davis National Historic Site will be CLOSED Christmas Day Thursday, December 25, 2025. We will reopen on Friday, December 26, 2025. Happy Holidays from all of the staff at Fort Davis National Historic Site....
-- **Cashless Fee Collection Exercise** (Information, severity 1): Fort Davis National Historic Site to begin 6-month cashless fee collection exercise starting Monday November 18, 2024. Transition to electronic payments reduces transaction times, saves money, and improves accountability....
-- **Fort Davis NHS is a NO DRONE Zone!** (Information, severity 1): The use of drones is prohibited at Fort Davis National Historic Site. Thank you for preserving the cultural landscape....
-- **Fort Davis NHS is in the Central Time Zone** (Information, severity 1): Fort Davis National Historic Site is located in the Central Time Zone. The park is open 8:00 am until 5:00 pm (Central Time). The Visitor Center closes at 4:30pm. The Main Gate locks at 5:00pm....
+- **Temporary Closure: Indiana Dunes Visitor Center** (Park Closure, severity 3): The Indiana Dunes Visitor Center will be closed Wednesday, December 10th, 2025, and possibly Thursday and Friday, December 11th and 12th. Our alternate visitor center location is at the Paul H. Douglas Center for Environmental Education, located at 100 North Lake Street, Gary, IN...
+- **Closure of Marquette Trail** (Park Closure, severity 3): The Marquette Trail from the Paul H. Douglas Center to West Beach is closed March 19 through the year's end for a paving project. There will be no public access during this time. The Paul H. Douglas Trail (Miller Woods Trail) remains open....
+- **Partial Closures of Calumet Bike Trail** (Caution, severity 2): Due to recent re-construction efforts, partial closures of the Calumet Bike Trail will be in effect through this fall and sometime next year. Please use caution if riding on the trail (see below) and off the trail (because of the closures)....
+- **Partial Trail Closure at Portage Lakefront and Riverwalk** (Information, severity 1): Closed portion of Portage Lakefront and Riverwalk Trail along Burns Waterway due to unsafe conditions from erosional damage. This trail portion will remain closed while funding is sought for repair work. Pier access remains open on either side of closure....
+
+---
+
+## Shenandoah National Park (SHEN)
+_Data fetched at: 2025-12-11T14:00:27.659740Z_
+
+- State: VA
+- Location: lat:38.49236644, long:-78.46907715
+- Alerts: 6, Road events: 0, Road closures: 0, Avg alert severity: 1.3333333333333333
+- Webcam tags: webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **Big Meadows Gas Pumps Out of Service** (Caution, severity 2): Gas pumps at Big Meadows Wayside are currently out of service (mile 51). Visitors should fill up their tanks before entering the Park....
+- **Parking at Boundary Access Areas** (Caution, severity 2): Visitors are reminded to park in designated parking areas when accessing the park via boundary trailheads. Parking in unauthorized locations may result in your vehicle being towed at the owner's expense. Park on the right side of the road approaching Thompson Hollow. Parking is a...
+- **Get Skyline Drive Status Updates** (Information, severity 1): Sign up for Shenandoah Alerts by texting SHENALERTS to 888777. Any time there are closures, re-openings, or other important safety-related alerts, subscribers will receive a notification via text. You may unsubscribe at any time....
+- **Shenandoah National Park Moves to Fully Cashless Fee Collection July 1** (Information, severity 1): On July 1, 2025, the park transitioned to a fully cashless system at our fee entrance stations. Only credit cards, debit cards, or mobile payments will be accepted....
+- **Charging Stations are Currently Unavailable** (Information, severity 1): The charging stations at Skyland are currently out of service....
 
 ---
 
 ## Hawaiʻi Volcanoes National Park (HAVO)
-_Data fetched at: 2025-12-10T21:44:59.543863Z_
+_Data fetched at: 2025-12-11T14:00:19.279659Z_
 
 - State: HI
 - Location: lat:19.3355036, long:-155.4700257
@@ -334,41 +285,81 @@ Top alerts:
 
 ---
 
-## Baltimore-Washington Parkway (BAWA)
-_Data fetched at: 2025-12-10T21:44:25.643570Z_
+## Yosemite National Park (YOSE)
+_Data fetched at: 2025-12-11T14:00:33.044880Z_
 
-- State: MD
-- Location: lat:39.02604289, long:-76.85410921
+- State: CA
+- Location: lat:37.84883288, long:-119.5571873
+- Alerts: 2, Road events: 4, Road closures: 4, Avg alert severity: 3.0
+- Webcam tags: low_activity, webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **Vernal and Nevada Falls trail closures** (Park Closure, severity 3): Blasting for trail repair on the John Muir Trail will result in trail closures on some weekdays. The only access in this area during these times will be to Vernal Fall footbridge and Clark Point, with no access to the top of Vernal Fall or Nevada Fall. The full Mist Trail, the Jo...
+- **Tioga Rd (Hwy 120 through the park) and Glacier Point Rd temporarily closed** (Park Closure, severity 3): Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are temporarily closed due to snow. Snow is possible on other roads; be prepared for tire chain requirements and other road closures. Call 209/372-0200 (then 1, 1) to check road conditions....
+
+---
+
+## Voyageurs National Park (VOYA)
+_Data fetched at: 2025-12-11T14:00:29.408233Z_
+
+- State: MN
+- Location: lat:48.48370609, long:-92.8382913
 - Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 ---
 
-## African American Civil War Memorial (AFAM)
-_Data fetched at: 2025-12-10T21:44:17.695602Z_
+## Lassen Volcanic National Park (LAVO)
+_Data fetched at: 2025-12-11T14:00:24.801070Z_
 
-- State: DC
-- Location: lat:38.9166, long:-77.026
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
+- State: CA
+- Location: lat:40.49354575, long:-121.4075993
+- Alerts: 4, Road events: 10, Road closures: 10, Avg alert severity: 2.0
+- Webcam tags: low_activity
 - Weather: 2°C, snow
+
+Top alerts:
+- **Lassen National Park Highway Closed for Winter** (Park Closure, severity 3): The main park road (Hwy 89) is closed at Kohm Yah-mah-nee Visitor Center (southwest entrance) and Devastated Area (northwest entrance) for the snow season. Please use caution if driving to the park and check weather forecasts....
+- **Roads to Butte Lake, Juniper Lake, and Warner Valley May Be Impassible** (Caution, severity 2): Road access to the Butte Lake, Juniper Lake, and Warner Valley areas of the park may be impassible due to snow and mud. Check local weather forecasts before recreating; be prepared for wet, muddy, or snowy conditions....
+- **Lasting Effects from 2021 Dixie Fire** (Caution, severity 2): Some facilities, infrastructure, and areas remain closed; please adhere to all closure signs. In re-opened areas, hazards like fallen trees, loose/falling rock, undefined trails, and hidden stump holes exist. Click more to learn about burned area safety....
+- **Visitor Phone Line Intermittent** (Information, severity 1): You may experience problems reaching park staff via the main visitor phone line which functions intermittently. You may email the park at lavo_information@nps.gov with general park questions....
 
 ---
 
-## Fort Laramie National Historic Site (FOLA)
-_Data fetched at: 2025-12-10T21:44:43.630228Z_
+## Petrified Forest National Park (PEFO)
+_Data fetched at: 2025-12-11T14:00:26.614293Z_
 
-- State: WY
-- Location: lat:42.20301694, long:-104.5459112
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
+- State: AZ
+- Location: lat:34.98387664, long:-109.7877678
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.0
+- Webcam tags: low_activity
 - Weather: 2°C, snow
+
+Top alerts:
+- **Park Headquarters Phones are Down** (Information, severity 1): Phones at park headquarters are currently down. Please call a visitor center at 928-524-6822 or 928-524-3522 between 8 am and 5 pm. You can also send us an email at pefo_information@nps.gov....
+- **Painted Desert Visitor Center Temporary Closure and Relocation** (Information, severity 1): In anticipation of a major construction project the Painted Desert Visitor Center on the north side of park will be closed starting 7/23/25. Visitor center operations will be located at the Painted Desert Inn, two miles past the entrance station....
+
+---
+
+## Kenai Fjords National Park (KEFJ)
+_Data fetched at: 2025-12-11T14:00:21.283858Z_
+
+- State: AK
+- Location: lat:59.81804414, long:-150.106502
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.5
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Canyon from Toe of Exit Glacier to the Outwash Plain** (Danger, severity 3): The canyon from the toe of Exit Glacier to where Exit Creek opens into the Outwash Plain is susceptible to sudden outburst flood events. These events produce sudden surges of water, ice and rock. For your safety please stick to designated park trails....
+- **Use Caution in and around Pedersen Lagoon** (Caution, severity 2): On August 7, 2024, a landslide triggered tsunami washed over portions of Pedersen Lagoon near Aialik Bay (59.8842N, -149.7309W). We recommend caution for those visiting the area in and around Pedersen Lagoon. Click more for additional information....
 
 ---
 
 ## Death Valley National Park (DEVA)
-_Data fetched at: 2025-12-10T21:44:37.074679Z_
+_Data fetched at: 2025-12-11T14:00:06.560550Z_
 
 - State: CA,NV
 - Location: lat:36.48753731, long:-117.134395
@@ -382,159 +373,180 @@ Top alerts:
 
 ---
 
-## Gila Cliff Dwellings National Monument (GICL)
-_Data fetched at: 2025-12-10T21:44:49.589598Z_
+## White Sands National Park (WHSA)
+_Data fetched at: 2025-12-11T14:00:29.460723Z_
 
 - State: NM
-- Location: lat:33.22715258, long:-108.2706711
+- Location: lat:32.77907858, long:-106.3333461
+- Alerts: 6, Road events: 0, Road closures: 0, Avg alert severity: 1.3333333333333333
+- Webcam tags: no_webcam_data
+- Weather: 2°C, snow
+
+Top alerts:
+- **Dunes Drive Safety Corridor** (Park Closure, severity 3): Dunes Drive is open. A safety corridor is in effect between mile marker 3 and 5.5 along Dunes Drive. Visitors may drive but not stop or exit their vehicle in this area....
+- **No Horse-Riding or Pack Animal Permits Issued Until Further Notice** (Information, severity 1): Horse-riding and pack animal permits will not be issued until further notice. Horses and pack animals should not be brought into the park until permits resume....
+- **Backcountry Camping Closed** (Information, severity 1): Backcountry camping at the park is closed. There is no established opening date at this time....
+- **Interdune Boardwalk Closed** (Information, severity 1): Due to the active safety corridor, the Interdune Boardwalk is closed. Please visit the park visitor center to learn about other options during your visit....
+- **Park Closures** (Information, severity 1): From time to time the missile range that surrounds the park performs military testing that may require the closure of the park or Highway 70. Please plan your visit around upcoming military tests....
+
+---
+
+## Joshua Tree National Park (JOTR)
+_Data fetched at: 2025-12-11T14:00:18.666354Z_
+
+- State: CA
+- Location: lat:33.91418525, long:-115.8398125
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Oasis of Mara Trail Partial Closure** (Caution, severity 2): Due to a heavy flooding event, the Oasis of Mara Trail is closed passed the Oasis....
+- **Inaccurate Third-Party Apps** (Caution, severity 2): Some third-party hiking apps are providing inaccurate trail and safety information to users. Please use the official NPS app for accurate information....
+
+---
+
+## Denali National Park & Preserve (DENA)
+_Data fetched at: 2025-12-11T14:00:15.165142Z_
+
+- State: AK
+- Location: lat:63.29777484, long:-151.0526568
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: low_activity, webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **Park Operations Altered Due to Pretty Rocks Landslide** (Park Closure, severity 3): Summer access to facilities and services in Denali remains altered due to the Pretty Rocks Landslide and the associated closure of the Park Road at Mile 43. Check here for more information on what to expect....
+- **Road Open To: Mile 3 (Park Headquarters)** (Information, severity 1): The Denali Park Road is currently open to Mile 3, Park Headquarters. Snowy conditions beyond that point prevent vehicle travel, though pedestrian travel is permitted....
+
+---
+
+## Zion National Park (ZION)
+_Data fetched at: 2025-12-11T14:00:31.593987Z_
+
+- State: UT
+- Location: lat:37.29839254, long:-113.0265138
+- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 1.25
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Toxic Cyanobacteria in the Virgin River and the streams of Zion National Park** (Caution, severity 2): Do not submerge your head in or filter drinking water from still or moving water....
+- **Fire Restrictions Are In Effect Throughout Zion National Park** (Information, severity 1): Fire Restrictions are in effect throughout Zion National Park....
+- **Angels Landing Pilot Permit Program** (Information, severity 1): Everyone who hikes Angels Landing needs to have a permit. Learn why you need a permit and how to get one. This requirement does not affect entering the park or riding the park shuttle (when it is running)....
+- **Please park legally and responsibly in Zion National Park and the Town of Springdale** (Information, severity 1): Zion has limited parking space. Park only in designated stalls. Vehicles parked outside of designated stalls are subject to citation and may be towed. Once all designated parking stalls in Zion are full, visitors should park in Springdale....
+
+---
+
+## Redwood National and State Parks (REDW)
+_Data fetched at: 2025-12-11T14:00:27.262011Z_
+
+- State: CA
+- Location: lat:41.37237268, long:-124.0318129
+- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+---
+
+## Mount Rainier National Park (MORA)
+_Data fetched at: 2025-12-11T14:00:26.252497Z_
+
+- State: WA
+- Location: lat:46.86075416, long:-121.7043885
+- Alerts: 5, Road events: 2, Road closures: 2, Avg alert severity: 1.8
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Nisqually Entrance Closure: Gate at Nisqually CLOSED for public safety** (Park Closure, severity 3): 12/10/2025 The Nisqually entrance road gate is closed for public access due to incoming weather and potential flooding. Please check back later for updates....
+- **SR 165 Carbon River/Fairfax Bridge is closed: no access to Carbon River or Mowich Lake.** (Park Closure, severity 3): There is NO public access to Carbon River & Mowich Lake from SR 165. The bridge is closed to pedestrians, bicycles and vehicles and there is no alternate route....
+- **Winter Season Closures** (Information, severity 1): The following regular winter season road closures are in place: Westside Road, Paradise Valley Road, Stevens Canyon Road, White River Road, Sunrise Road, State Routes 410/Chinook Pass (between Crystal Mountain Blvd. & Morse Creek) and 123/Cayuse Pass (at the park boundary)....
+- **Carter Falls Trail Closed** (Information, severity 1): Until further notice, the Carter Falls Trail is closed because the log footbridge that crosses the Nisqually River has been dislodged and there is no safe water crossing....
+- **Ohanapecosh Campground area closed for construction in 2025.** (Information, severity 1): The entire Ohanapecosh Campground area is CLOSED for the duration of the construction project, including all campsites, visitor center, restrooms, picnic area, & Ohanapecosh river access....
+
+---
+
+## Virgin Islands National Park (VIIS)
+_Data fetched at: 2025-12-11T14:00:29.054162Z_
+
+- State: VI
+- Location: lat:18.34279656, long:-64.74194451
+- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: no_webcam_data
+- Weather: 2°C, snow
+
+Top alerts:
+- **Trail Conditions** (Caution, severity 2): Rain may cause trails to be slick and overgrown. Staff and Volunteer Trail Crews clear trails regularly. Visitors should use caution and report trail issues to viis_interpretation@nps.gov...
+
+---
+
+## Capitol Reef National Park (CARE)
+_Data fetched at: 2025-12-11T13:59:40.793527Z_
+
+- State: UT
+- Location: lat:38.2821653131, long:-111.247048378
 - Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 1.0
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Water Availability** (Information, severity 1): There is NO water at the scorpion campgrounds and the trailhead for the cliff dwellings. Water is available at the Visitor Center, Woody's corral and TJ's corral....
-- **No Pets are allowed on the Cliff Dwelling Trail** (Information, severity 1): Pets are not allowed onto the Gila Cliff Dwelling Trail. Kennels are available at the Trailhead on a First Come First Serve basis and are available to those that are going on the Cliff Dwelling Trail not the Wilderness trails....
-- **WNP Bookstore closed until further notice** (Information, severity 1): The bookstore located at the Trailhead to the Cliff Dwellings will be closed until further notice....
-- **Secure trash and food** (Information, severity 1): Pack it in, pack it out! There are no trash services in or around the monument. All food & trash must be secured inside a vehicle. Ravens routinely open zipped bags & tear into trash bags left outside or in the bed of a truck....
+- **Reef Ride Bike Days 2026** (Information, severity 1): For this special event in honor of National Public Lands Day, the Scenic Drive will be closed to motor vehicles for part of the day on Saturday, September 19 and Saturday, September 26, 2026. The road will be closed to vehicles from sunrise to 3 pm to allow for bicycles and pedes...
+- **Visitor Center Winter Hours and Holiday Closures** (Information, severity 1): The Capitol Reef visitor center will be closed on December 24 and 25, and January 1. The visitor center will close early, at 1pm, on December 31. Winter hours, 9:00 am - 4:30 pm, began on November 30....
+- **Gifford House Closed for the Season** (Information, severity 1): The Gifford House is closed for the season. It will open for the 2026 season on Pi Day, March 14, 2026....
+- **Special Use Permits** (Information, severity 1): Special Use Permits are typically needed for activities that benefit a specific group. Examples include: Groups of 40 or more, trips organized by scouting groups, churches, or academic institutions, photography, weddings, and first amendment activities...
 
 ---
 
-## Everglades National Park (EVER)
-_Data fetched at: 2025-12-10T21:44:40.194332Z_
-
-- State: FL
-- Location: lat:25.37294225, long:-80.88200301
-- Alerts: 7, Road events: 0, Road closures: 0, Avg alert severity: 1.7142857142857142
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Pa-Hay-Okee Overlook Trail closed for construction until January 2026** (Park Closure, severity 3): The Pa-Hay-Okee boardwalk trail, tower and parking lot will be closed for a replacement project until January 2026. This is to replace aging boardwalk and tower. The road remains open as a turnaround....
-- **Click on "view all alerts" below for important details on accessing the park** (Park Closure, severity 3): Construction on Tamiami Trail may cause minor delays. If you have a scheduled tour, please plan accordingly. View all alerts for more updates on current conditions in the park....
-- **Roadwork may cause delays on US 41/Tamiami Trail** (Caution, severity 2): Current roadwork is ongoing along the park's northern boundary on US Highway 41/Tamiami Trail to raise the road for Everglades Restoration benefits. Drivers may experience up to 15-minute delays and should watch for personnel, equipment and slow downs....
-- **Fish cleaning station at Flamingo is temporarily closed** (Information, severity 1): The fish cleaning station at the Flamingo marina is closed from Dec. 1 for a few weeks, while we await a new part for the grinder....
-- **Gulf Coast canoe/kayak launch** (Information, severity 1): Alternate launch sites for backcountry access include the Rod & Gun Club, Outdoor Resorts of Chokoloskee, and Chokoloskee Island Park and Marina. Fees at these sites vary. For more information on tours and local conditions, call (786) 758-0635....
-
----
-
-## Bering Land Bridge National Preserve (BELA)
-_Data fetched at: 2025-12-10T21:44:26.172817Z_
+## Wrangell - St Elias National Park & Preserve (WRST)
+_Data fetched at: 2025-12-11T14:00:32.156195Z_
 
 - State: AK
-- Location: lat:65.96087902, long:-164.4086432
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.0
+- Location: lat:61.4182147, long:-142.6028439
+- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: low_activity, webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **Lakina River Update** (Caution, severity 2): A recently observed landslide across the Lakina River is creating a debris hazard on a popular packrafting route. The river water is cutting its way through, but is highly dynamic and should be expected to remain that way through the boating season....
+
+---
+
+## Mammoth Cave National Park (MACA)
+_Data fetched at: 2025-12-11T14:00:23.813690Z_
+
+- State: KY
+- Location: lat:37.19760458, long:-86.13090198
+- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **View all alerts** (Park Closure, severity 3): Click on "view all alerts" below for important details on accessing the park...
+- **Green River Ferry Temporarily Closed** (Park Closure, severity 3): The Green River Ferry is temporarily closed for several months while repairs are made to its navigational system and support towers which sustained extensive damage during flooding in April 2025....
+- **Temporary Closure of Select Trails for Rehabilitation Project** (Information, severity 1): The Old Guides Trail, Heritage Trail, Sunset Point Trail and areas of the Sinkhole Trail are currently closed due to a trail rehabilitation project....
+- **Tickets are required to enter Mammoth Cave** (Information, severity 1): Reservations are strongly recommended. Reservations are the only way to ensure a spot is available for your party. Please plan accordingly by visiting Recreation.gov to secure your tickets in advance. Availability of walk-up tickets is not guaranteed....
+
+---
+
+## Canyonlands National Park (CANY)
+_Data fetched at: 2025-12-11T13:59:41.039411Z_
+
+- State: UT
+- Location: lat:38.24555783, long:-109.8801624
+- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.3333333333333335
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Reduced cold-water flow at the Serpentine Hot Springs bathhouse** (Information, severity 1): Cold water brought in via a pipe helps reduce the temperature of the water in the tub. With the reduced flow, temperatures in the tub are dangerously hot....
-- **Phone lines working intermittently** (Information, severity 1): Our phone lines are working intermittently. If you are not able to reach us by phone, please email us at bela_information@nps.gov....
-
----
-
-## Assateague Island National Seashore (ASIS)
-_Data fetched at: 2025-12-10T21:44:23.721258Z_
-
-- State: MD,VA
-- Location: lat:38.05593172, long:-75.24524611
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Fire Island National Seashore (FIIS)
-_Data fetched at: 2025-12-10T21:44:40.526480Z_
-
-- State: NY
-- Location: lat:40.69668638, long:-73.00013462
-- Alerts: 6, Road events: 0, Road closures: 0, Avg alert severity: 1.8333333333333333
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Talisman-Barrett Beach Dock Closed Due to Ice Damage; Reduced Services for Summer Season** (Park Closure, severity 3): Due to damage from winter ice, the Talisman-Barrett Beach dock is closed to all public use until further notice. No lifeguards will be present during the summer season. Visitors should pack out trash and expect reduced restroom services....
-- **Boardwalks at Watch Hill Partially Closed** (Park Closure, severity 3): Due to storm damage, partial closure of boardwalks at Watch Hill Nature Trail are in effect....
-- **Raccoons Within Federally-managed Areas Observed Exhibiting Distemper Symptoms** (Caution, severity 2): Visitors are advised to avoid potential human and pet encounters with wildlife including raccoons. Raccoons with Canine Distemper Virus may appear lethargic or disoriented. CDV cannot be transmitted to humans, but can be transmitted to unvaccinated dogs....
-- **Smith Point Bridge Following Single Lane Traffic Pattern** (Information, severity 1): Visitors and Sportsman’s Vehicle Permit holders driving to access the Otis Pike Wilderness should be aware that the Smith Point Bridge is open currently following a single lane traffic pattern. Previous 3-ton weight and time restrictions have been lifted....
-- **Main Phone Line is Down; Call Temporary Number 631-569-2099** (Information, severity 1): Fire Island's main phone number (631-569-2100) is currently experiencing an outage. All callers to the Seashore's general line should call 631-569-2099 to reach the main directory. Dial 911 in an emergency....
-
----
-
-## Ala Kahakai National Historic Trail (ALKA)
-_Data fetched at: 2025-12-10T21:44:20.390242Z_
-
-- State: HI
-- Location: lat:19.144668109, long:-155.890734294
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Aztec Ruins National Monument (AZRU)
-_Data fetched at: 2025-12-10T21:44:23.919828Z_
-
-- State: NM
-- Location: lat:36.83682216, long:-107.9999245
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Pet Policy** (Information, severity 1): Pets are not allowed inside the visitor center at Aztec Ruins, nor are they allowed on the trail through the Aztec West Great House. Pets are welcome in the parking lot, the picnic area, and along the Old Spanish Trail. Service animals are the exception....
-
----
-
-## Fort Necessity National Battlefield (FONE)
-_Data fetched at: 2025-12-10T21:44:44.970193Z_
-
-- State: PA
-- Location: lat:39.81306048, long:-79.59033344
-- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Winter Weather Notifications - Please call ahead if the weather is bad** (Information, severity 1): Winter weather in the Allegheny Mountains can cause delays in the park opening or closing, as roads and lots are cleared. Call 724-329-5802 for the latest information on park closures and delays. Just because the weather is nice where you are, doesn't mean it will remain so on th...
-- **Seasonal Closures** (Information, severity 1): Jumonville Glen, Mount Washington Tavern and the Picnic Area have closed for the season. They will reopen on May 1, 2026!...
-- **CCC Camp Picnic Pavilions Closed** (Information, severity 1): The pavilions in the CCC Camp Picnic Area are closed for the immediate future for restoration work....
-
----
-
-## Fort Bowie National Historic Site (FOBO)
-_Data fetched at: 2025-12-10T21:44:41.123623Z_
-
-- State: AZ
-- Location: lat:32.14925942, long:-109.451132
-- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Visitor Center Alert** (Information, severity 1): Visitor Center open ONLY Sunday and Monday 8:30am-4:00pm. Outdoor amenities (bathrooms, passport stamp station, drinking fountain) and grounds remain OPEN DAILY from sunrise to sunset....
-- **Butterfield Trail closed to horses and pack animals.** (Information, severity 1): The trail remains open for hiking and foot traffic. For more information, see our policy page....
-- **Fort Bowie Visitor Center Bookstore is now cashless!** (Information, severity 1): For your convenience, we accept all major credit and debit cards, as well as mobile payment options. Electronic payment reduces transaction times, save money, and improves accountability. Thank you for your understanding and continued support!...
-
----
-
-## Andrew Johnson National Historic Site (ANJO)
-_Data fetched at: 2025-12-10T21:44:21.092151Z_
-
-- State: TN
-- Location: lat:36.15624509, long:-82.83709021
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.5
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Temporary Visitor Contact Station at Andrew Johnson NHS.** (Park Closure, severity 3): On August 23, the Andrew Johnson NHS Visitor Center will be closed for renovations. A temporary visitor contact station is located inside the Memorial Building adjacent to the visitor center. Renovation work is expected to take approximately 6 months....
-- **Notice to travelers to National Cemetery** (Caution, severity 2): Due to the narrow roadway & tight turn, RVs, mobile homes, charter buses, delivery trucks, or vehicles with trailers are prohibited from the crest of Monument Hill. Check for information about parking at the Visitor Center upon your arrival....
+- **Green River Overlook Closing for Construction December 15-19** (Park Closure, severity 3): New vault toilets will be installed at Green River Overlook during the week of December 15–19. The overlook will be closed to all vehicles, bicycles, and pedestrians during construction. The nearby campground will remain open. Buses should not turn down the overlook road at all, ...
+- **Shafer Trail 4WD Recommended** (Caution, severity 2): Icy conditions are present on the Shafer switchbacks. Reduced traction. Caution is advised....
+- **Difficult Conditions Complicate Cataract Canyon Takeouts** (Caution, severity 2): Hite Ramp is closed. The North Wash take-out is a primitive, unimproved dirt take-out. You will not be able to back a trailer down the dirt slope. Recent washouts have further deteriorated conditions....
 
 ---
 
 ## Hot Springs National Park (HOSP)
-_Data fetched at: 2025-12-10T21:44:55.622853Z_
+_Data fetched at: 2025-12-11T14:00:17.985641Z_
 
 - State: AR
 - Location: lat:34.52414366, long:-93.06332936
@@ -547,257 +559,93 @@ Top alerts:
 
 ---
 
-## First Ladies National Historic Site (FILA)
-_Data fetched at: 2025-12-10T21:44:40.664736Z_
+## Mesa Verde National Park (MEVE)
+_Data fetched at: 2025-12-11T14:00:23.759514Z_
 
-- State: OH
-- Location: lat:40.79689857, long:-81.37579869
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Fort Dupont Park (FODU)
-_Data fetched at: 2025-12-10T21:44:43.343922Z_
-
-- State: DC
-- Location: lat:38.87731289, long:-76.94955824
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Effigy Mounds National Monument (EFMO)
-_Data fetched at: 2025-12-10T21:44:37.900481Z_
-
-- State: IA
-- Location: lat:43.08095081, long:-91.19687517
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Arkansas Post National Memorial (ARPO)
-_Data fetched at: 2025-12-10T21:44:23.780368Z_
-
-- State: AR
-- Location: lat:34.00389998, long:-91.30837178
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
+- State: CO
+- Location: lat:37.23908345, long:-108.4624032
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.5
+- Webcam tags: webcam_error
 - Weather: 2°C, snow
 
 Top alerts:
-- **Park Store is Cash Only** (Information, severity 1): Currently our cash and debit card reader in our park store is not working. We are only able to accept cash. We apologize for the inconvenience....
+- **Park Hours may Change due to Winter Storms** (Caution, severity 2): Opening delays or temporary closures due to blowing snow, accumulation, and icy roads are likely when these conditions exist. Roads will reopen when snowplows have cleared them for safe two-way travel. Before visiting, check this page for up-to-date information. Colorado Traction...
+- **Cliff Dwellings Are Closed During the Winter and Early Spring Seasons** (Information, severity 1): Cliff dwelling tours and access to cliff dwellings are closed for the season. Twenty miles (45-minute drive) from the park entrance is the Mesa Verde Museum and Spruce Tree House Overlook. Views of ancestral sites are seen along the Mesa Top Loop Road. Click the link for informat...
 
 ---
 
-## Allegheny Portage Railroad National Historic Site (ALPO)
-_Data fetched at: 2025-12-10T21:44:20.327876Z_
-
-- State: PA
-- Location: lat:40.42977467, long:-78.57431622
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Federal Hall National Memorial (FEHA)
-_Data fetched at: 2025-12-10T21:44:40.883588Z_
-
-- State: NY
-- Location: lat:40.70731192, long:-74.01025636
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 3.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Sidewalk closure** (Danger, severity 3): Beginning on Monday June 9th the Pedestrian walkway and ramp on the Southeast corner of Pine Street and Nassau will be closed because of utility work. There will be a temporary crosswalk. The entrance to Federal Hall will still be at 15 Pine Street....
-- **Sidewalk scaffolding at Federal Hall** (Danger, severity 3): Protective sidewalk scaffolding has been erected around the building to protect the public from falling materials. Later this year, additional scaffolding will be installed while we conduct an in-depth condition assessment of the building façade....
-
----
-
-## Aleutian Islands World War II National Historic Area (ALEU)
-_Data fetched at: 2025-12-10T21:44:17.498795Z_
-
-- State: AK
-- Location: lat:53.9143, long:-166.5197
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## El Camino Real de Tierra Adentro National Historic Trail (ELCA)
-_Data fetched at: 2025-12-10T21:44:37.886235Z_
-
-- State: NM,TX
-- Location: lat:33.7990672546, long:-106.866386195
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Antietam National Battlefield (ANTI)
-_Data fetched at: 2025-12-10T21:44:22.967411Z_
-
-- State: MD
-- Location: lat:39.46763452, long:-77.73828017
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Sherrick Farm Trail Detour** (Information, severity 1): There is a detour on the trail due to downed trees. Our staff is working diligently to remove these from the trail....
-- **Artifacts Removed From Museum** (Information, severity 1): Due to leaks and humidity issues, most of the historic artifacts have been taken off exhibit to protect them until these issues have been resolved. Exhibit area is still open including text panels, maps, and hands-on-exhibits....
-
----
-
-## Alcatraz Island (ALCA)
-_Data fetched at: 2025-12-10T21:44:17.890110Z_
-
-- State: CA
-- Location: lat:37.82676234, long:-122.4230206
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 2.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Auto-Theft Warning - Only Bring What You Need to the Park** (Caution, severity 2): You can help prevent vehicle break-ins in parking lots. Before leaving your car to catch the ferry: 1) Remove all valuables, 2) Lock your doors. 3) Take your cell phones and electronics with you. Read article for more details....
-
----
-
-## African Burial Ground National Monument (AFBG)
-_Data fetched at: 2025-12-10T21:44:17.502147Z_
-
-- State: NY
-- Location: lat:40.71452681, long:-74.00447358
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Aniakchak National Monument & Preserve (ANIA)
-_Data fetched at: 2025-12-10T21:44:20.853690Z_
-
-- State: AK
-- Location: lat:56.85317675, long:-157.5544362
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Apostle Islands National Lakeshore (APIS)
-_Data fetched at: 2025-12-10T21:44:23.476025Z_
-
-- State: WI
-- Location: lat:46.96240467, long:-90.66045665
-- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 1.5
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Ongoing Closure Notices** (Caution, severity 2): Devils Island dock and campsites, West Bay Club on Sand Island, and the trail on Stockton Island between Presque Isle Bay and Quarry Bay are closed. These closures affect only a small portion of the Lakeshore. Enjoy your visit....
-- **Bear Alert** (Caution, severity 2): Black bears inhabit many of the Apostle Islands. Follow safety guidelines: store food and scented items properly, hike in groups, stay attentive, and make noises if you encounter a bear in a visitor area....
-- **Meyers Beach Parking Fees: Digital Payments Only** (Information, severity 1): All parking fees at Meyers Beach must be paid online through pay.gov. Look for on-site signage with QR codes directing to the payment form. Cash will not be accepted on-site. This change follows the March 25, 2025 Executive Order on modernizing payments....
-- **Private Inholdings: Sand & Rocky Islands** (Information, severity 1): There are privately occupied residences and docks on the southeast corner of Sand Island, as well as just north of Group Site A on Rocky Island. These areas are closed to the public. Please respect their privacy and do not trespass in these locations....
-
----
-
-## Fossil Butte National Monument (FOBU)
-_Data fetched at: 2025-12-10T21:44:41.981284Z_
-
-- State: WY
-- Location: lat:41.85635223, long:-110.7624754
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Scenic Drive Gravel Portion Closed** (Information, severity 1): The gravel portion of the scenic drive is closed for the winter due to snowfall. Fossil Butte's paved portion of the scenic drive is still open to the picnic area....
-
----
-
-## Amistad National Recreation Area (AMIS)
-_Data fetched at: 2025-12-10T21:44:21.213598Z_
+## Guadalupe Mountains National Park (GUMO)
+_Data fetched at: 2025-12-11T14:00:16.976793Z_
 
 - State: TX
-- Location: lat:29.53539777, long:-101.075821
-- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.6666666666666665
-- Webcam tags: webcam_error, low_activity
+- Location: lat:31.92304462, long:-104.885527
+- Alerts: 3, Road events: 2, Road closures: 2, Avg alert severity: 1.3333333333333333
+- Webcam tags: webcam_error
 - Weather: 2°C, snow
 
 Top alerts:
-- **Diablo East Marina Cove, Scuba Cove, and Walkway Access Are Closed** (Park Closure, severity 3): The Diablo East Marina Cove, Scuba Cove, and walkway access are closed because of the presence of excessive docking material, unsafe walkway and dock, and unstable, loose ground. The area will reopen once these hazards have been corrected....
-- **Only Left Side of Diablo East and Rough Canyon Boat Ramps Are Open - Rest Are Closed** (Park Closure, severity 3): Due to low water levels, only the left side of Diablo East and Rough Canyon boat ramps are open. Please use caution with Spur 406 and Spur 454 launches, as the water may be too shallow to launch most boats. To see a list of open ramps, click on "more."...
-- **Help Prevent Aquatic Invasive Species (AIS) Infestation** (Caution, severity 2): A number of lakes are infested with an array of aquatic invasive species that damage natural ecosystems and waterways. Boaters are advised to Clean, Drain, and Dry all boats and equipment every time they leave the water....
+- **Devil's Hall is a Strenuous Hike** (Caution, severity 2): The hike to Devil's Hall is rated as strenuous. The portion of the route in the wash requires rock scrambling and is dangerous when wet or if water is present. The wash surface is loose gravel and rocks and may be unstable....
+- **Park Store To Go Cashless** (Information, severity 1): Starting August 14th, 2025 the park store will go cashless. All major credit cards, debit cards and mobile electronic payments will be accepted....
+- **Williams Ranch Road Closed** (Information, severity 1): The Williams Ranch Road is currently impassable and closed to public access due to unsafe conditions....
 
 ---
 
-## Adams National Historical Park (ADAM)
-_Data fetched at: 2025-12-10T21:44:17.545119Z_
+## Gateway Arch National Park (JEFF)
+_Data fetched at: 2025-12-11T14:00:13.764452Z_
 
-- State: MA
-- Location: lat:42.2553961, long:-71.01160356
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Historic Homes Closed for Season** (Park Closure, severity 3): The historic homes are closed for the winter season and are expected to open late spring/early summer. Park grounds are open daily sunrise to sunset. The Visitor Center is open 11:00 am to 4:00 pm Mondays through Fridays. The Visitor Center is closed Saturdays and Sundays. The Vi...
-- **Intermittent Visitor Center Phone Issues** (Information, severity 1): The phone system at the Adams National Historical Park Visitor Center is currently experiencing intermittent audio issues....
-
----
-
-## Fort Matanzas National Monument (FOMA)
-_Data fetched at: 2025-12-10T21:44:43.767536Z_
-
-- State: FL
-- Location: lat:29.7121489, long:-81.23567535
-- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 1.6666666666666667
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Beach Access Ramp Closure** (Park Closure, severity 3): Beginning November 17, the Fort Matanzas beach ramp will be closed to the public for ramp and parking lot improvements as well as the construction of a new public access boardwalk to the beach. The NPS anticipates this construction will take place through May of 2026. During this...
-- **Updates to Superintendent's Compendium** (Information, severity 1): The Fort Matanzas Superintendent's Compendium has been updated on 9/19/2025 to include restrictions on lighting and maintaining fires within the park boundaries. The document can be found under the following tabs: Learn about the park/Management/Laws & Policies. and click on "For...
-- **Fort Matanzas Only Accessible by Ferry Service** (Information, severity 1): Fort Matanzas may only be accessed by our free ferry service. The boats operate Thursday through Monday; we do not operate the ferry on Tuesdays or Wednesdays. For more information about tickets and times, please visit the "Plan Your Visit" tab....
-
----
-
-## Fort Donelson National Battlefield (FODO)
-_Data fetched at: 2025-12-10T21:44:43.103165Z_
-
-- State: KY,TN
-- Location: lat:36.49019078, long:-87.92445695
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Winter Hours** (Information, severity 1): Visitor Access to Fort Donelson NB Park Lands: Pedestrian Access is from sunrise to sunset. Automobile Access to Fort Donelson NB Park Roads 8:00 AM – 4:30 PM daily. The National Cemetery is open until 5:00 PM daily....
-
----
-
-## Korean War Veterans Memorial (KOWA)
-_Data fetched at: 2025-12-10T21:45:00.708540Z_
-
-- State: DC
-- Location: lat:38.88784226, long:-77.04773857
+- State: MO
+- Location: lat:38.6258069, long:-90.1892508
 - Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
+
+---
+
+## Katmai National Park & Preserve (KATM)
+_Data fetched at: 2025-12-11T14:00:21.846435Z_
+
+- State: AK
+- Location: lat:58.62235668, long:-155.0126574
+- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
+- Webcam tags: low_activity, webcam_error
+- Weather: 2°C, snow
+
+---
+
+## New River Gorge National Park & Preserve (NERI)
+_Data fetched at: 2025-12-11T14:00:24.422646Z_
+
+- State: WV
+- Location: lat:37.86878554, long:-80.99956002
+- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+Top alerts:
+- **Cunard Road Closure** (Park Closure, severity 3): Cunard Road is closed through the winter due to ongoing construction. The closure is just beyond the Brooklyn Miner Trail and both the Brooklyn Miner and the Kaymoor trail remain open. The closure is expected to last until the end of March. Check back for updates....
+- **Kaymoor Miner's Trail Partial Closure** (Caution, severity 2): NPS crews are working to improve safety and sustainability of the upper section of the Kaymoor Miner's Trail. The upper portion of the trail will be closed from June 30 thru November 14 on Mondays through Thursday from Kaymoor Top the top of the stairs....
+- **Gauley Tailwaters Campground Closure** (Information, severity 1): The Tailwaters Campground in Gauley River National Recreation Area, located below Summersville Dam, will temporarily close from September 2 through September 23 in order to allow for more parking and better river access during the busy Gauley season....
+
+---
+
+## Great Basin National Park (GRBA)
+_Data fetched at: 2025-12-11T14:00:13.080687Z_
+
+- State: NV
+- Location: lat:38.94617378, long:-114.2579782
+- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.6666666666666665
+- Webcam tags: no_webcam_data
+- Weather: 2°C, snow
+
+Top alerts:
+- **Winter Road Closures** (Park Closure, severity 3): The Wheeler Peak Scenic Drive is closed for the season at Upper Lehman Creek Campground (mile 3). Click "more" for current road and campground closures....
+- **Lehman Caves Closure - Through Spring 2026** (Park Closure, severity 3): Lehman Caves and the Lehman Caves Visitor Center are closed to the public as work begins on a six-month, $5.8 million project to replace the cave’s 48-year-old, failing electric lights. Project completion is planned for late spring 2026. The rest of Great Basin National Park rema...
+- **No Potable Water in Park Campgrounds** (Caution, severity 2): There currently is no water available in any campground in Great Basin National Park.  Water is available at some local businesses.  ...
 
 ---
 
 ## Badlands National Park (BADL)
-_Data fetched at: 2025-12-10T21:44:23.894520Z_
+_Data fetched at: 2025-12-11T13:59:40.317549Z_
 
 - State: SD
 - Location: lat:43.68584846, long:-102.482942
@@ -810,162 +658,124 @@ Top alerts:
 
 ---
 
-## Eisenhower National Historic Site (EISE)
-_Data fetched at: 2025-12-10T21:44:37.461032Z_
+## Pinnacles National Park (PINN)
+_Data fetched at: 2025-12-11T14:00:26.476967Z_
 
-- State: PA
-- Location: lat:39.79577592, long:-77.26508101
+- State: CA
+- Location: lat:36.49029208, long:-121.1813607
 - Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Reception Center Rehabilitation Project** (Information, severity 1): The Eisenhower Reception Center is undergoing a rehabilitation construction project in 2025. This will not impact visitors' ability to tour the Eisenhower home. For more, click here....
+- **High Crowds & Park Capacity** (Information, severity 1): High visitation may require limiting access to Bear Gulch and other parking areas in the park. If all parking lots reach capacity, incoming traffic will not pass the campground until space is available. This occurs most often between 8a and 3p on weekends...
 
 ---
 
-## El Malpais National Monument (ELMA)
-_Data fetched at: 2025-12-10T21:44:39.116622Z_
-
-- State: NM
-- Location: lat:34.88422799, long:-107.9950948
-- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.6666666666666665
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **All lava tube caves closed November 1 through April 30** (Park Closure, severity 3): All park lava tube caves are closed for the winter from November 1 through April 30 to protect hibernating bats....
-- **El Calderon Trail closed for construction August 11, 2025 through May 2026** (Park Closure, severity 3): The El Calderon Trail and parking area are closed from August 11, 2025, through late May 2026 for a major improvement project. NPS Road 100 will remain open for local traffic only, and the Continental Divide Trail will remain open for CDT thru-hikers....
-- **NPS 300 Road Conditions** (Caution, severity 2): NPS 300 to Big Tubes is dry with some ruts. A high clearance vehicle is recommended....
-
----
-
-## Appomattox Court House National Historical Park (APCO)
-_Data fetched at: 2025-12-10T21:44:23.180240Z_
-
-- State: VA
-- Location: lat:37.38022164, long:-78.79856982
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
-Top alerts:
-- **Temporary Number Change** (Information, severity 1): The park's phone number has temporarily changed. Please call 434-694-8904....
-
----
-
-## Florissant Fossil Beds National Monument (FLFO)
-_Data fetched at: 2025-12-10T21:44:40.763899Z_
+## Rocky Mountain National Park (ROMO)
+_Data fetched at: 2025-12-11T14:00:27.942192Z_
 
 - State: CO
-- Location: lat:38.91260586, long:-105.2803396
-- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 1.0
+- Location: lat:40.3556924, long:-105.6972879
+- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
+- Webcam tags: low_activity
+- Weather: 2°C, snow
+
+---
+
+## Grand Canyon National Park (GRCA)
+_Data fetched at: 2025-12-11T14:00:22.673726Z_
+
+- State: AZ
+- Location: lat:36.0001165336, long:-112.121516363
+- Alerts: 4, Road events: 6, Road closures: 6, Avg alert severity: 2.25
 - Webcam tags: low_activity
 - Weather: 2°C, snow
 
 Top alerts:
-- **Winter Visitor Center Hours** (Information, severity 1): The Visitor Center is currently open five days a week, Wednesday to Sunday, from 9:00 AM to 4:00 PM. See Operating Hours and Seasons for more information....
-- **Florissant Fossil Beds has moved to cashless fee collection** (Information, severity 1): Entrance fees and pass purchases must be made with a credit/debit card or payment app on a mobile device. Electronic payment reduces transaction times, saves money, and improves accountability....
+- **Critical Backcountry Updates/Closures** (Park Closure, severity 3): Visit the link for the inner canyon weather forecast, current closures, today's heat risk, and drinking water availability....
+- **What's Closed and What's Open on South Rim** (Park Closure, severity 3): Visit this link for a list of the available visitor services in Grand Canyon Village and at Desert View....
+- **Water Use Restrictions Are in Place as of October 31, 2025** (Caution, severity 2): Effective immediately, the South Rim will enter Stage 3 Water Restrictions. Camper Services at Mather Campground is closed; water spigots at Mather Campground are turned off; restrooms at Mather Campground remain open; Mather Campground RV Dump and Water Station remain open; Park...
+- **Stage 2 Fire Restrictions are in effect as of October 31, 2025** (Information, severity 1): Effective immediately: Due to recent water restrictions which severely limit wildland and structural firefighting capabilities in-park, all fires, including campfires, warming fires, and charcoal barbecues, are prohibited. Outdoor smoking is prohibited except in an enclosed vehic...
 
 ---
 
-## Eleanor Roosevelt National Historic Site (ELRO)
-_Data fetched at: 2025-12-10T21:44:38.163707Z_
+## Yellowstone National Park (YELL)
+_Data fetched at: 2025-12-11T14:00:42.171693Z_
 
-- State: NY
-- Location: lat:41.76208482, long:-73.89894026
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Andersonville National Historic Site (ANDE)
-_Data fetched at: 2025-12-10T21:44:20.903156Z_
-
-- State: GA
-- Location: lat:32.19831758, long:-84.12988898
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## El Morro National Monument (ELMO)
-_Data fetched at: 2025-12-10T21:44:38.451886Z_
-
-- State: NM
-- Location: lat:35.03895916, long:-108.3463984
-- Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 2.3333333333333335
+- State: ID,MT,WY
+- Location: lat:44.59824417, long:-110.5471695
+- Alerts: 2, Road events: 0, Road closures: 0, Avg alert severity: 2.0
 - Webcam tags: low_activity
 - Weather: 2°C, snow
 
 Top alerts:
-- **Trail closures possible with winter weather** (Park Closure, severity 3): Portions of trails may close when snow or ice are present. Please check in at the visitor center for current trail conditions....
-- **Closed Tuesdays and Wednesdays** (Park Closure, severity 3): Winter hours are in effect: the visitor center and park trails are open five days a week, from Thursday to Monday. Closed on Tuesdays and Wednesdays. There is no trail access when the visitor center is closed....
-- **Water in campground is shut off for the winter** (Information, severity 1): Due to overnight freezing temperatures, water in the campground has been shut off for the season. Visitors should plan to bring their own water. Small containers may be filled at the visitor center during business hours....
+- **Most Park Roads Closed to All Vehicles** (Park Closure, severity 3): Most roads are closed to prepare for commercially-guided snowcoach and snowmobile travel during the winter season, which will begin December 15 (weather depending). The road between the North and Northeast entrances is the only road open year-round to regular vehicles....
+- **Vehicle Entrance Reservation Not Needed** (Information, severity 1): Although an entrance pass is required to enter Yellowstone National Park, vehicle reservations are not needed. You are encouraged to purchase an entrance pass before arriving, but you may also purchase passes at any entrance station upon arrival....
 
 ---
 
-## American Memorial Park (AMME)
-_Data fetched at: 2025-12-10T21:44:20.889823Z_
+## Biscayne National Park (BISC)
+_Data fetched at: 2025-12-11T13:59:47.168894Z_
 
-- State: MP
-- Location: lat:15.21680033, long:145.7231096
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
+- State: FL
+- Location: lat:25.490587, long:-80.21023851
+- Alerts: 4, Road events: 0, Road closures: 0, Avg alert severity: 1.75
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
+Top alerts:
+- **Boca Chita Historic District** (Park Closure, severity 3): Work on the Boca Chita Lighthouse began Monday 01/20/2025 and is ongoing.  During this project the interior of this iconic lighthouse will be closed to the public.  Updates will be provided when available....
+- **Boater Awareness** (Caution, severity 2): Please use caution in park waters due to navigational markers that may be missing or moved due to unforeseen circumstances....
+- **Camping and Docking at Boca Chita and Elliott Keys** (Information, severity 1): Docking at Boca Chita and Elliott Keys: $25.00 Friday - Monday and Federal Holidays Camping at Boca Chita and Elliott Keys: $35.00 per night. Payments must be made on site using the recreation.gov phone app....
+- **Ride Share Services** (Information, severity 1): Convoy Point grounds, Jetty Trail, kayak launch, and picnic area open at 7 a.m. and close at 5:30 p.m. If you are using a ride share service for transportation to and from the park, ensure ride share services can be onsite before closing time....
+
 ---
 
-## Bandelier National Monument (BAND)
-_Data fetched at: 2025-12-10T21:44:25.778215Z_
+## Big Bend National Park (BIBE)
+_Data fetched at: 2025-12-11T13:59:48.448176Z_
 
-- State: NM
-- Location: lat:35.77898596, long:-106.3317124
+- State: TX
+- Location: lat:29.29817767, long:-103.2297897
+- Alerts: 5, Road events: 0, Road closures: 0, Avg alert severity: 1.4
+- Webcam tags: webcam_error
+- Weather: 2°C, snow
+
+Top alerts:
+- **Road Closures** (Park Closure, severity 3): River Road East is open from the eastern end to the Glenn Spring Road junction. Glenn Spring Road is open. The paved road between Castolon and Santa Elena Canyon (Park Route 16) is open. River Road is closed west of the Glenn Springs Road junction. Old Ore Road, Hot Springs Road,...
+- **Boquillas Crossing Port of Entry is open Friday-Monday 9:00 am to 4:00 pm** (Information, severity 1): Until further notice, the Boquillas Crossing Port of Entry will be open Friday through Monday, 9:00 am through 4:00 pm. It will not change to winter hours at this time....
+- **Pardon Our Dust: Chisos Basin Improvement Projects to Begin May 1, 2026** (Information, severity 1): Work on two large construction projects in the Chisos Basin will begin in May 2026 and continue for approximately two years. Major disruptions in visitor access to the Chisos Basin are expected during this time. Big Bend National Park will remain OPEN....
+- **Big Bend is a NO DRONE Zone** (Information, severity 1): The use of drones is prohibited in Big Bend National Park. Thank you for preserving the peace and tranquility of Big Bend....
+- **Bringing a Pet to Big Bend?** (Information, severity 1): Bringing your pet to Big Bend National Park will limit some of your park explorations and opportunities. Pets are not allowed on park trails, in the backcountry, or on the river. Pets are allowed only where vehicles can go. Pets may not be left unattended...
+
+---
+
+## Theodore Roosevelt National Park (THRO)
+_Data fetched at: 2025-12-11T14:00:28.557085Z_
+
+- State: ND
+- Location: lat:47.17777274, long:-103.4300083
 - Alerts: 3, Road events: 0, Road closures: 0, Avg alert severity: 1.6666666666666667
 - Webcam tags: no_webcam_data
 - Weather: 2°C, snow
 
 Top alerts:
-- **Water Outage at Ponderosa Campground** (Caution, severity 2): The Ponderosa Campground is experiencing a temporary water outage. Please bring all the water you’ll need for your visit, including drinking water....
-- **The Use of GPS is NOT Recommended** (Caution, severity 2): Numerous visitors have been routed to remote trailheads and out-of-the-way roads trying to use GPS to reach the main park area or shuttle stop....
-- **Uber, Lyft, and Other "Taxi" Services** (Information, severity 1): Bandelier is in a remote location, with cell service in the canyon limited to Verizon 4G only. Services like Uber and Lyft will bring you here, but there may be no way to contact a ride out. Please plan your pickup before being dropped off at Bandelier....
+- **North Unit Scenic Drive Closed at Caprock Coulee Trail** (Park Closure, severity 3): Due to winter weather conditions, the North Unit scenic drive is closed at Caprock Coulee (mile 6.5)....
+- **South Unit Address for Mobile Maps – Theodore Roosevelt NP** (Information, severity 1): On all maps used on mobile devices, use the following address to reach the South Unit Visitor Center and Entrance Station 201 East River Road N. Medora, ND 58645...
+- **Petrified Forest Trailhead Access Update: Use Approved Route** (Information, severity 1): Directions to the Petrified Forest trailhead have changed. Please use the approved legal route from I-94, Exit 10 toward Camels Hump Lake and follow the clearly marked posts. This update helps maintain good cooperation with neighbors and respect park boundaries. For precise direc...
 
 ---
 
-## Fort Larned National Historic Site (FOLS)
-_Data fetched at: 2025-12-10T21:44:43.827121Z_
+## Glacier National Park (GLAC)
+_Data fetched at: 2025-12-11T14:00:13.748514Z_
 
-- State: KS
-- Location: lat:38.18047491, long:-99.21836664
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Fort Frederica National Monument (FOFR)
-_Data fetched at: 2025-12-10T21:44:43.481056Z_
-
-- State: GA
-- Location: lat:31.2214699, long:-81.39452014
-- Alerts: 0, Road events: 0, Road closures: 0, Avg alert severity: 0
-- Webcam tags: no_webcam_data
-- Weather: 2°C, snow
-
----
-
-## Ellis Island Part of Statue of Liberty National Monument (ELIS)
-_Data fetched at: 2025-12-10T21:44:38.000626Z_
-
-- State: NJ,NY
-- Location: lat:40.69946, long:-74.0401
-- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 1.0
-- Webcam tags: no_webcam_data
+- State: MT
+- Location: lat:48.68414678, long:-113.8009306
+- Alerts: 1, Road events: 0, Road closures: 0, Avg alert severity: 3.0
+- Webcam tags: low_activity
 - Weather: 2°C, snow
 
 Top alerts:
-- **Temporary Exhibit Closures:** (Information, severity 1): The museum remains open as work progresses to redesign/refurbish exhibit spaces within. Click on the "more >" link below to see which exhibits are currently affected....
+- **Going-to-the-Sun Road Seasonal Closure** (Park Closure, severity 3): Going-to-the-Sun Road is now closed for the season between Avalanche Creek and Jackson Glacier Overlook. Travel on other sections of the road, including for hiker-biker access, may change at any time due to winter weather conditions. Visitors should check road conditions before t...
 
 ---

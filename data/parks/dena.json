@@ -1,0 +1,41 @@
+{
+  "generated_at": "2025-12-11T19:11:32.438186Z",
+  "park": {
+    "name": "Denali National Park & Preserve",
+    "code": "dena",
+    "state": "AK",
+    "latLong": "lat:63.29777484, long:-151.0526568"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Park Operations Altered Due to Pretty Rocks Landslide",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Summer access to facilities and services in Denali remains altered due to the Pretty Rocks Landslide and the associated closure of the Park Road at Mile 43. Check here for more information on what to expect."
+    },
+    {
+      "title": "Road Open To: Mile 3 (Park Headquarters)",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Denali Park Road is currently open to Mile 3, Park Headquarters. Snowy conditions beyond that point prevent vehicle travel, though pedestrian travel is permitted."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity",
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": -10.555555555555555,
+    "conditions": "Mostly Sunny",
+    "wind": "5 mph",
+    "wind_direction": "S",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:32.438195+00:00"
+}

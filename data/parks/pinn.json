@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T19:11:43.850625Z",
+  "park": {
+    "name": "Pinnacles National Park",
+    "code": "pinn",
+    "state": "CA",
+    "latLong": "lat:36.49029208, long:-121.1813607"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "High Crowds & Park Capacity",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "High visitation may require limiting access to Bear Gulch and other parking areas in the park. If all parking lots reach capacity, incoming traffic will not pass the campground until space is available. This occurs most often between 8a and 3p on weekends"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 23.88888888888889,
+    "conditions": "Sunny",
+    "wind": "6 to 9 mph",
+    "wind_direction": "N",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:43.850632+00:00"
+}

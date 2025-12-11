@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T19:11:27.243205Z",
+  "park": {
+    "name": "Big Bend National Park",
+    "code": "bibe",
+    "state": "TX",
+    "latLong": "lat:29.29817767, long:-103.2297897"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.4
+  },
+  "top_alerts": [
+    {
+      "title": "Road Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "River Road East is open from the eastern end to the Glenn Spring Road junction. Glenn Spring Road is open. The paved road between Castolon and Santa Elena Canyon (Park Route 16) is open. River Road is closed west of the Glenn Springs Road junction. Old Ore Road, Hot Springs Road,"
+    },
+    {
+      "title": "Boquillas Crossing Port of Entry is open Friday-Monday 9:00 am to 4:00 pm",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Until further notice, the Boquillas Crossing Port of Entry will be open Friday through Monday, 9:00 am through 4:00 pm. It will not change to winter hours at this time."
+    },
+    {
+      "title": "Pardon Our Dust: Chisos Basin Improvement Projects to Begin May 1, 2026",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Work on two large construction projects in the Chisos Basin will begin in May 2026 and continue for approximately two years. Major disruptions in visitor access to the Chisos Basin are expected during this time. Big Bend National Park will remain OPEN."
+    },
+    {
+      "title": "Big Bend is a NO DRONE Zone",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The use of drones is prohibited in Big Bend National Park. Thank you for preserving the peace and tranquility of Big Bend."
+    },
+    {
+      "title": "Bringing a Pet to Big Bend?",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Bringing your pet to Big Bend National Park will limit some of your park explorations and opportunities. Pets are not allowed on park trails, in the backcountry, or on the river. Pets are allowed only where vehicles can go. Pets may not be left unattended"
+    }
+  ],
+  "webcam_tags": [
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 18.88888888888889,
+    "conditions": "Sunny",
+    "wind": "5 to 10 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:27.243214+00:00"
+}

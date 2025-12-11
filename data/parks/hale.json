@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T19:11:36.047826Z",
+  "park": {
+    "name": "Haleakal\u0101 National Park",
+    "code": "hale",
+    "state": "HI",
+    "latLong": "lat:20.70693015, long:-156.1591775"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.5
+  },
+  "top_alerts": [
+    {
+      "title": "No Water at Hosmer Campground",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "As of September 30, 2025, water at Hosmer Campground in the Summit District is shutoff due to a waterline break. Water is available 24-hours at Headquarters Visitor Center one mile up the road. At this point we don't have an estimate for when repairs will be complete."
+    },
+    {
+      "title": "Expect Long Waits at the Summit Entrance Station Before Sunset",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Due to a high volume of traffic, cars may be temporarily turned around at the gate when capacity is reached.\u00a0Purchasing a pass online does not guarantee entry at sunset. To ensure timely access, arrive 3 hours before sunset.\u00a0"
+    },
+    {
+      "title": "Paving on Crater Road (Route 378)",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Paving has begun on the road to the Summit District. Work will be done in sections between Mile Post 0 in Kula and Haleakal\u0101 entrance through November. Expect delays and leave extra time Monday through Friday, 8 a.m. to 5 p.m."
+    },
+    {
+      "title": "Drive Cautiously - Endangered Birds on Roadway",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "N\u0113n\u0113 (Hawaiian geese) and \u02bbua\u02bbu (Hawaiian petrel) are nesting in the park and may land on or frequent park roads, parking lots, and road leading up to the park. Drivers are reminded to drive at the posted speed limits and exercise caution."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 20.555555555555557,
+    "conditions": "Haze",
+    "wind": "8 to 13 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:36.047835+00:00"
+}

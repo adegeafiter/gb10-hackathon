@@ -1,0 +1,40 @@
+{
+  "generated_at": "2025-12-11T14:28:34.627866Z",
+  "park": {
+    "name": "Yellowstone National Park",
+    "code": "yell",
+    "state": "ID,MT,WY",
+    "latLong": "lat:44.59824417, long:-110.5471695"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Most Park Roads Closed to All Vehicles",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Most roads are closed to prepare for commercially-guided snowcoach and snowmobile travel during the winter season, which will begin December 15 (weather depending). The road between the North and Northeast entrances is the only road open year-round to regular vehicles."
+    },
+    {
+      "title": "Vehicle Entrance Reservation Not Needed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Although an entrance pass is required to enter Yellowstone National Park, vehicle reservations are not needed. You are encouraged to purchase an entrance pass before arriving, but you may also purchase passes at any entrance station upon arrival."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 3.3333333333333335,
+    "conditions": "Mostly Cloudy then Chance Light Snow",
+    "wind": "9 to 16 mph",
+    "wind_direction": "WSW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:34.627876+00:00"
+}

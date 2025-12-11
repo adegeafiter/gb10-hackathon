@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T14:28:12.354292Z",
+  "park": {
+    "name": "Cuyahoga Valley National Park",
+    "code": "cuva",
+    "state": "OH",
+    "latLong": "lat:41.26093905, long:-81.57116722"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Select restrooms",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "As of April 2, 2025, select restrooms are closed until further notice."
+    },
+    {
+      "title": "Former Golf Course Property",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The former golf course property in Peninsula, including a section of the Valley Trail, is closed during environmental remediation."
+    },
+    {
+      "title": "Vehicle Break-in and Theft Warning",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Car break-ins in Cuyahoga Valley have tripled since 2022, resulting in theft of personal items like credit cards. Do not leave valuables in your car. As a last resort, lock items in your trunk before arriving. Thieves target parking lots regularly."
+    },
+    {
+      "title": "Expect Crowding",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Parking lots and popular destinations are crowded especially on weekends and days with warm weather between 10 am and 3 pm."
+    },
+    {
+      "title": "Current East Rim Trail Status",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Click \"more\" to find out if the East Rim trails are open today. In good conditions the trails are open 6 am-11 pm for bikers and as posted for other trail users. In wet or hazardous conditions, the trail will close to all users to prevent damage."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": -1.1111111111111112,
+    "conditions": "Chance Light Snow",
+    "wind": "13 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:12.354308+00:00"
+}

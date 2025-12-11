@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T14:28:23.787742Z",
+  "park": {
+    "name": "Glacier National Park",
+    "code": "glac",
+    "state": "MT",
+    "latLong": "lat:48.68414678, long:-113.8009306"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 3.0
+  },
+  "top_alerts": [
+    {
+      "title": "Going-to-the-Sun Road Seasonal Closure",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Going-to-the-Sun Road is now closed for the season between Avalanche Creek and Jackson Glacier Overlook. Travel on other sections of the road, including for hiker-biker access, may change at any time due to winter weather conditions. Visitors should check road conditions before t"
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": -0.5555555555555556,
+    "conditions": "Chance Heavy Snow",
+    "wind": "10 to 22 mph",
+    "wind_direction": "WSW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:23.787751+00:00"
+}

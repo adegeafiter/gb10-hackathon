@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T19:11:44.696623Z",
+  "park": {
+    "name": "Mount Rainier National Park",
+    "code": "mora",
+    "state": "WA",
+    "latLong": "lat:46.86075416, long:-121.7043885"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 8,
+    "road_closures": 8,
+    "avg_alert_severity": 1.8
+  },
+  "top_alerts": [
+    {
+      "title": "Nisqually Entrance Closure: Gate at Nisqually CLOSED for public safety",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "12/11/2025 The Nisqually entrance road gate is closed for public access due to incoming weather and potential flooding. Please check back later for updates."
+    },
+    {
+      "title": "SR 165 Carbon River/Fairfax Bridge is closed: no access to Carbon River or Mowich Lake.",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "There is NO public access to Carbon River & Mowich Lake from SR 165. The bridge is closed to pedestrians, bicycles and vehicles and there is no alternate route."
+    },
+    {
+      "title": "Winter Season Closures",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The following regular winter season road closures are in place: Westside Road, Paradise Valley Road, Stevens Canyon Road, White River Road, Sunrise Road, State Routes 410/Chinook Pass (between Crystal Mountain Blvd. & Morse Creek) and 123/Cayuse Pass (at the park boundary)."
+    },
+    {
+      "title": "Carter Falls Trail Closed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Until further notice, the Carter Falls Trail is closed because the log footbridge that crosses the Nisqually River has been dislodged and there is no safe water crossing."
+    },
+    {
+      "title": "Ohanapecosh Campground area closed for construction in 2025.",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The entire Ohanapecosh Campground area is CLOSED for the duration of the construction project, including all campsites, visitor center, restrooms, picnic area, & Ohanapecosh river access."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": -1.1111111111111112,
+    "conditions": "Heavy Snow",
+    "wind": "13 to 28 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:44.696631+00:00"
+}

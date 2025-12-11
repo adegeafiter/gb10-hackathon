@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T19:11:40.309271Z",
+  "park": {
+    "name": "Lake Clark National Park & Preserve",
+    "code": "lacl",
+    "state": "AK",
+    "latLong": "lat:60.57405857, long:-153.55535"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Phone Outage",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "We are currently experiencing a disruption in our phone service at Lake Clark National Park and Preserve. Until further notice, please contact us via email for all inquiries and assistance. Email Contact: LACL_Information@nps.gov"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": -18.333333333333332,
+    "conditions": "Clear",
+    "wind": "15 mph",
+    "wind_direction": "N",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:40.309280+00:00"
+}

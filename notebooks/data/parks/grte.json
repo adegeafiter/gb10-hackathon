@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T14:28:17.572637Z",
+  "park": {
+    "name": "Grand Teton National Park",
+    "code": "grte",
+    "state": "WY",
+    "latLong": "lat:43.81853565, long:-110.7054666"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Seasonal Road Closures",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Portions of the Teton Park Road (Taggart Lake TH to Signal Mt.), Moose-Wilson Road (Granite Canyon TH to Death Canyon Road), and other roads are closed to vehicles. Check the Grand Teton Roads page for the latest seasonal and weather related closures. When free of snow, Teton Par"
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 5.555555555555555,
+    "conditions": "Partly Sunny then Slight Chance Rain And Snow",
+    "wind": "7 to 10 mph",
+    "wind_direction": "SSW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:17.572647+00:00"
+}

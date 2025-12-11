@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T14:28:27.190530Z",
+  "park": {
+    "name": "New River Gorge National Park & Preserve",
+    "code": "neri",
+    "state": "WV",
+    "latLong": "lat:37.86878554, long:-80.99956002"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Cunard Road Closure",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Cunard Road is closed through the winter due to ongoing construction. The closure is just beyond the Brooklyn Miner Trail and both the Brooklyn Miner and the Kaymoor trail remain open. The closure is expected to last until the end of March. Check back for updates."
+    },
+    {
+      "title": "Kaymoor Miner's Trail Partial Closure",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "NPS crews are working to improve safety and sustainability of the upper section of the Kaymoor Miner's Trail. The upper portion of the trail will be closed from June 30 thru November 14 on Mondays through Thursday from Kaymoor Top the top of the stairs."
+    },
+    {
+      "title": "Gauley Tailwaters Campground Closure",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Tailwaters Campground in Gauley River National Recreation Area, located below Summersville Dam, will temporarily close from September 2 through September 23 in order to allow for more parking and better river access during the busy Gauley season."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": -3.888888888888889,
+    "conditions": "Slight Chance Light Snow",
+    "wind": "9 to 13 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:27.190540+00:00"
+}

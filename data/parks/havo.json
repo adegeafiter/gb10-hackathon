@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T19:11:42.082080Z",
+  "park": {
+    "name": "Hawai\u02bbi Volcanoes National Park",
+    "code": "havo",
+    "state": "HI",
+    "latLong": "lat:19.3355036, long:-155.4700257"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.8
+  },
+  "top_alerts": [
+    {
+      "title": "Construction Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Expect closures and delays at the summit of K\u012blauea due to a two-year construction project to repair or remove damaged buildings and infrastructure."
+    },
+    {
+      "title": "Temporary Closure of K\u012blauea Iki Trail Western Switchbacks",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "K\u012blauea Iki Trail western switchbacks are closed for repairs Monday thru Thursday 6 a.m. to 4 p.m. The rest of the trail remains open. The entire trail including switchbacks is open outside of those hours. Please use caution. Repairs should be complete by December 31, 2025."
+    },
+    {
+      "title": "K\u012blauea Visitor Center (KVC) Closed for Extensive Renovation",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Welcome Center is now open at Kilauea Military Camp while the K\u012blauea Visitor Center undergoes renovations. Park rangers and the Hawai\u02bbi Pacific Parks Association park store are available from 9 a.m. to 4:45 p.m. daily."
+    },
+    {
+      "title": "K\u012blauea eruption",
+      "category": "Danger",
+      "severity_score": 3,
+      "short_description": "Volcanic activity is episodic, with eruptions separated by pauses lasting several days or more. Eruption can be as short as a few hours. Check webcams and USGS volcano update for current conditions before visiting. Stay safe and follow all regulations."
+    },
+    {
+      "title": "Yellow Jacket (Vespula) Wasp Activity",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Be aware of aggressive ground-nesting yellowjacket wasps. When threatened, leave the area. Do not swat wasps. If stung and you begin to experience serious symptoms or allergic reactions, call 911."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 21.11111111111111,
+    "conditions": "Haze",
+    "wind": "0 to 8 mph",
+    "wind_direction": "ENE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:42.082090+00:00"
+}

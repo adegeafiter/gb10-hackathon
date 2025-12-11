@@ -1,0 +1,40 @@
+{
+  "generated_at": "2025-12-11T19:11:41.169695Z",
+  "park": {
+    "name": "Mesa Verde National Park",
+    "code": "meve",
+    "state": "CO",
+    "latLong": "lat:37.23908345, long:-108.4624032"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.5
+  },
+  "top_alerts": [
+    {
+      "title": "Park Hours may Change due to Winter Storms",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Opening delays or temporary closures due to blowing snow, accumulation, and icy roads are likely when these conditions exist. Roads will reopen when snowplows have cleared them for safe two-way travel. Before visiting, check this page for up-to-date information. Colorado Traction"
+    },
+    {
+      "title": "Cliff Dwellings Are Closed During the Winter and Early Spring Seasons",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Cliff dwelling tours and access to cliff dwellings are closed for the season. Twenty miles (45-minute drive) from the park entrance is the Mesa Verde Museum and Spruce Tree House Overlook. Views of ancestral sites are seen along the Mesa Top Loop Road. Click the link for informat"
+    }
+  ],
+  "webcam_tags": [
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 11.11111111111111,
+    "conditions": "Sunny",
+    "wind": "5 to 10 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:41.169703+00:00"
+}

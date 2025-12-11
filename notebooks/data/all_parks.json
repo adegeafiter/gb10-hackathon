@@ -1,78 +1,92 @@
 {
-  "arho": {
-    "generated_at": "2025-12-10T21:44:23.886472Z",
+  "blca": {
+    "generated_at": "2025-12-11T13:59:48.775097Z",
     "park": {
-      "name": "Arlington House, The Robert E. Lee Memorial",
-      "code": "arho",
-      "state": "VA",
-      "latLong": "lat:38.8822021484, long:-77.0734786987"
+      "name": "Black Canyon Of The Gunnison National Park",
+      "code": "blca",
+      "state": "CO",
+      "latLong": "lat:38.57779869, long:-107.7242756"
     },
     "stats": {
-      "total_alerts": 0,
+      "total_alerts": 4,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 0
+      "avg_alert_severity": 2.0
     },
-    "top_alerts": [],
+    "top_alerts": [
+      {
+        "title": "Winter Closures",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The following areas are closed for the winter season: [1] South Rim Road beyond the visitor center. [2] All North Rim facilities and vehicle access. North Rim Road is closed to vehicles and gated at the park boundary. [3] East Portal Road--the road and its closure are managed by "
+      },
+      {
+        "title": "Long-term Closures Due to Wildfires",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Due to the effects of the 2025 South Rim Fire, the following are closed until further notice: South Rim Campground, East Portal Campground, and Rim Rock Trail from South Rim Campground to Tomichi Point."
+      },
+      {
+        "title": "No Water Available in Park",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Water systems throughout the park have been shut off for the winter season, October to April. Please plan ahead and bring your own drinking water."
+      },
+      {
+        "title": "Cashless Operations",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Black Canyon's operations are now cashless. South Rim Campground is by reservation only via Recreation.gov. East Portal & North Rim campgrounds accept payment for first-come first-served sites ONLY using Scan & Pay through Recreation.gov's mobile app."
+      }
+    ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:23.886479+00:00"
+    "fetched_at": "2025-12-11T13:59:48.775107+00:00"
   },
-  "fofo": {
-    "generated_at": "2025-12-10T21:44:43.563398Z",
+  "grsa": {
+    "generated_at": "2025-12-11T14:00:17.882617Z",
     "park": {
-      "name": "Fort Foote Park",
-      "code": "fofo",
-      "state": "MD",
-      "latLong": "lat:38.76901785, long:-77.02812387"
+      "name": "Great Sand Dunes National Park & Preserve",
+      "code": "grsa",
+      "state": "CO",
+      "latLong": "lat:37.79256812, long:-105.5919572"
     },
     "stats": {
-      "total_alerts": 0,
+      "total_alerts": 2,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 0
+      "avg_alert_severity": 1.0
     },
-    "top_alerts": [],
+    "top_alerts": [
+      {
+        "title": "Medano Pass Winter Season Closures in Effect",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The Medano Pass Primitive Road is closed to through traffic for the winter season."
+      },
+      {
+        "title": "Pi\u00f1on Flats Campground, sites can be reserved 3 months in advance for 2026",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Due to the need for improvements in Pi\u00f1on Flats Campground, sites can be reserved 3 months in advance beginning in 2026."
+      }
+    ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:43.563406+00:00"
-  },
-  "anch": {
-    "generated_at": "2025-12-10T21:44:21.089921Z",
-    "park": {
-      "name": "Alaska Public Lands",
-      "code": "anch",
-      "state": "AK",
-      "latLong": "lat:61.2188, long:-149.894536"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:21.089926+00:00"
+    "fetched_at": "2025-12-11T14:00:17.882626+00:00"
   },
   "kova": {
-    "generated_at": "2025-12-10T21:45:00.957175Z",
+    "generated_at": "2025-12-11T14:00:24.199938Z",
     "park": {
       "name": "Kobuk Valley National Park",
       "code": "kova",
@@ -93,10 +107,10 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:45:00.957186+00:00"
+    "fetched_at": "2025-12-11T14:00:24.199950+00:00"
   },
   "acad": {
-    "generated_at": "2025-12-10T21:44:18.233450Z",
+    "generated_at": "2025-12-11T13:59:49.002688Z",
     "park": {
       "name": "Acadia National Park",
       "code": "acad",
@@ -117,124 +131,15 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:18.233459+00:00"
+    "fetched_at": "2025-12-11T13:59:49.002697+00:00"
   },
-  "fomr": {
-    "generated_at": "2025-12-10T21:44:44.838321Z",
+  "grte": {
+    "generated_at": "2025-12-11T14:00:16.024705Z",
     "park": {
-      "name": "Fort Monroe National Monument",
-      "code": "fomr",
-      "state": "VA",
-      "latLong": "lat:37.01733343, long:-76.30103195"
-    },
-    "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 2.0
-    },
-    "top_alerts": [
-      {
-        "title": "Road Closure and Fishing Pier Impact",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "The Engineer Wharf, one of two fishing piers at Fort Monroe is temporarily closed. The Finger Pier remains open. Also closed is the section of Fenwick Road between Ingalls and the East Gate of the fort. Detour signs will aid travelers around the closure."
-      },
-      {
-        "title": "Reminder: Look Before Parking",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Visitors are reminded to park in marked parking spaces. Parking in the grass or other alternative areas is unauthorized. Please help us #KeepFortMonroeBeautiful."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:44.838329+00:00"
-  },
-  "abli": {
-    "generated_at": "2025-12-10T21:44:17.985178Z",
-    "park": {
-      "name": "Abraham Lincoln Birthplace National Historical Park",
-      "code": "abli",
-      "state": "KY",
-      "latLong": "lat:37.5858662, long:-85.67330523"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:17.985186+00:00"
-  },
-  "alag": {
-    "generated_at": "2025-12-10T21:44:17.985889Z",
-    "park": {
-      "name": "Alagnak Wild River",
-      "code": "alag",
-      "state": "AK",
-      "latLong": "lat:59.05180188, long:-156.112002"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:17.985894+00:00"
-  },
-  "alfl": {
-    "generated_at": "2025-12-10T21:44:17.885021Z",
-    "park": {
-      "name": "Alibates Flint Quarries National Monument",
-      "code": "alfl",
-      "state": "TX",
-      "latLong": "lat:35.5819662, long:-101.6717008"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:17.885030+00:00"
-  },
-  "knri": {
-    "generated_at": "2025-12-10T21:45:00.292930Z",
-    "park": {
-      "name": "Knife River Indian Villages National Historic Site",
-      "code": "knri",
-      "state": "ND",
-      "latLong": "lat:47.3540219, long:-101.3860533"
+      "name": "Grand Teton National Park",
+      "code": "grte",
+      "state": "WY",
+      "latLong": "lat:43.81853565, long:-110.7054666"
     },
     "stats": {
       "total_alerts": 1,
@@ -244,47 +149,219 @@
     },
     "top_alerts": [
       {
-        "title": "Closure: Portion of the Awatixa Trail",
+        "title": "Winter Seasonal Road Closures",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "The river bank section of trail below the Sakakawea Village and continuing upriver to the parking access with is currently closed due to ongoing erosion and project work."
+        "short_description": "Portions of the Teton Park Road (Taggart Lake TH to Signal Mt.), Moose-Wilson Road (Granite Canyon TH to Death Canyon Road), and other roads are closed to vehicles. Check the Grand Teton Roads page for the latest seasonal and weather related closures. When free of snow, Teton Par"
       }
     ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:45:00.292939+00:00"
+    "fetched_at": "2025-12-11T14:00:16.024717+00:00"
   },
-  "agfo": {
-    "generated_at": "2025-12-10T21:44:17.986480Z",
+  "grsm": {
+    "generated_at": "2025-12-11T14:00:19.093741Z",
     "park": {
-      "name": "Agate Fossil Beds National Monument",
-      "code": "agfo",
-      "state": "NE",
-      "latLong": "lat:42.42170419, long:-103.753886"
+      "name": "Great Smoky Mountains National Park",
+      "code": "grsm",
+      "state": "NC,TN",
+      "latLong": "lat:35.60116374, long:-83.50818326"
     },
     "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
+      "total_alerts": 6,
+      "total_roadevents": 23,
+      "road_closures": 23,
+      "avg_alert_severity": 2.6666666666666665
     },
     "top_alerts": [
       {
-        "title": "No Fuel Services",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Fuel up before visiting! Agate Fossil Beds National Monument is 30-50 miles from the nearest service stations."
+        "title": "Highway 441/Newfound Gap Road is closed.",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "US 441/Newfound Gap Road between Gatlinburg, TN and Cherokee, NC is closed due to weather conditions."
       },
       {
-        "title": "Limited Cell Phone Coverage",
+        "title": "Seasonal road closures",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The following roads are closed for the season: Kuwohi Road, Roaring Fork Motor Nature Trail, Little Greenbrier Road, Heintooga Ridge Road, Parson Branch Road, and Rich Mountain Road."
+      },
+      {
+        "title": "Park Headquarters Road closed",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Park Headquarters Road is closed due to rehabilitation work on the Sugarlands water and wastewater systems. The Gatlinburg Trail is partially open. Visitors can access this trail from the Gatlinburg trailhead."
+      },
+      {
+        "title": "Straight Fork and the one-way section of Balsam Mountain Road closed.",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Straight Fork and the one-way section of Balsam Mountain Road (Heintooga Round-Bottom Road) are closed."
+      },
+      {
+        "title": "Old NC 284 is closed from Cataloochee Creek to Cataloochee Valley",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Old NC 284 is open from Big Creek to Cataloochee creek, however there is no access to Cataloochee Valley via Old NC 284 due to road damage. Visitors may access Cataloochee Valley via Old Cataloochee Turnpike."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity",
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:19.093753+00:00"
+  },
+  "isro": {
+    "generated_at": "2025-12-11T14:00:31.522103Z",
+    "park": {
+      "name": "Isle Royale National Park",
+      "code": "isro",
+      "state": "MI",
+      "latLong": "lat:48.01145819, long:-88.82780657"
+    },
+    "stats": {
+      "total_alerts": 3,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.6666666666666665
+    },
+    "top_alerts": [
+      {
+        "title": "Visitor Centers are Closed for the Season",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "All park visitor centers have closed for the season. This includes the Houghton, Rock Harbor, & Windigo/Ozaagaateng Visitor Centers."
+      },
+      {
+        "title": "Isle Royale National Park to Reopen April 16, 2026",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "From November 1 - April 15 annually, Isle Royale and its surrounding islands are closed to all visitors. Lake Superior waters are open to navigation. All islands reopen April 16. Call (906) 482-0984 to discuss trip planning, obtain permits, or pay fees."
+      },
+      {
+        "title": "New Food Storage Guidelines to Reduce Human - Wildlife Interactions",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "In response to wolves accessing human food and garbage in and around Rock Harbor and campgrounds located on the east end of the island, new food storage guidelines to ensure the safety of visitors and wildlife are in effect."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:31.522115+00:00"
+  },
+  "olym": {
+    "generated_at": "2025-12-11T14:00:25.836560Z",
+    "park": {
+      "name": "Olympic National Park",
+      "code": "olym",
+      "state": "WA",
+      "latLong": "lat:47.80392754, long:-123.6663848"
+    },
+    "stats": {
+      "total_alerts": 6,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 1.8333333333333333
+    },
+    "top_alerts": [
+      {
+        "title": "Hoh Rain Forest Closed 12/10/25",
+        "category": "Danger",
+        "severity_score": 3,
+        "short_description": "The Hoh Rain Forest area is closed due to localized flooding on the roadway. This alert will be updated as conditions change."
+      },
+      {
+        "title": "North Shore Road Closed 12/10/25",
+        "category": "Danger",
+        "severity_score": 3,
+        "short_description": "North Shore Road is closed at mile marker 8 due to localized flooding. This alert will be updated as conditions change."
+      },
+      {
+        "title": "Hurricane Ridge Road Status 12/8 - 12/11 - Closed",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Hurricane Ridge Road is closed Monday, December 8 through Thursday, December 11, 2025."
+      },
+      {
+        "title": "Staircase and Surrounding Wilderness Areas Closed due to Bear Gulch Fire",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Cell phone voice and data coverage is very limited in the park and surrounding area. Free visitor WiFi is available in the visitor center."
+        "short_description": "For a full list of closed trails and campsites, visit our Fire Conditions and Updates page. For fire news releases and maps, visit the Bear Gulch Fire InciWeb page."
+      },
+      {
+        "title": "South Shore Quinault Road Closed Outside of Park Boundary",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "South Shore Road \u2013 which is maintained by Jefferson County \u2013 is closed due to a major wash-out. For more information, visit the Jefferson County website."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:25.836572+00:00"
+  },
+  "noca": {
+    "generated_at": "2025-12-11T14:00:24.866214Z",
+    "park": {
+      "name": "North Cascades National Park",
+      "code": "noca",
+      "state": "WA",
+      "latLong": "lat:48.71171756, long:-121.2069423"
+    },
+    "stats": {
+      "total_alerts": 7,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.5714285714285716
+    },
+    "top_alerts": [
+      {
+        "title": "Cascade River Road Winter Closure",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Cascade River Road is closed to vehicles at milepost 21 (Johnson Cabin) two miles before the trailhead. Foot and bicycle traffic is permitted beyond the gate."
+      },
+      {
+        "title": "State Route 20 Closed MP 134 for the Winter Season",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "State Route 20 is closed at MP 134 (Ross Dam Trailhead) for the winter season. For more information click the link to the WSDOT real time map."
+      },
+      {
+        "title": "Hozomeen Gate Remains Closed",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Until further notice, the gate at Hozomeen will remain closed; vehicle and foot traffic across the US/Canada border is prohibited. Visitors must enter through a designated port of entry."
+      },
+      {
+        "title": "Fire Closures - Trail, Area, and Camp Closures",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "For closures due to fire activity visit the Fire Closures page, including trail, area, and camp closures for current and post fire conditions."
+      },
+      {
+        "title": "Stehekin Flash Flood and Debris Flow Area",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "The Stehekin area is prone to flooding, which increases in a post-fire environment. Know before you go \u2013 visit the Post Fire Safety page for information on what to do in a flash flood and debris flow area"
       }
     ],
     "webcam_tags": [
@@ -294,82 +371,10 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:17.986487+00:00"
-  },
-  "fous": {
-    "generated_at": "2025-12-10T21:44:47.069965Z",
-    "park": {
-      "name": "Fort Union Trading Post National Historic Site",
-      "code": "fous",
-      "state": "MT,ND",
-      "latLong": "lat:48.00075828, long:-104.0375238"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:47.069976+00:00"
-  },
-  "elte": {
-    "generated_at": "2025-12-10T21:44:39.105581Z",
-    "park": {
-      "name": "El Camino Real de los Tejas National Historic Trail",
-      "code": "elte",
-      "state": "TX,LA",
-      "latLong": "lat:30.0922964581, long:-97.3397666725"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:39.105587+00:00"
-  },
-  "frst": {
-    "generated_at": "2025-12-10T21:44:48.388230Z",
-    "park": {
-      "name": "First State National Historical Park",
-      "code": "frst",
-      "state": "DE,PA",
-      "latLong": "lat:39.83076929, long:-75.56353942"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:48.388237+00:00"
+    "fetched_at": "2025-12-11T14:00:24.866223+00:00"
   },
   "lacl": {
-    "generated_at": "2025-12-10T21:45:01.135908Z",
+    "generated_at": "2025-12-11T14:00:23.836709Z",
     "park": {
       "name": "Lake Clark National Park & Preserve",
       "code": "lacl",
@@ -397,205 +402,52 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:45:01.135917+00:00"
+    "fetched_at": "2025-12-11T14:00:23.836717+00:00"
   },
-  "arch": {
-    "generated_at": "2025-12-10T21:44:23.876499Z",
+  "sagu": {
+    "generated_at": "2025-12-11T14:00:26.977273Z",
     "park": {
-      "name": "Arches National Park",
-      "code": "arch",
-      "state": "UT",
-      "latLong": "lat:38.72261844, long:-109.5863666"
+      "name": "Saguaro National Park",
+      "code": "sagu",
+      "state": "AZ",
+      "latLong": "lat:32.20909636, long:-110.7574974"
     },
     "stats": {
-      "total_alerts": 0,
+      "total_alerts": 5,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "webcam_error",
-      "low_activity"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:23.876508+00:00"
-  },
-  "kaww": {
-    "generated_at": "2025-12-10T21:44:59.483602Z",
-    "park": {
-      "name": "Katahdin Woods and Waters National Monument",
-      "code": "kaww",
-      "state": "ME",
-      "latLong": "lat:45.9567565918, long:-68.7122879028"
-    },
-    "stats": {
-      "total_alerts": 4,
-      "total_roadevents": 4,
-      "road_closures": 4,
-      "avg_alert_severity": 2.5
+      "avg_alert_severity": 1.4
     },
     "top_alerts": [
       {
-        "title": "Loop Road and North Entrance Seasonal Closures",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "The Loop Road and North Entrance are closed to motorized vehicles until May 2026. These areas are accessible by foot, bike, ski, and snowshoe. Restrooms and campsites are accessible but not maintained in the off-season. Learn more about winter recreation and seasonal closures bel"
-      },
-      {
-        "title": "Katahdin Overlook Construction Closure",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "The Katahdin Overlook is currently closed for construction. Visitors are not permitted in the overlook area due to construction hazards. All other locations on the Loop Road are accessible by motor vehicles seasonally and by foot year round."
-      },
-      {
-        "title": "Increased Logging Activity",
+        "title": "Rabies potential in and around the park",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "Logging trucks and other large machinery will be active on portions of Swift Brook and Roberts Road for an undetermined amount of time. Please use caution when driving. Always pull over for logging trucks and only continue driving when it is deemed safe."
+        "short_description": "Incidents of rabies are on the rise across Arizona. Beware of your surroundings & take caution when out with pets. Report unusual wildlife behavior to park staff. All pets must be on leash and on pet friendly trails while in the park."
       },
       {
-        "title": "Hunting Season Begins August 23rd",
+        "title": "Mica View Trail work",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "Hunting season is upon us! Please stay alert and be mindful of the rights of lawful hunters. Hunting is permitted only East of the East Branch of the Penobscot River, but it is advised to wear high visibility clothing on all monument land."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:59.483614+00:00"
-  },
-  "edis": {
-    "generated_at": "2025-12-10T21:44:38.018512Z",
-    "park": {
-      "name": "Thomas Edison National Historical Park",
-      "code": "edis",
-      "state": "NJ",
-      "latLong": "lat:40.78549896, long:-74.23821139"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:38.018516+00:00"
-  },
-  "beol": {
-    "generated_at": "2025-12-10T21:44:26.193546Z",
-    "park": {
-      "name": "Bent's Old Fort National Historic Site",
-      "code": "beol",
-      "state": "CO",
-      "latLong": "lat:38.03977546, long:-103.4266499"
-    },
-    "stats": {
-      "total_alerts": 4,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.5
-    },
-    "top_alerts": [
-      {
-        "title": "Capacity Restrictions at the Reconstructed Fort",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "The design of the reconstructed fort fails to meet accessibility, fire, and life-safety requirements of 1976. A lack of code compliant components such as emergency lighting, illuminated exit signage, panic hardware on doors, and outwardly swinging exit doors results in a limitati"
+        "short_description": "Resurfacing of Mica View Trail has been postponed due to material delays. This project is a high priority & we will resume work as soon as we are able. The trail will remain open as we wait, though surfacing work has already begun. Proceed with caution."
       },
       {
-        "title": "Plaza Access to Reconstructed Fort",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "Entry into the reconstructed fort is limited to the central plaza on scheduled days. For your safety respect all closures and restrictions. Guided tours provide access into additional areas."
-      },
-      {
-        "title": "Guided Tours at the Reconstructed Fort",
+        "title": "RV and trailer precautions: be aware of vehicle restrictions before visit.",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Regularly scheduled guided tours provide access into furnished rooms and explore the fort\u2019s role in Westward Expansion and the reconstruction of the fort in 1976."
+        "short_description": "As the busy season ramps up, traffic will be denser and can result in delays and complications particularly for owners of longer vehicles. The Tucson Mountain District (west side) of the park can accommodate vehicles up to 28 ft in total length on the loop drive and has RV parkin"
       },
       {
-        "title": "A Short Walk is Required to Reach the Fort",
+        "title": "Vehicle Break-Ins",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "A 1/4 mile (1,275 feet) walk on a paved trail from the parking area is required to reach the gate of the fort. At the end of your visit, you'll return to your vehicle along the same path."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:26.193551+00:00"
-  },
-  "flni": {
-    "generated_at": "2025-12-10T21:44:41.029192Z",
-    "park": {
-      "name": "Flight 93 National Memorial",
-      "code": "flni",
-      "state": "PA",
-      "latLong": "lat:40.06061476, long:-78.89456905"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:41.029200+00:00"
-  },
-  "appa": {
-    "generated_at": "2025-12-10T21:44:23.271264Z",
-    "park": {
-      "name": "Appalachian National Scenic Trail",
-      "code": "appa",
-      "state": "CT,GA,MA,MD,ME,NC,NH,NJ,NY,PA,TN,VA,VT,WV",
-      "latLong": "lat:40.41029575, long:-76.4337548"
-    },
-    "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 2.5
-    },
-    "top_alerts": [
-      {
-        "title": "List of trail closures post-Hurricane Helene",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "Many closures remain on the Trail following Hurricane Helene's devastation. This will remain true for the foreseeable future. Visit the Appalachian Trail Conservancy (ATC) website for an up-to-date list of closures. OBSERVE ALL CLOSURES. Stay safe!"
+        "short_description": "Saguaro National Park is an urban park. Vehicle break-ins have occurred at trailheads around the park. Don't make yourself a target. Leave valuables at home, secure your vehicle, and report any suspicious activity."
       },
       {
-        "title": "Black Bears Frequenting the McAfee Knob Area in Virginia",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "Human-habituated bears have been frequently spotted in the McAfee Knob Area. Allowing bears access to human food or garbage causes it to lose its fear of humans. Follow all food storage regulations, use provided food lockers and never feed a bear."
+        "title": "Rideshare services should be used with caution if visiting the Tucson Mountain District",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Rideshare services will drop visitors off at the park, but usually will not pick them back up. To avoid being stranded in the park, coordinate two-way trips before using rideshares to visit the West side. No major trails start at the visitor center."
       }
     ],
     "webcam_tags": [
@@ -605,63 +457,15 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:23.271270+00:00"
+    "fetched_at": "2025-12-11T14:00:26.977282+00:00"
   },
-  "anac": {
-    "generated_at": "2025-12-10T21:44:21.080030Z",
+  "wica": {
+    "generated_at": "2025-12-11T14:00:29.506407Z",
     "park": {
-      "name": "Anacostia Park",
-      "code": "anac",
-      "state": "DC",
-      "latLong": "lat:38.8782, long:-76.9703"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:21.080038+00:00"
-  },
-  "euon": {
-    "generated_at": "2025-12-10T21:44:40.374184Z",
-    "park": {
-      "name": "Eugene O'Neill National Historic Site",
-      "code": "euon",
-      "state": "CA",
-      "latLong": "lat:37.82604456, long:-122.0271566"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:40.374192+00:00"
-  },
-  "amch": {
-    "generated_at": "2025-12-10T21:44:20.511678Z",
-    "park": {
-      "name": "Amache National Historic Site",
-      "code": "amch",
-      "state": "CO",
-      "latLong": "lat:38.04962, long:-102.32903"
+      "name": "Wind Cave National Park",
+      "code": "wica",
+      "state": "SD",
+      "latLong": "lat:43.58012365, long:-103.4394709"
     },
     "stats": {
       "total_alerts": 3,
@@ -671,22 +475,22 @@
     },
     "top_alerts": [
       {
-        "title": "Road Damage",
+        "title": "Tree Thinning Project Will Cause Short Delays Starting September 28, 2025",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "Due to damage from heavy rains, some roads may require high clearance or 4x4 vehicles for passage. Please use caution when approaching and driving on roadways. Trailers over 30 feet not advised."
+        "short_description": "Expect one-way traffic with short delays along Highways 87 and 385 while contractors remove pine saplings to improve visibility and safety along roadways. A pilot car will lead vehicles through the project area. The project begins on Sunday, September 28, and continues until comp"
       },
       {
-        "title": "No Visitor Center",
+        "title": "Centennial Trailhead Parking",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Currently, there is no visitor center for Amache National Historic Site. There is a museum in the town of Granada that is operated by Amache Preservation Society. Learn more at amache.org"
+        "short_description": "Reminder: Overnight parking without a camping permit is prohibited. Permits are not issued specifically for parking. Shuttles are available in the Black Hills for through hikers on the Centennial Trail."
       },
       {
-        "title": "Limited Cell Phone Coverage",
+        "title": "Wind Cave moves to cashless fee collection",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Cell phone voice and data coverage is very limited in the park and surrounding area."
+        "short_description": "Payments for cave tours, campground fees, as well as Interagency Passes at Wind Cave National Park, will be by credit/ debit cards or digital payments only. Cash and check payments will no longer be accepted."
       }
     ],
     "webcam_tags": [
@@ -696,15 +500,15 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:20.511686+00:00"
+    "fetched_at": "2025-12-11T14:00:29.506417+00:00"
   },
-  "foda": {
-    "generated_at": "2025-12-10T21:44:42.246751Z",
+  "hale": {
+    "generated_at": "2025-12-11T14:00:18.916936Z",
     "park": {
-      "name": "Fort Davis National Historic Site",
-      "code": "foda",
-      "state": "TX",
-      "latLong": "lat:30.59930381, long:-103.8961904"
+      "name": "Haleakal\u0101 National Park",
+      "code": "hale",
+      "state": "HI",
+      "latLong": "lat:20.70693015, long:-156.1591775"
     },
     "stats": {
       "total_alerts": 4,
@@ -714,28 +518,145 @@
     },
     "top_alerts": [
       {
-        "title": "Park Closed Christmas Day",
+        "title": "No Water at Hosmer Campground",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "As of September 30, 2025, water at Hosmer Campground in the Summit District is shutoff due to a waterline break. Water is available 24-hours at Headquarters Visitor Center one mile up the road. At this point we don't have an estimate for when repairs will be complete."
+      },
+      {
+        "title": "Expect Long Waits at the Summit Entrance Station Before Sunset",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Due to a high volume of traffic, cars may be temporarily turned around at the gate when capacity is reached.\u00a0Purchasing a pass online does not guarantee entry at sunset. To ensure timely access, arrive 3 hours before sunset.\u00a0"
+      },
+      {
+        "title": "Paving on Crater Road (Route 378)",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Paving has begun on the road to the Summit District. Work will be done in sections between Mile Post 0 in Kula and Haleakal\u0101 entrance through November. Expect delays and leave extra time Monday through Friday, 8 a.m. to 5 p.m."
+      },
+      {
+        "title": "Drive Cautiously - Endangered Birds on Roadway",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "N\u0113n\u0113 (Hawaiian geese) and \u02bbua\u02bbu (Hawaiian petrel) are nesting in the park and may land on or frequent park roads, parking lots, and road leading up to the park. Drivers are reminded to drive at the posted speed limits and exercise caution."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:18.916950+00:00"
+  },
+  "brca": {
+    "generated_at": "2025-12-11T13:59:47.628514Z",
+    "park": {
+      "name": "Bryce Canyon National Park",
+      "code": "brca",
+      "state": "UT",
+      "latLong": "lat:37.58399144, long:-112.1826689"
+    },
+    "stats": {
+      "total_alerts": 1,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 3.0
+    },
+    "top_alerts": [
+      {
+        "title": "Winter Season Closures",
         "category": "Park Closure",
         "severity_score": 3,
-        "short_description": "Fort Davis National Historic Site will be CLOSED Christmas Day Thursday, December 25, 2025. We will reopen on Friday, December 26, 2025. Happy Holidays from all of the staff at Fort Davis National Historic Site."
+        "short_description": "The Wall Street side of the Navajo Loop Trail is closed. The roads to Paria View and Fairyland Point are closed to vehicles."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T13:59:47.628525+00:00"
+  },
+  "seki": {
+    "generated_at": "2025-12-11T14:00:28.129215Z",
+    "park": {
+      "name": "Sequoia & Kings Canyon National Parks",
+      "code": "seki",
+      "state": "CA",
+      "latLong": "lat:36.71277299, long:-118.587429"
+    },
+    "stats": {
+      "total_alerts": 2,
+      "total_roadevents": 28,
+      "road_closures": 28,
+      "avg_alert_severity": 3.0
+    },
+    "top_alerts": [
+      {
+        "title": "Winter Seasonal Road Closures",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The following roads are closed for the winter season or due to current snow conditions: Mineral King Rd, Highway 180 between Grant Grove and Cedar Grove, Main Sherman Tree Parking, and Panoramic Point Road."
       },
       {
-        "title": "Cashless Fee Collection Exercise",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Fort Davis National Historic Site to begin 6-month cashless fee collection exercise starting Monday November 18, 2024. Transition to electronic payments reduces transaction times, saves money, and improves accountability."
+        "title": "A Few Small Roads Closed Due to Roadway Damage",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "These roads are closed due to roadway damage during past storm events and/or repairs to roadway damage: Middle Fork Rd, Redwood Canyon Rd, South Fork Rd, Crystal Cave Rd"
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:28.129227+00:00"
+  },
+  "indu": {
+    "generated_at": "2025-12-11T14:00:18.466058Z",
+    "park": {
+      "name": "Indiana Dunes National Park",
+      "code": "indu",
+      "state": "IN",
+      "latLong": "lat:41.63765525, long:-87.09647445"
+    },
+    "stats": {
+      "total_alerts": 4,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.25
+    },
+    "top_alerts": [
+      {
+        "title": "Temporary Closure: Indiana Dunes Visitor Center",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The Indiana Dunes Visitor Center will be closed Wednesday, December 10th, 2025, and possibly Thursday and Friday, December 11th and 12th. Our alternate visitor center location is at the Paul H. Douglas Center for Environmental Education, located at 100 North Lake Street, Gary, IN"
       },
       {
-        "title": "Fort Davis NHS is a NO DRONE Zone!",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The use of drones is prohibited at Fort Davis National Historic Site. Thank you for preserving the cultural landscape."
+        "title": "Closure of Marquette Trail",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The Marquette Trail from the Paul H. Douglas Center to West Beach is closed March 19 through the year's end for a paving project. There will be no public access during this time. The Paul H. Douglas Trail (Miller Woods Trail) remains open."
       },
       {
-        "title": "Fort Davis NHS is in the Central Time Zone",
+        "title": "Partial Closures of Calumet Bike Trail",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Due to recent re-construction efforts, partial closures of the Calumet Bike Trail will be in effect through this fall and sometime next year. Please use caution if riding on the trail (see below) and off the trail (because of the closures)."
+      },
+      {
+        "title": "Partial Trail Closure at Portage Lakefront and Riverwalk",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Fort Davis National Historic Site is located in the Central Time Zone. The park is open 8:00 am until 5:00 pm (Central Time). The Visitor Center closes at 4:30pm. The Main Gate locks at 5:00pm."
+        "short_description": "Closed portion of Portage Lakefront and Riverwalk Trail along Burns Waterway due to unsafe conditions from erosional damage. This trail portion will remain closed while funding is sought for repair work. Pier access remains open on either side of closure."
       }
     ],
     "webcam_tags": [
@@ -745,10 +666,65 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:42.246764+00:00"
+    "fetched_at": "2025-12-11T14:00:18.466069+00:00"
+  },
+  "shen": {
+    "generated_at": "2025-12-11T14:00:27.659740Z",
+    "park": {
+      "name": "Shenandoah National Park",
+      "code": "shen",
+      "state": "VA",
+      "latLong": "lat:38.49236644, long:-78.46907715"
+    },
+    "stats": {
+      "total_alerts": 6,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 1.3333333333333333
+    },
+    "top_alerts": [
+      {
+        "title": "Big Meadows Gas Pumps Out of Service",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Gas pumps at Big Meadows Wayside are currently out of service (mile 51). Visitors should fill up their tanks before entering the Park."
+      },
+      {
+        "title": "Parking at Boundary Access Areas",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Visitors are reminded to park in designated parking areas when accessing the park via boundary trailheads. Parking in unauthorized locations may result in your vehicle being towed at the owner's expense. Park on the right side of the road approaching Thompson Hollow. Parking is a"
+      },
+      {
+        "title": "Get Skyline Drive Status Updates",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Sign up for Shenandoah Alerts by texting SHENALERTS to 888777. Any time there are closures, re-openings, or other important safety-related alerts, subscribers will receive a notification via text. You may unsubscribe at any time."
+      },
+      {
+        "title": "Shenandoah National Park Moves to Fully Cashless Fee Collection July 1",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "On July 1, 2025, the park transitioned to a fully cashless system at our fee entrance stations. Only credit cards, debit cards, or mobile payments will be accepted."
+      },
+      {
+        "title": "Charging Stations are Currently Unavailable",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The charging stations at Skyland are currently out of service."
+      }
+    ],
+    "webcam_tags": [
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:27.659751+00:00"
   },
   "havo": {
-    "generated_at": "2025-12-10T21:44:59.543863Z",
+    "generated_at": "2025-12-11T14:00:19.279659Z",
     "park": {
       "name": "Hawai\u02bbi Volcanoes National Park",
       "code": "havo",
@@ -800,15 +776,53 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:59.543874+00:00"
+    "fetched_at": "2025-12-11T14:00:19.279670+00:00"
   },
-  "bawa": {
-    "generated_at": "2025-12-10T21:44:25.643570Z",
+  "yose": {
+    "generated_at": "2025-12-11T14:00:33.044880Z",
     "park": {
-      "name": "Baltimore-Washington Parkway",
-      "code": "bawa",
-      "state": "MD",
-      "latLong": "lat:39.02604289, long:-76.85410921"
+      "name": "Yosemite National Park",
+      "code": "yose",
+      "state": "CA",
+      "latLong": "lat:37.84883288, long:-119.5571873"
+    },
+    "stats": {
+      "total_alerts": 2,
+      "total_roadevents": 4,
+      "road_closures": 4,
+      "avg_alert_severity": 3.0
+    },
+    "top_alerts": [
+      {
+        "title": "Vernal and Nevada Falls trail closures",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Blasting for trail repair on the John Muir Trail will result in trail closures on some weekdays. The only access in this area during these times will be to Vernal Fall footbridge and Clark Point, with no access to the top of Vernal Fall or Nevada Fall. The full Mist Trail, the Jo"
+      },
+      {
+        "title": "Tioga Rd (Hwy 120 through the park) and Glacier Point Rd temporarily closed",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are temporarily closed due to snow. Snow is possible on other roads; be prepared for tire chain requirements and other road closures. Call 209/372-0200 (then 1, 1) to check road conditions."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity",
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:33.044892+00:00"
+  },
+  "voya": {
+    "generated_at": "2025-12-11T14:00:29.408233Z",
+    "park": {
+      "name": "Voyageurs National Park",
+      "code": "voya",
+      "state": "MN",
+      "latLong": "lat:48.48370609, long:-92.8382913"
     },
     "stats": {
       "total_alerts": 0,
@@ -824,58 +838,133 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:25.643579+00:00"
+    "fetched_at": "2025-12-11T14:00:29.408242+00:00"
   },
-  "afam": {
-    "generated_at": "2025-12-10T21:44:17.695602Z",
+  "lavo": {
+    "generated_at": "2025-12-11T14:00:24.801070Z",
     "park": {
-      "name": "African American Civil War Memorial",
-      "code": "afam",
-      "state": "DC",
-      "latLong": "lat:38.9166, long:-77.026"
+      "name": "Lassen Volcanic National Park",
+      "code": "lavo",
+      "state": "CA",
+      "latLong": "lat:40.49354575, long:-121.4075993"
     },
     "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
+      "total_alerts": 4,
+      "total_roadevents": 10,
+      "road_closures": 10,
+      "avg_alert_severity": 2.0
     },
-    "top_alerts": [],
+    "top_alerts": [
+      {
+        "title": "Lassen National Park Highway Closed for Winter",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The main park road (Hwy 89) is closed at Kohm Yah-mah-nee Visitor Center (southwest entrance) and Devastated Area (northwest entrance) for the snow season. Please use caution if driving to the park and check weather forecasts."
+      },
+      {
+        "title": "Roads to Butte Lake, Juniper Lake, and Warner Valley May Be Impassible",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Road access to the Butte Lake, Juniper Lake, and Warner Valley areas of the park may be impassible due to snow and mud. Check local weather forecasts before recreating; be prepared for wet, muddy, or snowy conditions."
+      },
+      {
+        "title": "Lasting Effects from 2021 Dixie Fire",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Some facilities, infrastructure, and areas remain closed; please adhere to all closure signs. In re-opened areas, hazards like fallen trees, loose/falling rock, undefined trails, and hidden stump holes exist. Click more to learn about burned area safety."
+      },
+      {
+        "title": "Visitor Phone Line Intermittent",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "You may experience problems reaching park staff via the main visitor phone line which functions intermittently. You may email the park at lavo_information@nps.gov with general park questions."
+      }
+    ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:17.695609+00:00"
+    "fetched_at": "2025-12-11T14:00:24.801082+00:00"
   },
-  "fola": {
-    "generated_at": "2025-12-10T21:44:43.630228Z",
+  "pefo": {
+    "generated_at": "2025-12-11T14:00:26.614293Z",
     "park": {
-      "name": "Fort Laramie National Historic Site",
-      "code": "fola",
-      "state": "WY",
-      "latLong": "lat:42.20301694, long:-104.5459112"
+      "name": "Petrified Forest National Park",
+      "code": "pefo",
+      "state": "AZ",
+      "latLong": "lat:34.98387664, long:-109.7877678"
     },
     "stats": {
-      "total_alerts": 0,
+      "total_alerts": 2,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 0
+      "avg_alert_severity": 1.0
     },
-    "top_alerts": [],
+    "top_alerts": [
+      {
+        "title": "Park Headquarters Phones are Down",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Phones at park headquarters are currently down. Please call a visitor center at 928-524-6822 or 928-524-3522 between 8 am and 5 pm. You can also send us an email at pefo_information@nps.gov."
+      },
+      {
+        "title": "Painted Desert Visitor Center Temporary Closure and Relocation",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "In anticipation of a major construction project the Painted Desert Visitor Center on the north side of park will be closed starting 7/23/25. Visitor center operations will be located at the Painted Desert Inn, two miles past the entrance station."
+      }
+    ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:43.630236+00:00"
+    "fetched_at": "2025-12-11T14:00:26.614304+00:00"
+  },
+  "kefj": {
+    "generated_at": "2025-12-11T14:00:21.283858Z",
+    "park": {
+      "name": "Kenai Fjords National Park",
+      "code": "kefj",
+      "state": "AK",
+      "latLong": "lat:59.81804414, long:-150.106502"
+    },
+    "stats": {
+      "total_alerts": 2,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.5
+    },
+    "top_alerts": [
+      {
+        "title": "Canyon from Toe of Exit Glacier to the Outwash Plain",
+        "category": "Danger",
+        "severity_score": 3,
+        "short_description": "The canyon from the toe of Exit Glacier to where Exit Creek opens into the Outwash Plain is susceptible to sudden outburst flood events. These events produce sudden surges of water, ice and rock. For your safety please stick to designated park trails."
+      },
+      {
+        "title": "Use Caution in and around Pedersen Lagoon",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "On August 7, 2024, a landslide triggered tsunami washed over portions of Pedersen Lagoon near Aialik Bay (59.8842N, -149.7309W). We recommend caution for those visiting the area in and around Pedersen Lagoon. Click more for additional information."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:21.283869+00:00"
   },
   "deva": {
-    "generated_at": "2025-12-10T21:44:37.074679Z",
+    "generated_at": "2025-12-11T14:00:06.560550Z",
     "park": {
       "name": "Death Valley National Park",
       "code": "deva",
@@ -909,15 +998,304 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:37.074691+00:00"
+    "fetched_at": "2025-12-11T14:00:06.560562+00:00"
   },
-  "gicl": {
-    "generated_at": "2025-12-10T21:44:49.589598Z",
+  "whsa": {
+    "generated_at": "2025-12-11T14:00:29.460723Z",
     "park": {
-      "name": "Gila Cliff Dwellings National Monument",
-      "code": "gicl",
+      "name": "White Sands National Park",
+      "code": "whsa",
       "state": "NM",
-      "latLong": "lat:33.22715258, long:-108.2706711"
+      "latLong": "lat:32.77907858, long:-106.3333461"
+    },
+    "stats": {
+      "total_alerts": 6,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 1.3333333333333333
+    },
+    "top_alerts": [
+      {
+        "title": "Dunes Drive Safety Corridor",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Dunes Drive is open. A safety corridor is in effect between mile marker 3 and 5.5 along Dunes Drive. Visitors may drive but not stop or exit their vehicle in this area."
+      },
+      {
+        "title": "No Horse-Riding or Pack Animal Permits Issued Until Further Notice",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Horse-riding and pack animal permits will not be issued until further notice. Horses and pack animals should not be brought into the park until permits resume."
+      },
+      {
+        "title": "Backcountry Camping Closed",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Backcountry camping at the park is closed. There is no established opening date at this time."
+      },
+      {
+        "title": "Interdune Boardwalk Closed",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Due to the active safety corridor, the Interdune Boardwalk is closed. Please visit the park visitor center to learn about other options during your visit."
+      },
+      {
+        "title": "Park Closures",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "From time to time the missile range that surrounds the park performs military testing that may require the closure of the park or Highway 70. Please plan your visit around upcoming military tests."
+      }
+    ],
+    "webcam_tags": [
+      "no_webcam_data"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:29.460733+00:00"
+  },
+  "jotr": {
+    "generated_at": "2025-12-11T14:00:18.666354Z",
+    "park": {
+      "name": "Joshua Tree National Park",
+      "code": "jotr",
+      "state": "CA",
+      "latLong": "lat:33.91418525, long:-115.8398125"
+    },
+    "stats": {
+      "total_alerts": 2,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.0
+    },
+    "top_alerts": [
+      {
+        "title": "Oasis of Mara Trail Partial Closure",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Due to a heavy flooding event, the Oasis of Mara Trail is closed passed the Oasis."
+      },
+      {
+        "title": "Inaccurate Third-Party Apps",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Some third-party hiking apps are providing inaccurate trail and safety information to users. Please use the official NPS app for accurate information."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:18.666364+00:00"
+  },
+  "dena": {
+    "generated_at": "2025-12-11T14:00:15.165142Z",
+    "park": {
+      "name": "Denali National Park & Preserve",
+      "code": "dena",
+      "state": "AK",
+      "latLong": "lat:63.29777484, long:-151.0526568"
+    },
+    "stats": {
+      "total_alerts": 2,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.0
+    },
+    "top_alerts": [
+      {
+        "title": "Park Operations Altered Due to Pretty Rocks Landslide",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Summer access to facilities and services in Denali remains altered due to the Pretty Rocks Landslide and the associated closure of the Park Road at Mile 43. Check here for more information on what to expect."
+      },
+      {
+        "title": "Road Open To: Mile 3 (Park Headquarters)",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The Denali Park Road is currently open to Mile 3, Park Headquarters. Snowy conditions beyond that point prevent vehicle travel, though pedestrian travel is permitted."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity",
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:15.165152+00:00"
+  },
+  "zion": {
+    "generated_at": "2025-12-11T14:00:31.593987Z",
+    "park": {
+      "name": "Zion National Park",
+      "code": "zion",
+      "state": "UT",
+      "latLong": "lat:37.29839254, long:-113.0265138"
+    },
+    "stats": {
+      "total_alerts": 4,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 1.25
+    },
+    "top_alerts": [
+      {
+        "title": "Toxic Cyanobacteria in the Virgin River and the streams of Zion National Park",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Do not submerge your head in or filter drinking water from still or moving water."
+      },
+      {
+        "title": "Fire Restrictions Are In Effect Throughout Zion National Park",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Fire Restrictions are in effect throughout Zion National Park."
+      },
+      {
+        "title": "Angels Landing Pilot Permit Program",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Everyone who hikes Angels Landing needs to have a permit. Learn why you need a permit and how to get one. This requirement does not affect entering the park or riding the park shuttle (when it is running)."
+      },
+      {
+        "title": "Please park legally and responsibly in Zion National Park and the Town of Springdale",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Zion has limited parking space. Park only in designated stalls. Vehicles parked outside of designated stalls are subject to citation and may be towed. Once all designated parking stalls in Zion are full, visitors should park in Springdale."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:31.593999+00:00"
+  },
+  "redw": {
+    "generated_at": "2025-12-11T14:00:27.262011Z",
+    "park": {
+      "name": "Redwood National and State Parks",
+      "code": "redw",
+      "state": "CA",
+      "latLong": "lat:41.37237268, long:-124.0318129"
+    },
+    "stats": {
+      "total_alerts": 0,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 0
+    },
+    "top_alerts": [],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:27.262023+00:00"
+  },
+  "mora": {
+    "generated_at": "2025-12-11T14:00:26.252497Z",
+    "park": {
+      "name": "Mount Rainier National Park",
+      "code": "mora",
+      "state": "WA",
+      "latLong": "lat:46.86075416, long:-121.7043885"
+    },
+    "stats": {
+      "total_alerts": 5,
+      "total_roadevents": 2,
+      "road_closures": 2,
+      "avg_alert_severity": 1.8
+    },
+    "top_alerts": [
+      {
+        "title": "Nisqually Entrance Closure: Gate at Nisqually CLOSED for public safety",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "12/10/2025 The Nisqually entrance road gate is closed for public access due to incoming weather and potential flooding. Please check back later for updates."
+      },
+      {
+        "title": "SR 165 Carbon River/Fairfax Bridge is closed: no access to Carbon River or Mowich Lake.",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "There is NO public access to Carbon River & Mowich Lake from SR 165. The bridge is closed to pedestrians, bicycles and vehicles and there is no alternate route."
+      },
+      {
+        "title": "Winter Season Closures",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The following regular winter season road closures are in place: Westside Road, Paradise Valley Road, Stevens Canyon Road, White River Road, Sunrise Road, State Routes 410/Chinook Pass (between Crystal Mountain Blvd. & Morse Creek) and 123/Cayuse Pass (at the park boundary)."
+      },
+      {
+        "title": "Carter Falls Trail Closed",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Until further notice, the Carter Falls Trail is closed because the log footbridge that crosses the Nisqually River has been dislodged and there is no safe water crossing."
+      },
+      {
+        "title": "Ohanapecosh Campground area closed for construction in 2025.",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The entire Ohanapecosh Campground area is CLOSED for the duration of the construction project, including all campsites, visitor center, restrooms, picnic area, & Ohanapecosh river access."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:26.252509+00:00"
+  },
+  "viis": {
+    "generated_at": "2025-12-11T14:00:29.054162Z",
+    "park": {
+      "name": "Virgin Islands National Park",
+      "code": "viis",
+      "state": "VI",
+      "latLong": "lat:18.34279656, long:-64.74194451"
+    },
+    "stats": {
+      "total_alerts": 1,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.0
+    },
+    "top_alerts": [
+      {
+        "title": "Trail Conditions",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Rain may cause trails to be slick and overgrown. Staff and Volunteer Trail Crews clear trails regularly. Visitors should use caution and report trail issues to viis_interpretation@nps.gov"
+      }
+    ],
+    "webcam_tags": [
+      "no_webcam_data"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:29.054170+00:00"
+  },
+  "care": {
+    "generated_at": "2025-12-11T13:59:40.793527Z",
+    "park": {
+      "name": "Capitol Reef National Park",
+      "code": "care",
+      "state": "UT",
+      "latLong": "lat:38.2821653131, long:-111.247048378"
     },
     "stats": {
       "total_alerts": 4,
@@ -927,28 +1305,28 @@
     },
     "top_alerts": [
       {
-        "title": "Water Availability",
+        "title": "Reef Ride Bike Days 2026",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "There is NO water at the scorpion campgrounds and the trailhead for the cliff dwellings. Water is available at the Visitor Center, Woody's corral and TJ's corral."
+        "short_description": "For this special event in honor of National Public Lands Day, the Scenic Drive will be closed to motor vehicles for part of the day on Saturday, September 19 and Saturday, September 26, 2026. The road will be closed to vehicles from sunrise to 3 pm to allow for bicycles and pedes"
       },
       {
-        "title": "No Pets are allowed on the Cliff Dwelling Trail",
+        "title": "Visitor Center Winter Hours and Holiday Closures",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Pets are not allowed onto the Gila Cliff Dwelling Trail. Kennels are available at the Trailhead on a First Come First Serve basis and are available to those that are going on the Cliff Dwelling Trail not the Wilderness trails."
+        "short_description": "The Capitol Reef visitor center will be closed on December 24 and 25, and January 1. The visitor center will close early, at 1pm, on December 31. Winter hours, 9:00 am - 4:30 pm, began on November 30."
       },
       {
-        "title": "WNP Bookstore closed until further notice",
+        "title": "Gifford House Closed for the Season",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "The bookstore located at the Trailhead to the Cliff Dwellings will be closed until further notice."
+        "short_description": "The Gifford House is closed for the season. It will open for the 2026 season on Pi Day, March 14, 2026."
       },
       {
-        "title": "Secure trash and food",
+        "title": "Special Use Permits",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Pack it in, pack it out! There are no trash services in or around the monument. All food & trash must be secured inside a vehicle. Ravens routinely open zipped bags & tear into trash bags left outside or in the bed of a truck."
+        "short_description": "Special Use Permits are typically needed for activities that benefit a specific group. Examples include: Groups of 40 or more, trips organized by scouting groups, churches, or academic institutions, photography, weddings, and first amendment activities"
       }
     ],
     "webcam_tags": [
@@ -958,346 +1336,121 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:49.589606+00:00"
+    "fetched_at": "2025-12-11T13:59:40.793542+00:00"
   },
-  "ever": {
-    "generated_at": "2025-12-10T21:44:40.194332Z",
+  "wrst": {
+    "generated_at": "2025-12-11T14:00:32.156195Z",
     "park": {
-      "name": "Everglades National Park",
-      "code": "ever",
-      "state": "FL",
-      "latLong": "lat:25.37294225, long:-80.88200301"
-    },
-    "stats": {
-      "total_alerts": 7,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.7142857142857142
-    },
-    "top_alerts": [
-      {
-        "title": "Pa-Hay-Okee Overlook Trail closed for construction until January 2026",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "The Pa-Hay-Okee boardwalk trail, tower and parking lot will be closed for a replacement project until January 2026. This is to replace aging boardwalk and tower. The road remains open as a turnaround."
-      },
-      {
-        "title": "Click on \"view all alerts\" below for important details on accessing the park",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "Construction on Tamiami Trail may cause minor delays. If you have a scheduled tour, please plan accordingly. View all alerts for more updates on current conditions in the park."
-      },
-      {
-        "title": "Roadwork may cause delays on US 41/Tamiami Trail",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "Current roadwork is ongoing along the park's northern boundary on US Highway 41/Tamiami Trail to raise the road for Everglades Restoration benefits. Drivers may experience up to 15-minute delays and should watch for personnel, equipment and slow downs."
-      },
-      {
-        "title": "Fish cleaning station at Flamingo is temporarily closed",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The fish cleaning station at the Flamingo marina is closed from Dec. 1 for a few weeks, while we await a new part for the grinder."
-      },
-      {
-        "title": "Gulf Coast canoe/kayak launch",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Alternate launch sites for backcountry access include the Rod & Gun Club, Outdoor Resorts of Chokoloskee, and Chokoloskee Island Park and Marina. Fees at these sites vary. For more information on tours and local conditions, call (786) 758-0635."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:40.194346+00:00"
-  },
-  "bela": {
-    "generated_at": "2025-12-10T21:44:26.172817Z",
-    "park": {
-      "name": "Bering Land Bridge National Preserve",
-      "code": "bela",
+      "name": "Wrangell - St Elias National Park & Preserve",
+      "code": "wrst",
       "state": "AK",
-      "latLong": "lat:65.96087902, long:-164.4086432"
-    },
-    "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
-      {
-        "title": "Reduced cold-water flow at the Serpentine Hot Springs bathhouse",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Cold water brought in via a pipe helps reduce the temperature of the water in the tub. With the reduced flow, temperatures in the tub are dangerously hot."
-      },
-      {
-        "title": "Phone lines working intermittently",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Our phone lines are working intermittently. If you are not able to reach us by phone, please email us at bela_information@nps.gov."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:26.172826+00:00"
-  },
-  "asis": {
-    "generated_at": "2025-12-10T21:44:23.721258Z",
-    "park": {
-      "name": "Assateague Island National Seashore",
-      "code": "asis",
-      "state": "MD,VA",
-      "latLong": "lat:38.05593172, long:-75.24524611"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:23.721266+00:00"
-  },
-  "fiis": {
-    "generated_at": "2025-12-10T21:44:40.526480Z",
-    "park": {
-      "name": "Fire Island National Seashore",
-      "code": "fiis",
-      "state": "NY",
-      "latLong": "lat:40.69668638, long:-73.00013462"
-    },
-    "stats": {
-      "total_alerts": 6,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.8333333333333333
-    },
-    "top_alerts": [
-      {
-        "title": "Talisman-Barrett Beach Dock Closed Due to Ice Damage; Reduced Services for Summer Season",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "Due to damage from winter ice, the Talisman-Barrett Beach dock is closed to all public use until further notice. No lifeguards will be present during the summer season. Visitors should pack out trash and expect reduced restroom services."
-      },
-      {
-        "title": "Boardwalks at Watch Hill Partially Closed",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "Due to storm damage, partial closure of boardwalks at Watch Hill Nature Trail are in effect."
-      },
-      {
-        "title": "Raccoons Within Federally-managed Areas Observed Exhibiting Distemper Symptoms",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "Visitors are advised to avoid potential human and pet encounters with wildlife including raccoons. Raccoons with Canine Distemper Virus may appear lethargic or disoriented. CDV cannot be transmitted to humans, but can be transmitted to unvaccinated dogs."
-      },
-      {
-        "title": "Smith Point Bridge Following Single Lane Traffic Pattern",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Visitors and Sportsman\u2019s Vehicle Permit holders driving to access the Otis Pike Wilderness should be aware that the Smith Point Bridge is open currently following a single lane traffic pattern. Previous 3-ton weight and time restrictions have been lifted."
-      },
-      {
-        "title": "Main Phone Line is Down; Call Temporary Number 631-569-2099",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Fire Island's main phone number (631-569-2100) is currently experiencing an outage. All callers to the Seashore's general line should call 631-569-2099 to reach the main directory. Dial 911 in an emergency."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:40.526490+00:00"
-  },
-  "alka": {
-    "generated_at": "2025-12-10T21:44:20.390242Z",
-    "park": {
-      "name": "Ala Kahakai National Historic Trail",
-      "code": "alka",
-      "state": "HI",
-      "latLong": "lat:19.144668109, long:-155.890734294"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:20.390249+00:00"
-  },
-  "azru": {
-    "generated_at": "2025-12-10T21:44:23.919828Z",
-    "park": {
-      "name": "Aztec Ruins National Monument",
-      "code": "azru",
-      "state": "NM",
-      "latLong": "lat:36.83682216, long:-107.9999245"
+      "latLong": "lat:61.4182147, long:-142.6028439"
     },
     "stats": {
       "total_alerts": 1,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 1.0
+      "avg_alert_severity": 2.0
     },
     "top_alerts": [
       {
-        "title": "Pet Policy",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Pets are not allowed inside the visitor center at Aztec Ruins, nor are they allowed on the trail through the Aztec West Great House. Pets are welcome in the parking lot, the picnic area, and along the Old Spanish Trail. Service animals are the exception."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:23.919835+00:00"
-  },
-  "fone": {
-    "generated_at": "2025-12-10T21:44:44.970193Z",
-    "park": {
-      "name": "Fort Necessity National Battlefield",
-      "code": "fone",
-      "state": "PA",
-      "latLong": "lat:39.81306048, long:-79.59033344"
-    },
-    "stats": {
-      "total_alerts": 3,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
-      {
-        "title": "Winter Weather Notifications - Please call ahead if the weather is bad",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Winter weather in the Allegheny Mountains can cause delays in the park opening or closing, as roads and lots are cleared. Call 724-329-5802 for the latest information on park closures and delays. Just because the weather is nice where you are, doesn't mean it will remain so on th"
-      },
-      {
-        "title": "Seasonal Closures",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Jumonville Glen, Mount Washington Tavern and the Picnic Area have closed for the season. They will reopen on May 1, 2026!"
-      },
-      {
-        "title": "CCC Camp Picnic Pavilions Closed",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The pavilions in the CCC Camp Picnic Area are closed for the immediate future for restoration work."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:44.970201+00:00"
-  },
-  "fobo": {
-    "generated_at": "2025-12-10T21:44:41.123623Z",
-    "park": {
-      "name": "Fort Bowie National Historic Site",
-      "code": "fobo",
-      "state": "AZ",
-      "latLong": "lat:32.14925942, long:-109.451132"
-    },
-    "stats": {
-      "total_alerts": 3,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
-      {
-        "title": "Visitor Center Alert",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Visitor Center open ONLY Sunday and Monday 8:30am-4:00pm. Outdoor amenities (bathrooms, passport stamp station, drinking fountain) and grounds remain OPEN DAILY from sunrise to sunset."
-      },
-      {
-        "title": "Butterfield Trail closed to horses and pack animals.",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The trail remains open for hiking and foot traffic. For more information, see our policy page."
-      },
-      {
-        "title": "Fort Bowie Visitor Center Bookstore is now cashless!",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "For your convenience, we accept all major credit and debit cards, as well as mobile payment options. Electronic payment reduces transaction times, save money, and improves accountability. Thank you for your understanding and continued support!"
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:41.123630+00:00"
-  },
-  "anjo": {
-    "generated_at": "2025-12-10T21:44:21.092151Z",
-    "park": {
-      "name": "Andrew Johnson National Historic Site",
-      "code": "anjo",
-      "state": "TN",
-      "latLong": "lat:36.15624509, long:-82.83709021"
-    },
-    "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 2.5
-    },
-    "top_alerts": [
-      {
-        "title": "Temporary Visitor Contact Station at Andrew Johnson NHS.",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "On August 23, the Andrew Johnson NHS Visitor Center will be closed for renovations. A temporary visitor contact station is located inside the Memorial Building adjacent to the visitor center. Renovation work is expected to take approximately 6 months."
-      },
-      {
-        "title": "Notice to travelers to National Cemetery",
+        "title": "Lakina River Update",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "Due to the narrow roadway & tight turn, RVs, mobile homes, charter buses, delivery trucks, or vehicles with trailers are prohibited from the crest of Monument Hill. Check for information about parking at the Visitor Center upon your arrival."
+        "short_description": "A recently observed landslide across the Lakina River is creating a debris hazard on a popular packrafting route. The river water is cutting its way through, but is highly dynamic and should be expected to remain that way through the boating season."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity",
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:32.156204+00:00"
+  },
+  "maca": {
+    "generated_at": "2025-12-11T14:00:23.813690Z",
+    "park": {
+      "name": "Mammoth Cave National Park",
+      "code": "maca",
+      "state": "KY",
+      "latLong": "lat:37.19760458, long:-86.13090198"
+    },
+    "stats": {
+      "total_alerts": 4,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.0
+    },
+    "top_alerts": [
+      {
+        "title": "View all alerts",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Click on \"view all alerts\" below for important details on accessing the park"
+      },
+      {
+        "title": "Green River Ferry Temporarily Closed",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "The Green River Ferry is temporarily closed for several months while repairs are made to its navigational system and support towers which sustained extensive damage during flooding in April 2025."
+      },
+      {
+        "title": "Temporary Closure of Select Trails for Rehabilitation Project",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The Old Guides Trail, Heritage Trail, Sunset Point Trail and areas of the Sinkhole Trail are currently closed due to a trail rehabilitation project."
+      },
+      {
+        "title": "Tickets are required to enter Mammoth Cave",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Reservations are strongly recommended. Reservations are the only way to ensure a spot is available for your party. Please plan accordingly by visiting Recreation.gov to secure your tickets in advance. Availability of walk-up tickets is not guaranteed."
+      }
+    ],
+    "webcam_tags": [
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:23.813702+00:00"
+  },
+  "cany": {
+    "generated_at": "2025-12-11T13:59:41.039411Z",
+    "park": {
+      "name": "Canyonlands National Park",
+      "code": "cany",
+      "state": "UT",
+      "latLong": "lat:38.24555783, long:-109.8801624"
+    },
+    "stats": {
+      "total_alerts": 3,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.3333333333333335
+    },
+    "top_alerts": [
+      {
+        "title": "Green River Overlook Closing for Construction December 15-19",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "New vault toilets will be installed at Green River Overlook during the week of December 15\u201319. The overlook will be closed to all vehicles, bicycles, and pedestrians during construction. The nearby campground will remain open. Buses should not turn down the overlook road at all, "
+      },
+      {
+        "title": "Shafer Trail 4WD Recommended",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Icy conditions are present on the Shafer switchbacks. Reduced traction. Caution is advised."
+      },
+      {
+        "title": "Difficult Conditions Complicate Cataract Canyon Takeouts",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Hite Ramp is closed. The North Wash take-out is a primitive, unimproved dirt take-out. You will not be able to back a trailer down the dirt slope. Recent washouts have further deteriorated conditions."
       }
     ],
     "webcam_tags": [
@@ -1307,10 +1460,10 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:21.092158+00:00"
+    "fetched_at": "2025-12-11T13:59:41.039424+00:00"
   },
   "hosp": {
-    "generated_at": "2025-12-10T21:44:55.622853Z",
+    "generated_at": "2025-12-11T14:00:17.985641Z",
     "park": {
       "name": "Hot Springs National Park",
       "code": "hosp",
@@ -1338,407 +1491,103 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:55.622861+00:00"
+    "fetched_at": "2025-12-11T14:00:17.985655+00:00"
   },
-  "fila": {
-    "generated_at": "2025-12-10T21:44:40.664736Z",
+  "meve": {
+    "generated_at": "2025-12-11T14:00:23.759514Z",
     "park": {
-      "name": "First Ladies National Historic Site",
-      "code": "fila",
-      "state": "OH",
-      "latLong": "lat:40.79689857, long:-81.37579869"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:40.664749+00:00"
-  },
-  "fodu": {
-    "generated_at": "2025-12-10T21:44:43.343922Z",
-    "park": {
-      "name": "Fort Dupont Park",
-      "code": "fodu",
-      "state": "DC",
-      "latLong": "lat:38.87731289, long:-76.94955824"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:43.343930+00:00"
-  },
-  "efmo": {
-    "generated_at": "2025-12-10T21:44:37.900481Z",
-    "park": {
-      "name": "Effigy Mounds National Monument",
-      "code": "efmo",
-      "state": "IA",
-      "latLong": "lat:43.08095081, long:-91.19687517"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:37.900488+00:00"
-  },
-  "arpo": {
-    "generated_at": "2025-12-10T21:44:23.780368Z",
-    "park": {
-      "name": "Arkansas Post National Memorial",
-      "code": "arpo",
-      "state": "AR",
-      "latLong": "lat:34.00389998, long:-91.30837178"
-    },
-    "stats": {
-      "total_alerts": 1,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
-      {
-        "title": "Park Store is Cash Only",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Currently our cash and debit card reader in our park store is not working. We are only able to accept cash. We apologize for the inconvenience."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:23.780377+00:00"
-  },
-  "alpo": {
-    "generated_at": "2025-12-10T21:44:20.327876Z",
-    "park": {
-      "name": "Allegheny Portage Railroad National Historic Site",
-      "code": "alpo",
-      "state": "PA",
-      "latLong": "lat:40.42977467, long:-78.57431622"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:20.327888+00:00"
-  },
-  "feha": {
-    "generated_at": "2025-12-10T21:44:40.883588Z",
-    "park": {
-      "name": "Federal Hall National Memorial",
-      "code": "feha",
-      "state": "NY",
-      "latLong": "lat:40.70731192, long:-74.01025636"
+      "name": "Mesa Verde National Park",
+      "code": "meve",
+      "state": "CO",
+      "latLong": "lat:37.23908345, long:-108.4624032"
     },
     "stats": {
       "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 3.0
-    },
-    "top_alerts": [
-      {
-        "title": "Sidewalk closure",
-        "category": "Danger",
-        "severity_score": 3,
-        "short_description": "Beginning on Monday June 9th the Pedestrian walkway and ramp on the Southeast corner of Pine Street and Nassau will be closed because of utility work. There will be a temporary crosswalk. The entrance to Federal Hall will still be at 15 Pine Street."
-      },
-      {
-        "title": "Sidewalk scaffolding at Federal Hall",
-        "category": "Danger",
-        "severity_score": 3,
-        "short_description": "Protective sidewalk scaffolding has been erected around the building to protect the public from falling materials. Later this year, additional scaffolding will be installed while we conduct an in-depth condition assessment of the building fa\u00e7ade."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:40.883600+00:00"
-  },
-  "aleu": {
-    "generated_at": "2025-12-10T21:44:17.498795Z",
-    "park": {
-      "name": "Aleutian Islands World War II National Historic Area",
-      "code": "aleu",
-      "state": "AK",
-      "latLong": "lat:53.9143, long:-166.5197"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:17.498805+00:00"
-  },
-  "elca": {
-    "generated_at": "2025-12-10T21:44:37.886235Z",
-    "park": {
-      "name": "El Camino Real de Tierra Adentro National Historic Trail",
-      "code": "elca",
-      "state": "NM,TX",
-      "latLong": "lat:33.7990672546, long:-106.866386195"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:37.886243+00:00"
-  },
-  "anti": {
-    "generated_at": "2025-12-10T21:44:22.967411Z",
-    "park": {
-      "name": "Antietam National Battlefield",
-      "code": "anti",
-      "state": "MD",
-      "latLong": "lat:39.46763452, long:-77.73828017"
-    },
-    "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
-      {
-        "title": "Sherrick Farm Trail Detour",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "There is a detour on the trail due to downed trees. Our staff is working diligently to remove these from the trail."
-      },
-      {
-        "title": "Artifacts Removed From Museum",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Due to leaks and humidity issues, most of the historic artifacts have been taken off exhibit to protect them until these issues have been resolved. Exhibit area is still open including text panels, maps, and hands-on-exhibits."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:22.967419+00:00"
-  },
-  "alca": {
-    "generated_at": "2025-12-10T21:44:17.890110Z",
-    "park": {
-      "name": "Alcatraz Island",
-      "code": "alca",
-      "state": "CA",
-      "latLong": "lat:37.82676234, long:-122.4230206"
-    },
-    "stats": {
-      "total_alerts": 1,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 2.0
-    },
-    "top_alerts": [
-      {
-        "title": "Auto-Theft Warning - Only Bring What You Need to the Park",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "You can help prevent vehicle break-ins in parking lots. Before leaving your car to catch the ferry: 1) Remove all valuables, 2) Lock your doors. 3) Take your cell phones and electronics with you. Read article for more details."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:17.890117+00:00"
-  },
-  "afbg": {
-    "generated_at": "2025-12-10T21:44:17.502147Z",
-    "park": {
-      "name": "African Burial Ground National Monument",
-      "code": "afbg",
-      "state": "NY",
-      "latLong": "lat:40.71452681, long:-74.00447358"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:17.502153+00:00"
-  },
-  "ania": {
-    "generated_at": "2025-12-10T21:44:20.853690Z",
-    "park": {
-      "name": "Aniakchak National Monument & Preserve",
-      "code": "ania",
-      "state": "AK",
-      "latLong": "lat:56.85317675, long:-157.5544362"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:20.853698+00:00"
-  },
-  "apis": {
-    "generated_at": "2025-12-10T21:44:23.476025Z",
-    "park": {
-      "name": "Apostle Islands National Lakeshore",
-      "code": "apis",
-      "state": "WI",
-      "latLong": "lat:46.96240467, long:-90.66045665"
-    },
-    "stats": {
-      "total_alerts": 4,
       "total_roadevents": 0,
       "road_closures": 0,
       "avg_alert_severity": 1.5
     },
     "top_alerts": [
       {
-        "title": "Ongoing Closure Notices",
+        "title": "Park Hours may Change due to Winter Storms",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "Devils Island dock and campsites, West Bay Club on Sand Island, and the trail on Stockton Island between Presque Isle Bay and Quarry Bay are closed. These closures affect only a small portion of the Lakeshore. Enjoy your visit."
+        "short_description": "Opening delays or temporary closures due to blowing snow, accumulation, and icy roads are likely when these conditions exist. Roads will reopen when snowplows have cleared them for safe two-way travel. Before visiting, check this page for up-to-date information. Colorado Traction"
       },
       {
-        "title": "Bear Alert",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "Black bears inhabit many of the Apostle Islands. Follow safety guidelines: store food and scented items properly, hike in groups, stay attentive, and make noises if you encounter a bear in a visitor area."
-      },
-      {
-        "title": "Meyers Beach Parking Fees: Digital Payments Only",
+        "title": "Cliff Dwellings Are Closed During the Winter and Early Spring Seasons",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "All parking fees at Meyers Beach must be paid online through pay.gov. Look for on-site signage with QR codes directing to the payment form. Cash will not be accepted on-site. This change follows the March 25, 2025 Executive Order on modernizing payments."
-      },
-      {
-        "title": "Private Inholdings: Sand & Rocky Islands",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "There are privately occupied residences and docks on the southeast corner of Sand Island, as well as just north of Group Site A on Rocky Island. These areas are closed to the public. Please respect their privacy and do not trespass in these locations."
+        "short_description": "Cliff dwelling tours and access to cliff dwellings are closed for the season. Twenty miles (45-minute drive) from the park entrance is the Mesa Verde Museum and Spruce Tree House Overlook. Views of ancestral sites are seen along the Mesa Top Loop Road. Click the link for informat"
       }
     ],
     "webcam_tags": [
-      "no_webcam_data"
+      "webcam_error"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:23.476032+00:00"
+    "fetched_at": "2025-12-11T14:00:23.759527+00:00"
   },
-  "fobu": {
-    "generated_at": "2025-12-10T21:44:41.981284Z",
+  "gumo": {
+    "generated_at": "2025-12-11T14:00:16.976793Z",
     "park": {
-      "name": "Fossil Butte National Monument",
-      "code": "fobu",
-      "state": "WY",
-      "latLong": "lat:41.85635223, long:-110.7624754"
+      "name": "Guadalupe Mountains National Park",
+      "code": "gumo",
+      "state": "TX",
+      "latLong": "lat:31.92304462, long:-104.885527"
     },
     "stats": {
-      "total_alerts": 1,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
+      "total_alerts": 3,
+      "total_roadevents": 2,
+      "road_closures": 2,
+      "avg_alert_severity": 1.3333333333333333
     },
     "top_alerts": [
       {
-        "title": "Scenic Drive Gravel Portion Closed",
+        "title": "Devil's Hall is a Strenuous Hike",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "The hike to Devil's Hall is rated as strenuous. The portion of the route in the wash requires rock scrambling and is dangerous when wet or if water is present. The wash surface is loose gravel and rocks and may be unstable."
+      },
+      {
+        "title": "Park Store To Go Cashless",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "The gravel portion of the scenic drive is closed for the winter due to snowfall. Fossil Butte's paved portion of the scenic drive is still open to the picnic area."
+        "short_description": "Starting August 14th, 2025 the park store will go cashless. All major credit cards, debit cards and mobile electronic payments will be accepted."
+      },
+      {
+        "title": "Williams Ranch Road Closed",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The Williams Ranch Road is currently impassable and closed to public access due to unsafe conditions."
       }
     ],
+    "webcam_tags": [
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:16.976803+00:00"
+  },
+  "jeff": {
+    "generated_at": "2025-12-11T14:00:13.764452Z",
+    "park": {
+      "name": "Gateway Arch National Park",
+      "code": "jeff",
+      "state": "MO",
+      "latLong": "lat:38.6258069, long:-90.1892508"
+    },
+    "stats": {
+      "total_alerts": 0,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 0
+    },
+    "top_alerts": [],
     "webcam_tags": [
       "no_webcam_data"
     ],
@@ -1746,15 +1595,83 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:41.981294+00:00"
+    "fetched_at": "2025-12-11T14:00:13.764459+00:00"
   },
-  "amis": {
-    "generated_at": "2025-12-10T21:44:21.213598Z",
+  "katm": {
+    "generated_at": "2025-12-11T14:00:21.846435Z",
     "park": {
-      "name": "Amistad National Recreation Area",
-      "code": "amis",
-      "state": "TX",
-      "latLong": "lat:29.53539777, long:-101.075821"
+      "name": "Katmai National Park & Preserve",
+      "code": "katm",
+      "state": "AK",
+      "latLong": "lat:58.62235668, long:-155.0126574"
+    },
+    "stats": {
+      "total_alerts": 0,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 0
+    },
+    "top_alerts": [],
+    "webcam_tags": [
+      "low_activity",
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:21.846444+00:00"
+  },
+  "neri": {
+    "generated_at": "2025-12-11T14:00:24.422646Z",
+    "park": {
+      "name": "New River Gorge National Park & Preserve",
+      "code": "neri",
+      "state": "WV",
+      "latLong": "lat:37.86878554, long:-80.99956002"
+    },
+    "stats": {
+      "total_alerts": 3,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 2.0
+    },
+    "top_alerts": [
+      {
+        "title": "Cunard Road Closure",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Cunard Road is closed through the winter due to ongoing construction. The closure is just beyond the Brooklyn Miner Trail and both the Brooklyn Miner and the Kaymoor trail remain open. The closure is expected to last until the end of March. Check back for updates."
+      },
+      {
+        "title": "Kaymoor Miner's Trail Partial Closure",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "NPS crews are working to improve safety and sustainability of the upper section of the Kaymoor Miner's Trail. The upper portion of the trail will be closed from June 30 thru November 14 on Mondays through Thursday from Kaymoor Top the top of the stairs."
+      },
+      {
+        "title": "Gauley Tailwaters Campground Closure",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The Tailwaters Campground in Gauley River National Recreation Area, located below Summersville Dam, will temporarily close from September 2 through September 23 in order to allow for more parking and better river access during the busy Gauley season."
+      }
+    ],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:24.422656+00:00"
+  },
+  "grba": {
+    "generated_at": "2025-12-11T14:00:13.080687Z",
+    "park": {
+      "name": "Great Basin National Park",
+      "code": "grba",
+      "state": "NV",
+      "latLong": "lat:38.94617378, long:-114.2579782"
     },
     "stats": {
       "total_alerts": 3,
@@ -1764,60 +1681,22 @@
     },
     "top_alerts": [
       {
-        "title": "Diablo East Marina Cove, Scuba Cove, and Walkway Access Are Closed",
+        "title": "Winter Road Closures",
         "category": "Park Closure",
         "severity_score": 3,
-        "short_description": "The Diablo East Marina Cove, Scuba Cove, and walkway access are closed because of the presence of excessive docking material, unsafe walkway and dock, and unstable, loose ground. The area will reopen once these hazards have been corrected."
+        "short_description": "The Wheeler Peak Scenic Drive is closed for the season at Upper Lehman Creek Campground (mile 3). Click \"more\" for current road and campground closures."
       },
       {
-        "title": "Only Left Side of Diablo East and Rough Canyon Boat Ramps Are Open - Rest Are Closed",
+        "title": "Lehman Caves Closure - Through Spring 2026",
         "category": "Park Closure",
         "severity_score": 3,
-        "short_description": "Due to low water levels, only the left side of Diablo East and Rough Canyon boat ramps are open. Please use caution with Spur 406 and Spur 454 launches, as the water may be too shallow to launch most boats. To see a list of open ramps, click on \"more.\""
+        "short_description": "Lehman Caves and the Lehman Caves Visitor Center are closed to the public as work begins on a six-month, $5.8 million project to replace the cave\u2019s 48-year-old, failing electric lights. Project completion is planned for late spring 2026. The rest of Great Basin National Park rema"
       },
       {
-        "title": "Help Prevent Aquatic Invasive Species (AIS) Infestation",
+        "title": "No Potable Water in Park Campgrounds",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "A number of lakes are infested with an array of aquatic invasive species that damage natural ecosystems and waterways. Boaters are advised to Clean, Drain, and Dry all boats and equipment every time they leave the water."
-      }
-    ],
-    "webcam_tags": [
-      "webcam_error",
-      "low_activity"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:21.213608+00:00"
-  },
-  "adam": {
-    "generated_at": "2025-12-10T21:44:17.545119Z",
-    "park": {
-      "name": "Adams National Historical Park",
-      "code": "adam",
-      "state": "MA",
-      "latLong": "lat:42.2553961, long:-71.01160356"
-    },
-    "stats": {
-      "total_alerts": 2,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 2.0
-    },
-    "top_alerts": [
-      {
-        "title": "Historic Homes Closed for Season",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "The historic homes are closed for the winter season and are expected to open late spring/early summer. Park grounds are open daily sunrise to sunset. The Visitor Center is open 11:00 am to 4:00 pm Mondays through Fridays. The Visitor Center is closed Saturdays and Sundays. The Vi"
-      },
-      {
-        "title": "Intermittent Visitor Center Phone Issues",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The phone system at the Adams National Historical Park Visitor Center is currently experiencing intermittent audio issues."
+        "short_description": "There currently is no water available in any campground in Great Basin National Park.\u202f Water is available at some local businesses.\u202f\u202f"
       }
     ],
     "webcam_tags": [
@@ -1827,108 +1706,10 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:17.545141+00:00"
-  },
-  "foma": {
-    "generated_at": "2025-12-10T21:44:43.767536Z",
-    "park": {
-      "name": "Fort Matanzas National Monument",
-      "code": "foma",
-      "state": "FL",
-      "latLong": "lat:29.7121489, long:-81.23567535"
-    },
-    "stats": {
-      "total_alerts": 3,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.6666666666666667
-    },
-    "top_alerts": [
-      {
-        "title": "Beach Access Ramp Closure",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "Beginning November 17, the Fort Matanzas beach ramp will be closed to the public for ramp and parking lot improvements as well as the construction of a new public access boardwalk to the beach. The NPS anticipates this construction will take place through May of 2026. During this"
-      },
-      {
-        "title": "Updates to Superintendent's Compendium",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The Fort Matanzas Superintendent's Compendium has been updated on 9/19/2025 to include restrictions on lighting and maintaining fires within the park boundaries. The document can be found under the following tabs: Learn about the park/Management/Laws & Policies. and click on \"For"
-      },
-      {
-        "title": "Fort Matanzas Only Accessible by Ferry Service",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Fort Matanzas may only be accessed by our free ferry service. The boats operate Thursday through Monday; we do not operate the ferry on Tuesdays or Wednesdays. For more information about tickets and times, please visit the \"Plan Your Visit\" tab."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:43.767544+00:00"
-  },
-  "fodo": {
-    "generated_at": "2025-12-10T21:44:43.103165Z",
-    "park": {
-      "name": "Fort Donelson National Battlefield",
-      "code": "fodo",
-      "state": "KY,TN",
-      "latLong": "lat:36.49019078, long:-87.92445695"
-    },
-    "stats": {
-      "total_alerts": 1,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
-      {
-        "title": "Winter Hours",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "Visitor Access to Fort Donelson NB Park Lands: Pedestrian Access is from sunrise to sunset. Automobile Access to Fort Donelson NB Park Roads 8:00 AM \u2013 4:30 PM daily. The National Cemetery is open until 5:00 PM daily."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:43.103172+00:00"
-  },
-  "kowa": {
-    "generated_at": "2025-12-10T21:45:00.708540Z",
-    "park": {
-      "name": "Korean War Veterans Memorial",
-      "code": "kowa",
-      "state": "DC",
-      "latLong": "lat:38.88784226, long:-77.04773857"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:45:00.708549+00:00"
+    "fetched_at": "2025-12-11T14:00:13.080696+00:00"
   },
   "badl": {
-    "generated_at": "2025-12-10T21:44:23.894520Z",
+    "generated_at": "2025-12-11T13:59:40.317549Z",
     "park": {
       "name": "Badlands National Park",
       "code": "badl",
@@ -1956,15 +1737,15 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:23.894528+00:00"
+    "fetched_at": "2025-12-11T13:59:40.317563+00:00"
   },
-  "eise": {
-    "generated_at": "2025-12-10T21:44:37.461032Z",
+  "pinn": {
+    "generated_at": "2025-12-11T14:00:26.476967Z",
     "park": {
-      "name": "Eisenhower National Historic Site",
-      "code": "eise",
-      "state": "PA",
-      "latLong": "lat:39.79577592, long:-77.26508101"
+      "name": "Pinnacles National Park",
+      "code": "pinn",
+      "state": "CA",
+      "latLong": "lat:36.49029208, long:-121.1813607"
     },
     "stats": {
       "total_alerts": 1,
@@ -1974,10 +1755,10 @@
     },
     "top_alerts": [
       {
-        "title": "Reception Center Rehabilitation Project",
+        "title": "High Crowds & Park Capacity",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "The Eisenhower Reception Center is undergoing a rehabilitation construction project in 2025. This will not impact visitors' ability to tour the Eisenhower home. For more, click here."
+        "short_description": "High visitation may require limiting access to Bear Gulch and other parking areas in the park. If all parking lots reach capacity, incoming traffic will not pass the campground until space is available. This occurs most often between 8a and 3p on weekends"
       }
     ],
     "webcam_tags": [
@@ -1987,108 +1768,107 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:37.461041+00:00"
+    "fetched_at": "2025-12-11T14:00:26.476975+00:00"
   },
-  "elma": {
-    "generated_at": "2025-12-10T21:44:39.116622Z",
+  "romo": {
+    "generated_at": "2025-12-11T14:00:27.942192Z",
     "park": {
-      "name": "El Malpais National Monument",
-      "code": "elma",
-      "state": "NM",
-      "latLong": "lat:34.88422799, long:-107.9950948"
+      "name": "Rocky Mountain National Park",
+      "code": "romo",
+      "state": "CO",
+      "latLong": "lat:40.3556924, long:-105.6972879"
     },
     "stats": {
-      "total_alerts": 3,
+      "total_alerts": 0,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 2.6666666666666665
+      "avg_alert_severity": 0
+    },
+    "top_alerts": [],
+    "webcam_tags": [
+      "low_activity"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T14:00:27.942203+00:00"
+  },
+  "grca": {
+    "generated_at": "2025-12-11T14:00:22.673726Z",
+    "park": {
+      "name": "Grand Canyon National Park",
+      "code": "grca",
+      "state": "AZ",
+      "latLong": "lat:36.0001165336, long:-112.121516363"
+    },
+    "stats": {
+      "total_alerts": 4,
+      "total_roadevents": 6,
+      "road_closures": 6,
+      "avg_alert_severity": 2.25
     },
     "top_alerts": [
       {
-        "title": "All lava tube caves closed November 1 through April 30",
+        "title": "Critical Backcountry Updates/Closures",
         "category": "Park Closure",
         "severity_score": 3,
-        "short_description": "All park lava tube caves are closed for the winter from November 1 through April 30 to protect hibernating bats."
+        "short_description": "Visit the link for the inner canyon weather forecast, current closures, today's heat risk, and drinking water availability."
       },
       {
-        "title": "El Calderon Trail closed for construction August 11, 2025 through May 2026",
+        "title": "What's Closed and What's Open on South Rim",
         "category": "Park Closure",
         "severity_score": 3,
-        "short_description": "The El Calderon Trail and parking area are closed from August 11, 2025, through late May 2026 for a major improvement project. NPS Road 100 will remain open for local traffic only, and the Continental Divide Trail will remain open for CDT thru-hikers."
+        "short_description": "Visit this link for a list of the available visitor services in Grand Canyon Village and at Desert View."
       },
       {
-        "title": "NPS 300 Road Conditions",
+        "title": "Water Use Restrictions Are in Place as of October 31, 2025",
         "category": "Caution",
         "severity_score": 2,
-        "short_description": "NPS 300 to Big Tubes is dry with some ruts. A high clearance vehicle is recommended."
-      }
-    ],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:39.116628+00:00"
-  },
-  "apco": {
-    "generated_at": "2025-12-10T21:44:23.180240Z",
-    "park": {
-      "name": "Appomattox Court House National Historical Park",
-      "code": "apco",
-      "state": "VA",
-      "latLong": "lat:37.38022164, long:-78.79856982"
-    },
-    "stats": {
-      "total_alerts": 1,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 1.0
-    },
-    "top_alerts": [
+        "short_description": "Effective immediately, the South Rim will enter Stage 3 Water Restrictions. Camper Services at Mather Campground is closed; water spigots at Mather Campground are turned off; restrooms at Mather Campground remain open; Mather Campground RV Dump and Water Station remain open; Park"
+      },
       {
-        "title": "Temporary Number Change",
+        "title": "Stage 2 Fire Restrictions are in effect as of October 31, 2025",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "The park's phone number has temporarily changed. Please call 434-694-8904."
+        "short_description": "Effective immediately: Due to recent water restrictions which severely limit wildland and structural firefighting capabilities in-park, all fires, including campfires, warming fires, and charcoal barbecues, are prohibited. Outdoor smoking is prohibited except in an enclosed vehic"
       }
     ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:23.180246+00:00"
+    "fetched_at": "2025-12-11T14:00:22.673740+00:00"
   },
-  "flfo": {
-    "generated_at": "2025-12-10T21:44:40.763899Z",
+  "yell": {
+    "generated_at": "2025-12-11T14:00:42.171693Z",
     "park": {
-      "name": "Florissant Fossil Beds National Monument",
-      "code": "flfo",
-      "state": "CO",
-      "latLong": "lat:38.91260586, long:-105.2803396"
+      "name": "Yellowstone National Park",
+      "code": "yell",
+      "state": "ID,MT,WY",
+      "latLong": "lat:44.59824417, long:-110.5471695"
     },
     "stats": {
       "total_alerts": 2,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 1.0
+      "avg_alert_severity": 2.0
     },
     "top_alerts": [
       {
-        "title": "Winter Visitor Center Hours",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The Visitor Center is currently open five days a week, Wednesday to Sunday, from 9:00 AM to 4:00 PM. See Operating Hours and Seasons for more information."
+        "title": "Most Park Roads Closed to All Vehicles",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Most roads are closed to prepare for commercially-guided snowcoach and snowmobile travel during the winter season, which will begin December 15 (weather depending). The road between the North and Northeast entrances is the only road open year-round to regular vehicles."
       },
       {
-        "title": "Florissant Fossil Beds has moved to cashless fee collection",
+        "title": "Vehicle Entrance Reservation Not Needed",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Entrance fees and pass purchases must be made with a credit/debit card or payment app on a mobile device. Electronic payment reduces transaction times, saves money, and improves accountability."
+        "short_description": "Although an entrance pass is required to enter Yellowstone National Park, vehicle reservations are not needed. You are encouraged to purchase an entrance pass before arriving, but you may also purchase passes at any entrance station upon arrival."
       }
     ],
     "webcam_tags": [
@@ -2098,114 +1878,48 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:40.763910+00:00"
+    "fetched_at": "2025-12-11T14:00:42.171705+00:00"
   },
-  "elro": {
-    "generated_at": "2025-12-10T21:44:38.163707Z",
+  "bisc": {
+    "generated_at": "2025-12-11T13:59:47.168894Z",
     "park": {
-      "name": "Eleanor Roosevelt National Historic Site",
-      "code": "elro",
-      "state": "NY",
-      "latLong": "lat:41.76208482, long:-73.89894026"
+      "name": "Biscayne National Park",
+      "code": "bisc",
+      "state": "FL",
+      "latLong": "lat:25.490587, long:-80.21023851"
     },
     "stats": {
-      "total_alerts": 0,
+      "total_alerts": 4,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:38.163713+00:00"
-  },
-  "ande": {
-    "generated_at": "2025-12-10T21:44:20.903156Z",
-    "park": {
-      "name": "Andersonville National Historic Site",
-      "code": "ande",
-      "state": "GA",
-      "latLong": "lat:32.19831758, long:-84.12988898"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:20.903160+00:00"
-  },
-  "elmo": {
-    "generated_at": "2025-12-10T21:44:38.451886Z",
-    "park": {
-      "name": "El Morro National Monument",
-      "code": "elmo",
-      "state": "NM",
-      "latLong": "lat:35.03895916, long:-108.3463984"
-    },
-    "stats": {
-      "total_alerts": 3,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 2.3333333333333335
+      "avg_alert_severity": 1.75
     },
     "top_alerts": [
       {
-        "title": "Trail closures possible with winter weather",
+        "title": "Boca Chita Historic District",
         "category": "Park Closure",
         "severity_score": 3,
-        "short_description": "Portions of trails may close when snow or ice are present. Please check in at the visitor center for current trail conditions."
+        "short_description": "Work on the Boca Chita Lighthouse began Monday 01/20/2025 and is ongoing.\u00a0 During this project the interior of this iconic lighthouse will be closed to the public.\u00a0 Updates will be provided when available."
       },
       {
-        "title": "Closed Tuesdays and Wednesdays",
-        "category": "Park Closure",
-        "severity_score": 3,
-        "short_description": "Winter hours are in effect: the visitor center and park trails are open five days a week, from Thursday to Monday. Closed on Tuesdays and Wednesdays. There is no trail access when the visitor center is closed."
+        "title": "Boater Awareness",
+        "category": "Caution",
+        "severity_score": 2,
+        "short_description": "Please use caution in park waters due to navigational markers that may be missing or moved due to unforeseen circumstances."
       },
       {
-        "title": "Water in campground is shut off for the winter",
+        "title": "Camping and Docking at Boca Chita and Elliott Keys",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Due to overnight freezing temperatures, water in the campground has been shut off for the season. Visitors should plan to bring their own water. Small containers may be filled at the visitor center during business hours."
+        "short_description": "Docking at Boca Chita and Elliott Keys: $25.00 Friday - Monday and Federal Holidays Camping at Boca Chita and Elliott Keys: $35.00 per night. Payments must be made on site using the recreation.gov phone app."
+      },
+      {
+        "title": "Ride Share Services",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Convoy Point grounds, Jetty Trail, kayak launch, and picnic area open at 7 a.m. and close at 5:30 p.m. If you are using a ride share service for transportation to and from the park, ensure ride share services can be onsite before closing time."
       }
     ],
-    "webcam_tags": [
-      "low_activity"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:38.451897+00:00"
-  },
-  "amme": {
-    "generated_at": "2025-12-10T21:44:20.889823Z",
-    "park": {
-      "name": "American Memorial Park",
-      "code": "amme",
-      "state": "MP",
-      "latLong": "lat:15.21680033, long:145.7231096"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
     "webcam_tags": [
       "no_webcam_data"
     ],
@@ -2213,15 +1927,70 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:20.889830+00:00"
+    "fetched_at": "2025-12-11T13:59:47.168903+00:00"
   },
-  "band": {
-    "generated_at": "2025-12-10T21:44:25.778215Z",
+  "bibe": {
+    "generated_at": "2025-12-11T13:59:48.448176Z",
     "park": {
-      "name": "Bandelier National Monument",
-      "code": "band",
-      "state": "NM",
-      "latLong": "lat:35.77898596, long:-106.3317124"
+      "name": "Big Bend National Park",
+      "code": "bibe",
+      "state": "TX",
+      "latLong": "lat:29.29817767, long:-103.2297897"
+    },
+    "stats": {
+      "total_alerts": 5,
+      "total_roadevents": 0,
+      "road_closures": 0,
+      "avg_alert_severity": 1.4
+    },
+    "top_alerts": [
+      {
+        "title": "Road Closures",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "River Road East is open from the eastern end to the Glenn Spring Road junction. Glenn Spring Road is open. The paved road between Castolon and Santa Elena Canyon (Park Route 16) is open. River Road is closed west of the Glenn Springs Road junction. Old Ore Road, Hot Springs Road,"
+      },
+      {
+        "title": "Boquillas Crossing Port of Entry is open Friday-Monday 9:00 am to 4:00 pm",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Until further notice, the Boquillas Crossing Port of Entry will be open Friday through Monday, 9:00 am through 4:00 pm. It will not change to winter hours at this time."
+      },
+      {
+        "title": "Pardon Our Dust: Chisos Basin Improvement Projects to Begin May 1, 2026",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Work on two large construction projects in the Chisos Basin will begin in May 2026 and continue for approximately two years. Major disruptions in visitor access to the Chisos Basin are expected during this time. Big Bend National Park will remain OPEN."
+      },
+      {
+        "title": "Big Bend is a NO DRONE Zone",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "The use of drones is prohibited in Big Bend National Park. Thank you for preserving the peace and tranquility of Big Bend."
+      },
+      {
+        "title": "Bringing a Pet to Big Bend?",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Bringing your pet to Big Bend National Park will limit some of your park explorations and opportunities. Pets are not allowed on park trails, in the backcountry, or on the river. Pets are allowed only where vehicles can go. Pets may not be left unattended"
+      }
+    ],
+    "webcam_tags": [
+      "webcam_error"
+    ],
+    "weather": {
+      "temperature_c": 2,
+      "conditions": "snow"
+    },
+    "fetched_at": "2025-12-11T13:59:48.448190+00:00"
+  },
+  "thro": {
+    "generated_at": "2025-12-11T14:00:28.557085Z",
+    "park": {
+      "name": "Theodore Roosevelt National Park",
+      "code": "thro",
+      "state": "ND",
+      "latLong": "lat:47.17777274, long:-103.4300083"
     },
     "stats": {
       "total_alerts": 3,
@@ -2231,22 +2000,22 @@
     },
     "top_alerts": [
       {
-        "title": "Water Outage at Ponderosa Campground",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "The Ponderosa Campground is experiencing a temporary water outage. Please bring all the water you\u2019ll need for your visit, including drinking water."
+        "title": "North Unit Scenic Drive Closed at Caprock Coulee Trail",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Due to winter weather conditions, the North Unit scenic drive is closed at Caprock Coulee (mile 6.5)."
       },
       {
-        "title": "The Use of GPS is NOT Recommended",
-        "category": "Caution",
-        "severity_score": 2,
-        "short_description": "Numerous visitors have been routed to remote trailheads and out-of-the-way roads trying to use GPS to reach the main park area or shuttle stop."
-      },
-      {
-        "title": "Uber, Lyft, and Other \"Taxi\" Services",
+        "title": "South Unit Address for Mobile Maps \u2013 Theodore Roosevelt NP",
         "category": "Information",
         "severity_score": 1,
-        "short_description": "Bandelier is in a remote location, with cell service in the canyon limited to Verizon 4G only. Services like Uber and Lyft will bring you here, but there may be no way to contact a ride out. Please plan your pickup before being dropped off at Bandelier."
+        "short_description": "On all maps used on mobile devices, use the following address to reach the South Unit Visitor Center and Entrance Station 201 East River Road N. Medora, ND 58645"
+      },
+      {
+        "title": "Petrified Forest Trailhead Access Update: Use Approved Route",
+        "category": "Information",
+        "severity_score": 1,
+        "short_description": "Directions to the Petrified Forest trailhead have changed. Please use the approved legal route from I-94, Exit 10 toward Camels Hump Lake and follow the clearly marked posts. This update helps maintain good cooperation with neighbors and respect park boundaries. For precise direc"
       }
     ],
     "webcam_tags": [
@@ -2256,85 +2025,37 @@
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:25.778224+00:00"
+    "fetched_at": "2025-12-11T14:00:28.557094+00:00"
   },
-  "fols": {
-    "generated_at": "2025-12-10T21:44:43.827121Z",
+  "glac": {
+    "generated_at": "2025-12-11T14:00:13.748514Z",
     "park": {
-      "name": "Fort Larned National Historic Site",
-      "code": "fols",
-      "state": "KS",
-      "latLong": "lat:38.18047491, long:-99.21836664"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:43.827127+00:00"
-  },
-  "fofr": {
-    "generated_at": "2025-12-10T21:44:43.481056Z",
-    "park": {
-      "name": "Fort Frederica National Monument",
-      "code": "fofr",
-      "state": "GA",
-      "latLong": "lat:31.2214699, long:-81.39452014"
-    },
-    "stats": {
-      "total_alerts": 0,
-      "total_roadevents": 0,
-      "road_closures": 0,
-      "avg_alert_severity": 0
-    },
-    "top_alerts": [],
-    "webcam_tags": [
-      "no_webcam_data"
-    ],
-    "weather": {
-      "temperature_c": 2,
-      "conditions": "snow"
-    },
-    "fetched_at": "2025-12-10T21:44:43.481066+00:00"
-  },
-  "elis": {
-    "generated_at": "2025-12-10T21:44:38.000626Z",
-    "park": {
-      "name": "Ellis Island Part of Statue of Liberty National Monument",
-      "code": "elis",
-      "state": "NJ,NY",
-      "latLong": "lat:40.69946, long:-74.0401"
+      "name": "Glacier National Park",
+      "code": "glac",
+      "state": "MT",
+      "latLong": "lat:48.68414678, long:-113.8009306"
     },
     "stats": {
       "total_alerts": 1,
       "total_roadevents": 0,
       "road_closures": 0,
-      "avg_alert_severity": 1.0
+      "avg_alert_severity": 3.0
     },
     "top_alerts": [
       {
-        "title": "Temporary Exhibit Closures:",
-        "category": "Information",
-        "severity_score": 1,
-        "short_description": "The museum remains open as work progresses to redesign/refurbish exhibit spaces within. Click on the \"more >\" link below to see which exhibits are currently affected."
+        "title": "Going-to-the-Sun Road Seasonal Closure",
+        "category": "Park Closure",
+        "severity_score": 3,
+        "short_description": "Going-to-the-Sun Road is now closed for the season between Avalanche Creek and Jackson Glacier Overlook. Travel on other sections of the road, including for hiker-biker access, may change at any time due to winter weather conditions. Visitors should check road conditions before t"
       }
     ],
     "webcam_tags": [
-      "no_webcam_data"
+      "low_activity"
     ],
     "weather": {
       "temperature_c": 2,
       "conditions": "snow"
     },
-    "fetched_at": "2025-12-10T21:44:38.000636+00:00"
+    "fetched_at": "2025-12-11T14:00:13.748527+00:00"
   }
 }

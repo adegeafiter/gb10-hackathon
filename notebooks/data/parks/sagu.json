@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T14:28:28.920171Z",
+  "park": {
+    "name": "Saguaro National Park",
+    "code": "sagu",
+    "state": "AZ",
+    "latLong": "lat:32.20909636, long:-110.7574974"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.4
+  },
+  "top_alerts": [
+    {
+      "title": "Rabies potential in and around the park",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Incidents of rabies are on the rise across Arizona. Beware of your surroundings & take caution when out with pets. Report unusual wildlife behavior to park staff. All pets must be on leash and on pet friendly trails while in the park."
+    },
+    {
+      "title": "Mica View Trail work",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Resurfacing of Mica View Trail has been postponed due to material delays. This project is a high priority & we will resume work as soon as we are able. The trail will remain open as we wait, though surfacing work has already begun. Proceed with caution."
+    },
+    {
+      "title": "RV and trailer precautions: be aware of vehicle restrictions before visit.",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "As the busy season ramps up, traffic will be denser and can result in delays and complications particularly for owners of longer vehicles. The Tucson Mountain District (west side) of the park can accommodate vehicles up to 28 ft in total length on the loop drive and has RV parkin"
+    },
+    {
+      "title": "Vehicle Break-Ins",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Saguaro National Park is an urban park. Vehicle break-ins have occurred at trailheads around the park. Don't make yourself a target. Leave valuables at home, secure your vehicle, and report any suspicious activity."
+    },
+    {
+      "title": "Rideshare services should be used with caution if visiting the Tucson Mountain District",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Rideshare services will drop visitors off at the park, but usually will not pick them back up. To avoid being stranded in the park, coordinate two-way trips before using rideshares to visit the West side. No major trails start at the visitor center."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 8.88888888888889,
+    "conditions": "Clear",
+    "wind": "7 mph",
+    "wind_direction": "SE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:28.920181+00:00"
+}

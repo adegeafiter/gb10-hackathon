@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T14:28:27.033793Z",
+  "park": {
+    "name": "North Cascades National Park",
+    "code": "noca",
+    "state": "WA",
+    "latLong": "lat:48.71171756, long:-121.2069423"
+  },
+  "stats": {
+    "total_alerts": 7,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.5714285714285716
+  },
+  "top_alerts": [
+    {
+      "title": "Cascade River Road Winter Closure",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Cascade River Road is closed to vehicles at milepost 21 (Johnson Cabin) two miles before the trailhead. Foot and bicycle traffic is permitted beyond the gate."
+    },
+    {
+      "title": "State Route 20 Closed MP 134 for the Winter Season",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "State Route 20 is closed at MP 134 (Ross Dam Trailhead) for the winter season. For more information click the link to the WSDOT real time map."
+    },
+    {
+      "title": "Hozomeen Gate Remains Closed",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Until further notice, the gate at Hozomeen will remain closed; vehicle and foot traffic across the US/Canada border is prohibited. Visitors must enter through a designated port of entry."
+    },
+    {
+      "title": "Fire Closures - Trail, Area, and Camp Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "For closures due to fire activity visit the Fire Closures page, including trail, area, and camp closures for current and post fire conditions."
+    },
+    {
+      "title": "Stehekin Flash Flood and Debris Flow Area",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "The Stehekin area is prone to flooding, which increases in a post-fire environment. Know before you go \u2013 visit the Post Fire Safety page for information on what to do in a flash flood and debris flow area"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2.7777777777777777,
+    "conditions": "Patchy Fog",
+    "wind": "7 to 14 mph",
+    "wind_direction": "SSW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:27.033803+00:00"
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2025-12-10T21:44:37.074679Z",
+  "generated_at": "2025-12-11T14:28:12.639196Z",
   "park": {
     "name": "Death Valley National Park",
     "code": "deva",
@@ -30,8 +30,11 @@
     "low_activity"
   ],
   "weather": {
-    "temperature_c": 2,
-    "conditions": "snow"
+    "temperature_c": 15.0,
+    "conditions": "Sunny",
+    "wind": "2 to 9 mph",
+    "wind_direction": "NW",
+    "source": "nws"
   },
-  "fetched_at": "2025-12-10T21:44:37.074691+00:00"
+  "fetched_at": "2025-12-11T14:28:12.639207+00:00"
 }

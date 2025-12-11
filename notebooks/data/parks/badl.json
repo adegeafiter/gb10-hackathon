@@ -1,5 +1,5 @@
 {
-  "generated_at": "2025-12-10T21:44:23.894520Z",
+  "generated_at": "2025-12-11T14:28:09.922860Z",
   "park": {
     "name": "Badlands National Park",
     "code": "badl",
@@ -24,8 +24,11 @@
     "no_webcam_data"
   ],
   "weather": {
-    "temperature_c": 2,
-    "conditions": "snow"
+    "temperature_c": 15.555555555555555,
+    "conditions": "Partly Sunny then Slight Chance Light Rain",
+    "wind": "14 to 26 mph",
+    "wind_direction": "W",
+    "source": "nws"
   },
-  "fetched_at": "2025-12-10T21:44:23.894528+00:00"
+  "fetched_at": "2025-12-11T14:28:09.922869+00:00"
 }

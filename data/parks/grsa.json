@@ -1,0 +1,40 @@
+{
+  "generated_at": "2025-12-11T19:11:34.756827Z",
+  "park": {
+    "name": "Great Sand Dunes National Park & Preserve",
+    "code": "grsa",
+    "state": "CO",
+    "latLong": "lat:37.79256812, long:-105.5919572"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Medano Pass Winter Season Closures in Effect",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Medano Pass Primitive Road is closed to through traffic for the winter season."
+    },
+    {
+      "title": "Pi\u00f1on Flats Campground, sites can be reserved 3 months in advance for 2026",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Due to the need for improvements in Pi\u00f1on Flats Campground, sites can be reserved 3 months in advance beginning in 2026."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 7.222222222222222,
+    "conditions": "Sunny",
+    "wind": "5 mph",
+    "wind_direction": "NNW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:34.756836+00:00"
+}

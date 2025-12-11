@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T14:28:25.864430Z",
+  "park": {
+    "name": "Mammoth Cave National Park",
+    "code": "maca",
+    "state": "KY",
+    "latLong": "lat:37.19760458, long:-86.13090198"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "View all alerts",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Click on \"view all alerts\" below for important details on accessing the park"
+    },
+    {
+      "title": "Green River Ferry Temporarily Closed",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Green River Ferry is temporarily closed for several months while repairs are made to its navigational system and support towers which sustained extensive damage during flooding in April 2025."
+    },
+    {
+      "title": "Temporary Closure of Select Trails for Rehabilitation Project",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Old Guides Trail, Heritage Trail, Sunset Point Trail and areas of the Sinkhole Trail are currently closed due to a trail rehabilitation project."
+    },
+    {
+      "title": "Tickets are required to enter Mammoth Cave",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Reservations are strongly recommended. Reservations are the only way to ensure a spot is available for your party. Please plan accordingly by visiting Recreation.gov to secure your tickets in advance. Availability of walk-up tickets is not guaranteed."
+    }
+  ],
+  "webcam_tags": [
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 3.888888888888889,
+    "conditions": "Mostly Cloudy",
+    "wind": "2 to 6 mph",
+    "wind_direction": "SW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:25.864440+00:00"
+}

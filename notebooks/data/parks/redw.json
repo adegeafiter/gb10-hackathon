@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T14:28:28.410082Z",
+  "park": {
+    "name": "Redwood National and State Parks",
+    "code": "redw",
+    "state": "CA",
+    "latLong": "lat:41.37237268, long:-124.0318129"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 13.88888888888889,
+    "conditions": "Patchy Fog then Mostly Sunny",
+    "wind": "1 to 5 mph",
+    "wind_direction": "NNE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:28.410089+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T19:11:27.367925Z",
+  "park": {
+    "name": "Capitol Reef National Park",
+    "code": "care",
+    "state": "UT",
+    "latLong": "lat:38.2821653131, long:-111.247048378"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Reef Ride Bike Days 2026",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "For this special event in honor of National Public Lands Day, the Scenic Drive will be closed to motor vehicles for part of the day on Saturday, September 19 and Saturday, September 26, 2026. The road will be closed to vehicles from sunrise to 3 pm to allow for bicycles and pedes"
+    },
+    {
+      "title": "Visitor Center Winter Hours and Holiday Closures",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Capitol Reef visitor center will be closed on December 24 and 25, and January 1. The visitor center will close early, at 1pm, on December 31. Winter hours, 9:00 am - 4:30 pm, began on November 30."
+    },
+    {
+      "title": "Gifford House Closed for the Season",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Gifford House is closed for the season. It will open for the 2026 season on Pi Day, March 14, 2026."
+    },
+    {
+      "title": "Special Use Permits",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Special Use Permits are typically needed for activities that benefit a specific group. Examples include: Groups of 40 or more, trips organized by scouting groups, churches, or academic institutions, photography, weddings, and first amendment activities"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 14.444444444444445,
+    "conditions": "Sunny",
+    "wind": "6 mph",
+    "wind_direction": "NE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:27.367935+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T19:11:28.189491Z",
+  "park": {
+    "name": "Black Canyon Of The Gunnison National Park",
+    "code": "blca",
+    "state": "CO",
+    "latLong": "lat:38.57779869, long:-107.7242756"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The following areas are closed for the winter season: [1] South Rim Road beyond the visitor center. [2] All North Rim facilities and vehicle access. North Rim Road is closed to vehicles and gated at the park boundary. [3] East Portal Road--the road and its closure are managed by "
+    },
+    {
+      "title": "Long-term Closures Due to Wildfires",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Due to the effects of the 2025 South Rim Fire, the following are closed until further notice: South Rim Campground, East Portal Campground, and Rim Rock Trail from South Rim Campground to Tomichi Point."
+    },
+    {
+      "title": "No Water Available in Park",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Water systems throughout the park have been shut off for the winter season, October to April. Please plan ahead and bring your own drinking water."
+    },
+    {
+      "title": "Cashless Operations",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Black Canyon's operations are now cashless. South Rim Campground is by reservation only via Recreation.gov. East Portal & North Rim campgrounds accept payment for first-come first-served sites ONLY using Scan & Pay through Recreation.gov's mobile app."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 8.333333333333334,
+    "conditions": "Sunny",
+    "wind": "0 to 5 mph",
+    "wind_direction": "WSW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:28.189502+00:00"
+}

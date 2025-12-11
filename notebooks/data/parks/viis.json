@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T14:28:31.638031Z",
+  "park": {
+    "name": "Virgin Islands National Park",
+    "code": "viis",
+    "state": "VI",
+    "latLong": "lat:18.34279656, long:-64.74194451"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Trail Conditions",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Rain may cause trails to be slick and overgrown. Staff and Volunteer Trail Crews clear trails regularly. Visitors should use caution and report trail issues to viis_interpretation@nps.gov"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 29.444444444444443,
+    "conditions": "Scattered Rain Showers",
+    "wind": "20 mph",
+    "wind_direction": "ESE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:31.638040+00:00"
+}

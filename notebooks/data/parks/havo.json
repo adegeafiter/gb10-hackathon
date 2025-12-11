@@ -1,5 +1,5 @@
 {
-  "generated_at": "2025-12-10T21:44:59.543863Z",
+  "generated_at": "2025-12-11T14:28:24.081605Z",
   "park": {
     "name": "Hawai\u02bbi Volcanoes National Park",
     "code": "havo",
@@ -48,8 +48,11 @@
     "low_activity"
   ],
   "weather": {
-    "temperature_c": 2,
-    "conditions": "snow"
+    "temperature_c": 10.555555555555555,
+    "conditions": "Haze",
+    "wind": "2 mph",
+    "wind_direction": "N",
+    "source": "nws"
   },
-  "fetched_at": "2025-12-10T21:44:59.543874+00:00"
+  "fetched_at": "2025-12-11T14:28:24.081612+00:00"
 }

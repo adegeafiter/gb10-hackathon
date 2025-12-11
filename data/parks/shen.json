@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T19:11:45.567474Z",
+  "park": {
+    "name": "Shenandoah National Park",
+    "code": "shen",
+    "state": "VA",
+    "latLong": "lat:38.49236644, long:-78.46907715"
+  },
+  "stats": {
+    "total_alerts": 6,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.3333333333333333
+  },
+  "top_alerts": [
+    {
+      "title": "Big Meadows Gas Pumps Out of Service",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Gas pumps at Big Meadows Wayside are currently out of service (mile 51). Visitors should fill up their tanks before entering the Park."
+    },
+    {
+      "title": "Parking at Boundary Access Areas",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Visitors are reminded to park in designated parking areas when accessing the park via boundary trailheads. Parking in unauthorized locations may result in your vehicle being towed at the owner's expense. Park on the right side of the road approaching Thompson Hollow. Parking is a"
+    },
+    {
+      "title": "Get Skyline Drive Status Updates",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Sign up for Shenandoah Alerts by texting SHENALERTS to 888777. Any time there are closures, re-openings, or other important safety-related alerts, subscribers will receive a notification via text. You may unsubscribe at any time."
+    },
+    {
+      "title": "Shenandoah National Park Moves to Fully Cashless Fee Collection July 1",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "On July 1, 2025, the park transitioned to a fully cashless system at our fee entrance stations. Only credit cards, debit cards, or mobile payments will be accepted."
+    },
+    {
+      "title": "Charging Stations are Currently Unavailable",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The charging stations at Skyland are currently out of service."
+    }
+  ],
+  "webcam_tags": [
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 0.0,
+    "conditions": "Sunny",
+    "wind": "14 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:45.567485+00:00"
+}

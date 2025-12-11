@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T19:11:30.733355Z",
+  "park": {
+    "name": "Dry Tortugas National Park",
+    "code": "drto",
+    "state": "FL",
+    "latLong": "lat:24.628741, long:-82.87319"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.25
+  },
+  "top_alerts": [
+    {
+      "title": "Sections of moat wall closed until Summer 2026",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Sections of the moat wall that were damaged by Hurricanes Irma (2017) and Ian (2022), as well as several hurricanes in 2024 are undergoing repair and reinforcement. For your safety, please follow posted signage and do not cross any barricades."
+    },
+    {
+      "title": "Section of Bush Key is closed",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "A section of Bush Key is closed to support breeding and nesting activities of a colony of Magnificent Frigatebirds. The walk around the island is affected by this closure, however the walk from Garden Key to the tip of Bush Key remains open."
+    },
+    {
+      "title": "Garden Key Harbor Light",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Vessel operators - the Garden Key Harbor Light is undergoing repairs and is extinguished. At this time it is unknown when the light will again be illuminated."
+    },
+    {
+      "title": "Migrant Notice",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Like elsewhere in the Florida Keys, we have seen an increase in Cuban migrants arriving by boat from Cuba and landing on the islands of Dry Tortugas National Park. You may observe migrant landings at the park and visitor areas may be impacted."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 23.88888888888889,
+    "conditions": "Mostly Sunny",
+    "wind": "10 mph",
+    "wind_direction": "N",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:30.733364+00:00"
+}

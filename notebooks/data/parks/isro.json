@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T14:28:24.561977Z",
+  "park": {
+    "name": "Isle Royale National Park",
+    "code": "isro",
+    "state": "MI",
+    "latLong": "lat:48.01145819, long:-88.82780657"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.6666666666666665
+  },
+  "top_alerts": [
+    {
+      "title": "Visitor Centers are Closed for the Season",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "All park visitor centers have closed for the season. This includes the Houghton, Rock Harbor, & Windigo/Ozaagaateng Visitor Centers."
+    },
+    {
+      "title": "Isle Royale National Park to Reopen April 16, 2026",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "From November 1 - April 15 annually, Isle Royale and its surrounding islands are closed to all visitors. Lake Superior waters are open to navigation. All islands reopen April 16. Call (906) 482-0984 to discuss trip planning, obtain permits, or pay fees."
+    },
+    {
+      "title": "New Food Storage Guidelines to Reduce Human - Wildlife Interactions",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "In response to wolves accessing human food and garbage in and around Rock Harbor and campgrounds located on the east end of the island, new food storage guidelines to ensure the safety of visitors and wildlife are in effect."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": -5.555555555555555,
+    "conditions": "Mostly Cloudy",
+    "wind": "5 to 10 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:24.561986+00:00"
+}

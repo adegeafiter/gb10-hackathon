@@ -1,0 +1,40 @@
+{
+  "generated_at": "2025-12-11T14:28:29.993851Z",
+  "park": {
+    "name": "Sequoia & Kings Canyon National Parks",
+    "code": "seki",
+    "state": "CA",
+    "latLong": "lat:36.71277299, long:-118.587429"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 28,
+    "road_closures": 28,
+    "avg_alert_severity": 3.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Seasonal Road Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The following roads are closed for the winter season or due to current snow conditions: Mineral King Rd, Highway 180 between Grant Grove and Cedar Grove, Main Sherman Tree Parking, and Panoramic Point Road."
+    },
+    {
+      "title": "A Few Small Roads Closed Due to Roadway Damage",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "These roads are closed due to roadway damage during past storm events and/or repairs to roadway damage: Middle Fork Rd, Redwood Canyon Rd, South Fork Rd, Crystal Cave Rd"
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 15.0,
+    "conditions": "Sunny",
+    "wind": "0 to 5 mph",
+    "wind_direction": "NNW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:29.993859+00:00"
+}

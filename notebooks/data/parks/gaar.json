@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T14:28:13.635906Z",
+  "park": {
+    "name": "Gates Of The Arctic National Park & Preserve",
+    "code": "gaar",
+    "state": "AK",
+    "latLong": "lat:67.75961636, long:-153.2917758"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": -28.88888888888889,
+    "conditions": "Mostly Clear",
+    "wind": "10 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:13.635917+00:00"
+}

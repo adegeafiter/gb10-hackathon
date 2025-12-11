@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T14:28:17.795149Z",
+  "park": {
+    "name": "Guadalupe Mountains National Park",
+    "code": "gumo",
+    "state": "TX",
+    "latLong": "lat:31.92304462, long:-104.885527"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 2,
+    "road_closures": 2,
+    "avg_alert_severity": 1.3333333333333333
+  },
+  "top_alerts": [
+    {
+      "title": "Devil's Hall is a Strenuous Hike",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "The hike to Devil's Hall is rated as strenuous. The portion of the route in the wash requires rock scrambling and is dangerous when wet or if water is present. The wash surface is loose gravel and rocks and may be unstable."
+    },
+    {
+      "title": "Park Store To Go Cashless",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Starting August 14th, 2025 the park store will go cashless. All major credit cards, debit cards and mobile electronic payments will be accepted."
+    },
+    {
+      "title": "Williams Ranch Road Closed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "The Williams Ranch Road is currently impassable and closed to public access due to unsafe conditions."
+    }
+  ],
+  "webcam_tags": [
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 11.666666666666666,
+    "conditions": "Sunny",
+    "wind": "5 to 10 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:17.795159+00:00"
+}

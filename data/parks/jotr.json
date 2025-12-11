@@ -1,0 +1,40 @@
+{
+  "generated_at": "2025-12-11T19:11:38.076569Z",
+  "park": {
+    "name": "Joshua Tree National Park",
+    "code": "jotr",
+    "state": "CA",
+    "latLong": "lat:33.91418525, long:-115.8398125"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Oasis of Mara Trail Partial Closure",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Due to a heavy flooding event, the Oasis of Mara Trail is closed passed the Oasis."
+    },
+    {
+      "title": "Inaccurate Third-Party Apps",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Some third-party hiking apps are providing inaccurate trail and safety information to users. Please use the official NPS app for accurate information."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 25.555555555555557,
+    "conditions": "Sunny",
+    "wind": "5 mph",
+    "wind_direction": "NNW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:38.076579+00:00"
+}

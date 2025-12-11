@@ -1,5 +1,5 @@
 {
-  "generated_at": "2025-12-10T21:44:40.194332Z",
+  "generated_at": "2025-12-11T14:28:12.908718Z",
   "park": {
     "name": "Everglades National Park",
     "code": "ever",
@@ -48,8 +48,11 @@
     "no_webcam_data"
   ],
   "weather": {
-    "temperature_c": 2,
-    "conditions": "snow"
+    "temperature_c": 24.444444444444443,
+    "conditions": "Mostly Sunny",
+    "wind": "6 to 9 mph",
+    "wind_direction": "N",
+    "source": "nws"
   },
-  "fetched_at": "2025-12-10T21:44:40.194346+00:00"
+  "fetched_at": "2025-12-11T14:28:12.908728+00:00"
 }

@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T19:11:43.702408Z",
+  "park": {
+    "name": "Olympic National Park",
+    "code": "olym",
+    "state": "WA",
+    "latLong": "lat:47.80392754, long:-123.6663848"
+  },
+  "stats": {
+    "total_alerts": 6,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.8333333333333333
+  },
+  "top_alerts": [
+    {
+      "title": "Hoh Rain Forest Closed 12/10/25",
+      "category": "Danger",
+      "severity_score": 3,
+      "short_description": "The Hoh Rain Forest area is closed due to localized flooding on the roadway. This alert will be updated as conditions change."
+    },
+    {
+      "title": "North Shore Road Closed 12/10/25",
+      "category": "Danger",
+      "severity_score": 3,
+      "short_description": "North Shore Road is closed at mile marker 8 due to localized flooding. This alert will be updated as conditions change."
+    },
+    {
+      "title": "Hurricane Ridge Road Status 12/8 - 12/11 - Closed",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Hurricane Ridge Road is closed Monday, December 8 through Thursday, December 11, 2025."
+    },
+    {
+      "title": "Staircase and Surrounding Wilderness Areas Closed due to Bear Gulch Fire",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "For a full list of closed trails and campsites, visit our Fire Conditions and Updates page. For fire news releases and maps, visit the Bear Gulch Fire InciWeb page."
+    },
+    {
+      "title": "South Shore Quinault Road Closed Outside of Park Boundary",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "South Shore Road \u2013 which is maintained by Jefferson County \u2013 is closed due to a major wash-out. For more information, visit the Jefferson County website."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 2.2222222222222223,
+    "conditions": "Areas Of Fog then Patchy Fog",
+    "wind": "2 to 7 mph",
+    "wind_direction": "WNW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:43.702416+00:00"
+}

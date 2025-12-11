@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T19:11:39.617002Z",
+  "park": {
+    "name": "Kobuk Valley National Park",
+    "code": "kova",
+    "state": "AK",
+    "latLong": "lat:67.35631336, long:-159.2002293"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": -15.555555555555555,
+    "conditions": "Light Snow",
+    "wind": "10 mph",
+    "wind_direction": "SE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:39.617011+00:00"
+}

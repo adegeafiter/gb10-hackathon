@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T14:28:12.309323Z",
+  "park": {
+    "name": "Congaree National Park",
+    "code": "cong",
+    "state": "SC",
+    "latLong": "lat:33.79187523, long:-80.74867805"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.6
+  },
+  "top_alerts": [
+    {
+      "title": "Boardwalk Partially Closed for Construction",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The lower section of the boardwalk loop is closed for construction at this time, and the Weston Lake Overlook is now open. Please click \"more\" below for a map highlighting the closed section and alternate routes."
+    },
+    {
+      "title": "Backcountry Trail Conditions",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "GPS is necessary on backcountry trails: Oakridge, Boggy Gut (formerly River), and Kingsnake. These trails may be difficult to follow."
+    },
+    {
+      "title": "Park Pass Not Needed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Congaree does not have an entrance fee; no passes are needed to enter. As such, we do not have staff dedicated to selling or issuing park passes. If interested in obtaining a park pass, you must call the day of your visit to inquire about staff availability. There is no guarantee"
+    },
+    {
+      "title": "Please Email if Unable to Reach by Phone",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Park phones are experiencing technical issues at this time. If unable to reach by phone, please feel free to email cong_information@nps.gov with any questions."
+    },
+    {
+      "title": "Planning Ahead for Transportation",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "If being dropped off at the park, please ensure you will have a return ride. Taxis and rideshares do not often come out to Congaree, and the bus may be unavailable. Please plan ahead."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 11.11111111111111,
+    "conditions": "Sunny",
+    "wind": "2 to 6 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:12.309334+00:00"
+}

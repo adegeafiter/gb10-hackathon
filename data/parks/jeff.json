@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T19:11:32.768237Z",
+  "park": {
+    "name": "Gateway Arch National Park",
+    "code": "jeff",
+    "state": "MO",
+    "latLong": "lat:38.6258069, long:-90.1892508"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2.2222222222222223,
+    "conditions": "Cloudy then Chance Light Snow",
+    "wind": "3 to 8 mph",
+    "wind_direction": "S",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:32.768245+00:00"
+}

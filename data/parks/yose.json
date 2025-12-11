@@ -1,0 +1,41 @@
+{
+  "generated_at": "2025-12-11T19:11:53.565316Z",
+  "park": {
+    "name": "Yosemite National Park",
+    "code": "yose",
+    "state": "CA",
+    "latLong": "lat:37.84883288, long:-119.5571873"
+  },
+  "stats": {
+    "total_alerts": 2,
+    "total_roadevents": 4,
+    "road_closures": 4,
+    "avg_alert_severity": 3.0
+  },
+  "top_alerts": [
+    {
+      "title": "Vernal and Nevada Falls trail closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Blasting for trail repair on the John Muir Trail will result in trail closures on some weekdays. The only access in this area during these times will be to Vernal Fall footbridge and Clark Point, with no access to the top of Vernal Fall or Nevada Fall. The full Mist Trail, the Jo"
+    },
+    {
+      "title": "Tioga Rd (Hwy 120 through the park) and Glacier Point Rd temporarily closed",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are temporarily closed due to snow. Snow is possible on other roads; be prepared for tire chain requirements and other road closures. Call 209/372-0200 (then 1, 1) to check road conditions."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity",
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 16.666666666666668,
+    "conditions": "Sunny",
+    "wind": "0 mph",
+    "wind_direction": "",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:53.565324+00:00"
+}

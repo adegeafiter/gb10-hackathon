@@ -1,0 +1,49 @@
+{
+  "generated_at": "2025-12-11T13:59:47.168894Z",
+  "park": {
+    "name": "Biscayne National Park",
+    "code": "bisc",
+    "state": "FL",
+    "latLong": "lat:25.490587, long:-80.21023851"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.75
+  },
+  "top_alerts": [
+    {
+      "title": "Boca Chita Historic District",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Work on the Boca Chita Lighthouse began Monday 01/20/2025 and is ongoing.\u00a0 During this project the interior of this iconic lighthouse will be closed to the public.\u00a0 Updates will be provided when available."
+    },
+    {
+      "title": "Boater Awareness",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Please use caution in park waters due to navigational markers that may be missing or moved due to unforeseen circumstances."
+    },
+    {
+      "title": "Camping and Docking at Boca Chita and Elliott Keys",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Docking at Boca Chita and Elliott Keys: $25.00 Friday - Monday and Federal Holidays Camping at Boca Chita and Elliott Keys: $35.00 per night. Payments must be made on site using the recreation.gov phone app."
+    },
+    {
+      "title": "Ride Share Services",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Convoy Point grounds, Jetty Trail, kayak launch, and picnic area open at 7 a.m. and close at 5:30 p.m. If you are using a ride share service for transportation to and from the park, ensure ride share services can be onsite before closing time."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 2,
+    "conditions": "snow"
+  },
+  "fetched_at": "2025-12-11T13:59:47.168903+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T19:11:27.762454Z",
+  "park": {
+    "name": "Acadia National Park",
+    "code": "acad",
+    "state": "ME",
+    "latLong": "lat:44.409286, long:-68.247501"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 4.444444444444445,
+    "conditions": "Mostly Sunny",
+    "wind": "20 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:27.762461+00:00"
+}

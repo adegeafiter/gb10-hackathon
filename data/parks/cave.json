@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T19:11:30.001980Z",
+  "park": {
+    "name": "Carlsbad Caverns National Park",
+    "code": "cave",
+    "state": "NM",
+    "latLong": "lat:32.14089463, long:-104.5529688"
+  },
+  "stats": {
+    "total_alerts": 5,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.0
+  },
+  "top_alerts": [
+    {
+      "title": "Fire Restrictions",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Fire restrictions have been lifted at Carlsbad Caverns which means that fires such as charcoal fires in grills and the use of camp stoves or portable grills will be allowed. Igniting and maintaining an open fire must be done with materials that are commonly used for warmth and fo"
+    },
+    {
+      "title": "Closures Due to Flood Damage",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Some areas of the park including Walnut Canyon Desert Drive and some trails remain closed after extensive flood damage. The main park road to the visitor center and cavern is open."
+    },
+    {
+      "title": "Items Worn or Used in Other Caves Not Allowed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "A disease known as White-Nose Syndrome is killing bats in North America. To prevent it from spreading to our bats, do not wear shoes, clothing, or bring any gear into any cave at Carlsbad Caverns National Park that were in another cave."
+    },
+    {
+      "title": "Timed Entry Ticket Required to Enter Carlsbad Cavern",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Reservations are highly recommended and can be purchased by clicking \"more\" or calling 877-444-6777. Reservations only select the entry time. Upon arrival at the visitor center, an entrance pass must be purchased."
+    },
+    {
+      "title": "Footwear in the Cavern",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "For safety, closed-toe shoes with good traction are recommended. Flip flops, sandals, and some walking shoes have little or no traction and increase the possibility of slips, trips, and falls. Watch your step and use the handrails when necessary."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 18.333333333333332,
+    "conditions": "Sunny",
+    "wind": "5 to 10 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:30.001988+00:00"
+}

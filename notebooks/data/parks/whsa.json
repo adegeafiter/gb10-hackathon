@@ -1,0 +1,58 @@
+{
+  "generated_at": "2025-12-11T14:28:31.533849Z",
+  "park": {
+    "name": "White Sands National Park",
+    "code": "whsa",
+    "state": "NM",
+    "latLong": "lat:32.77907858, long:-106.3333461"
+  },
+  "stats": {
+    "total_alerts": 6,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.3333333333333333
+  },
+  "top_alerts": [
+    {
+      "title": "Dunes Drive Safety Corridor",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Dunes Drive is open. A safety corridor is in effect between mile marker 3 and 5.5 along Dunes Drive. Visitors may drive but not stop or exit their vehicle in this area."
+    },
+    {
+      "title": "No Horse-Riding or Pack Animal Permits Issued Until Further Notice",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Horse-riding and pack animal permits will not be issued until further notice. Horses and pack animals should not be brought into the park until permits resume."
+    },
+    {
+      "title": "Backcountry Camping Closed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Backcountry camping at the park is closed. There is no established opening date at this time."
+    },
+    {
+      "title": "Interdune Boardwalk Closed",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Due to the active safety corridor, the Interdune Boardwalk is closed. Please visit the park visitor center to learn about other options during your visit."
+    },
+    {
+      "title": "Park Closures",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "From time to time the missile range that surrounds the park performs military testing that may require the closure of the park or Highway 70. Please plan your visit around upcoming military tests."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 18.333333333333332,
+    "conditions": "Sunny",
+    "wind": "3 mph",
+    "wind_direction": "NNW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:31.533859+00:00"
+}

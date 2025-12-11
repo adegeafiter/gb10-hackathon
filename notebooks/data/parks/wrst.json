@@ -1,0 +1,35 @@
+{
+  "generated_at": "2025-12-11T14:28:32.093680Z",
+  "park": {
+    "name": "Wrangell - St Elias National Park & Preserve",
+    "code": "wrst",
+    "state": "AK",
+    "latLong": "lat:61.4182147, long:-142.6028439"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Lakina River Update",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "A recently observed landslide across the Lakina River is creating a debris hazard on a popular packrafting route. The river water is cutting its way through, but is highly dynamic and should be expected to remain that way through the boating season."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity",
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": -42.22222222222222,
+    "conditions": "Mostly Clear",
+    "wind": "0 mph",
+    "wind_direction": "",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:32.093688+00:00"
+}

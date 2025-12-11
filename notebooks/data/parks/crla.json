@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T14:28:13.424540Z",
+  "park": {
+    "name": "Crater Lake National Park",
+    "code": "crla",
+    "state": "OR",
+    "latLong": "lat:42.94065854, long:-122.1338414"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 10,
+    "road_closures": 10,
+    "avg_alert_severity": 2.25
+  },
+  "top_alerts": [
+    {
+      "title": "North Entrance Road and Rim Drive are CLOSED for the Season",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The North Entrance Road and Rim Drive are now CLOSED for the season. They will not reopen until mid to late June or July 2026."
+    },
+    {
+      "title": "Prescribed Burning in Progress - Expect Smoke Along Highway 62 South",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Weather conditions are favorable for the park to do some necessary burning of wood piles to enhance fire safety along the road between Hwy 62 and Park Headquarters. Expect smoky conditions and be on the lookout for firefighters and their vehicles along the road corridor. Please d"
+    },
+    {
+      "title": "No Gasoline Available in Park",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "The gas station at Mazama Village has closed for the season. No gasoline is available for purchase in the park. Running out of gas will require calling a tow truck to assist. Please plan accordingly!"
+    },
+    {
+      "title": "Roads May Be Icy - Please Use Caution!",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Even though the sun is shining, the open roads in the park may still have icy patches, especially in the mornings and evenings when the temperatures drop. Please drive with caution."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 8.333333333333334,
+    "conditions": "Sunny",
+    "wind": "12 to 17 mph",
+    "wind_direction": "WSW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:13.424549+00:00"
+}

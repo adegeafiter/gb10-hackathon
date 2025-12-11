@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T14:28:30.705814Z",
+  "park": {
+    "name": "Theodore Roosevelt National Park",
+    "code": "thro",
+    "state": "ND",
+    "latLong": "lat:47.17777274, long:-103.4300083"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.6666666666666667
+  },
+  "top_alerts": [
+    {
+      "title": "North Unit Scenic Drive Closed at Caprock Coulee Trail",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Due to winter weather conditions, the North Unit scenic drive is closed at Caprock Coulee (mile 6.5)."
+    },
+    {
+      "title": "South Unit Address for Mobile Maps \u2013 Theodore Roosevelt NP",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "On all maps used on mobile devices, use the following address to reach the South Unit Visitor Center and Entrance Station 201 East River Road N. Medora, ND 58645"
+    },
+    {
+      "title": "Petrified Forest Trailhead Access Update: Use Approved Route",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Directions to the Petrified Forest trailhead have changed. Please use the approved legal route from I-94, Exit 10 toward Camels Hump Lake and follow the clearly marked posts. This update helps maintain good cooperation with neighbors and respect park boundaries. For precise direc"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 1.6666666666666667,
+    "conditions": "Light Snow",
+    "wind": "5 to 15 mph",
+    "wind_direction": "N",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:30.705823+00:00"
+}

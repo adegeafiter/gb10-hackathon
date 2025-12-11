@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T14:28:29.185180Z",
+  "park": {
+    "name": "Rocky Mountain National Park",
+    "code": "romo",
+    "state": "CO",
+    "latLong": "lat:40.3556924, long:-105.6972879"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 2.7777777777777777,
+    "conditions": "Sunny",
+    "wind": "36 to 54 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:29.185188+00:00"
+}

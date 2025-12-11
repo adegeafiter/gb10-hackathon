@@ -1,0 +1,28 @@
+{
+  "generated_at": "2025-12-11T19:11:38.696137Z",
+  "park": {
+    "name": "Katmai National Park & Preserve",
+    "code": "katm",
+    "state": "AK",
+    "latLong": "lat:58.62235668, long:-155.0126574"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "low_activity",
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": -18.88888888888889,
+    "conditions": "Clear",
+    "wind": "5 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:38.696146+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "generated_at": "2025-12-11T19:11:36.685356Z",
+  "park": {
+    "name": "Great Smoky Mountains National Park",
+    "code": "grsm",
+    "state": "NC,TN",
+    "latLong": "lat:35.60116374, long:-83.50818326"
+  },
+  "stats": {
+    "total_alerts": 6,
+    "total_roadevents": 23,
+    "road_closures": 23,
+    "avg_alert_severity": 2.6666666666666665
+  },
+  "top_alerts": [
+    {
+      "title": "Highway 441/Newfound Gap Road is closed.",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "US 441/Newfound Gap Road between Gatlinburg, TN and Cherokee, NC is closed due to weather conditions."
+    },
+    {
+      "title": "Seasonal road closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The following roads are closed for the season: Kuwohi Road, Roaring Fork Motor Nature Trail, Little Greenbrier Road, Heintooga Ridge Road, Parson Branch Road, and Rich Mountain Road."
+    },
+    {
+      "title": "Park Headquarters Road closed",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Park Headquarters Road is closed due to rehabilitation work on the Sugarlands water and wastewater systems. The Gatlinburg Trail is partially open. Visitors can access this trail from the Gatlinburg trailhead."
+    },
+    {
+      "title": "Straight Fork and the one-way section of Balsam Mountain Road closed.",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Straight Fork and the one-way section of Balsam Mountain Road (Heintooga Round-Bottom Road) are closed."
+    },
+    {
+      "title": "Old NC 284 is closed from Cataloochee Creek to Cataloochee Valley",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Old NC 284 is open from Big Creek to Cataloochee creek, however there is no access to Cataloochee Valley via Old NC 284 due to road damage. Visitors may access Cataloochee Valley via Old Cataloochee Turnpike."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity",
+    "webcam_error"
+  ],
+  "weather": {
+    "temperature_c": 0.5555555555555556,
+    "conditions": "Sunny",
+    "wind": "5 to 10 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:36.685367+00:00"
+}

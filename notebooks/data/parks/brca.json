@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T14:28:08.423876Z",
+  "park": {
+    "name": "Bryce Canyon National Park",
+    "code": "brca",
+    "state": "UT",
+    "latLong": "lat:37.58399144, long:-112.1826689"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 3.0
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Season Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Wall Street side of the Navajo Loop Trail is closed. The roads to Paria View and Fairyland Point are closed to vehicles."
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 0.5555555555555556,
+    "conditions": "Clear",
+    "wind": "6 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:08.423887+00:00"
+}

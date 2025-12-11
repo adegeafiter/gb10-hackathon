@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T14:28:16.553070Z",
+  "park": {
+    "name": "Great Basin National Park",
+    "code": "grba",
+    "state": "NV",
+    "latLong": "lat:38.94617378, long:-114.2579782"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.6666666666666665
+  },
+  "top_alerts": [
+    {
+      "title": "Winter Road Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Wheeler Peak Scenic Drive is closed for the season at Upper Lehman Creek Campground (mile 3). Click \"more\" for current road and campground closures."
+    },
+    {
+      "title": "Lehman Caves Closure - Through Spring 2026",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Lehman Caves and the Lehman Caves Visitor Center are closed to the public as work begins on a six-month, $5.8 million project to replace the cave\u2019s 48-year-old, failing electric lights. Project completion is planned for late spring 2026. The rest of Great Basin National Park rema"
+    },
+    {
+      "title": "No Potable Water in Park Campgrounds",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "There currently is no water available in any campground in Great Basin National Park.\u202f Water is available at some local businesses.\u202f\u202f"
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 12.777777777777779,
+    "conditions": "Sunny",
+    "wind": "0 to 10 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:16.553080+00:00"
+}

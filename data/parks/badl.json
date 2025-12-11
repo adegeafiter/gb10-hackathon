@@ -1,0 +1,34 @@
+{
+  "generated_at": "2025-12-11T19:11:27.733861Z",
+  "park": {
+    "name": "Badlands National Park",
+    "code": "badl",
+    "state": "SD",
+    "latLong": "lat:43.68584846, long:-102.482942"
+  },
+  "stats": {
+    "total_alerts": 1,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.0
+  },
+  "top_alerts": [
+    {
+      "title": "Navigation",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Do not rely on GPS digital navigation systems to find your way to Badlands National Park. Please note that the Visitor Center at 25216 Ben Reifel Road, Interior SD 57750 is located just off I-90."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 10.555555555555555,
+    "conditions": "Partly Sunny",
+    "wind": "12 to 23 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:27.733868+00:00"
+}

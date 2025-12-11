@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T14:28:20.159446Z",
+  "park": {
+    "name": "Indiana Dunes National Park",
+    "code": "indu",
+    "state": "IN",
+    "latLong": "lat:41.63765525, long:-87.09647445"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 2.25
+  },
+  "top_alerts": [
+    {
+      "title": "Temporary Closure: Indiana Dunes Visitor Center",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Indiana Dunes Visitor Center will be closed Wednesday, December 10th, 2025, and possibly Thursday and Friday, December 11th and 12th. Our alternate visitor center location is at the Paul H. Douglas Center for Environmental Education, located at 100 North Lake Street, Gary, IN"
+    },
+    {
+      "title": "Closure of Marquette Trail",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "The Marquette Trail from the Paul H. Douglas Center to West Beach is closed March 19 through the year's end for a paving project. There will be no public access during this time. The Paul H. Douglas Trail (Miller Woods Trail) remains open."
+    },
+    {
+      "title": "Partial Closures of Calumet Bike Trail",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Due to recent re-construction efforts, partial closures of the Calumet Bike Trail will be in effect through this fall and sometime next year. Please use caution if riding on the trail (see below) and off the trail (because of the closures)."
+    },
+    {
+      "title": "Partial Trail Closure at Portage Lakefront and Riverwalk",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Closed portion of Portage Lakefront and Riverwalk Trail along Burns Waterway due to unsafe conditions from erosional damage. This trail portion will remain closed while funding is sought for repair work. Pier access remains open on either side of closure."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": -1.6666666666666667,
+    "conditions": "Mostly Cloudy",
+    "wind": "5 to 10 mph",
+    "wind_direction": "W",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:20.159456+00:00"
+}

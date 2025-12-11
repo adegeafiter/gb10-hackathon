@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-11T19:11:48.144022Z",
+  "park": {
+    "name": "Wind Cave National Park",
+    "code": "wica",
+    "state": "SD",
+    "latLong": "lat:43.58012365, long:-103.4394709"
+  },
+  "stats": {
+    "total_alerts": 3,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 1.3333333333333333
+  },
+  "top_alerts": [
+    {
+      "title": "Tree Thinning Project Will Cause Short Delays Starting September 28, 2025",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Expect one-way traffic with short delays along Highways 87 and 385 while contractors remove pine saplings to improve visibility and safety along roadways. A pilot car will lead vehicles through the project area. The project begins on Sunday, September 28, and continues until comp"
+    },
+    {
+      "title": "Centennial Trailhead Parking",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Reminder: Overnight parking without a camping permit is prohibited. Permits are not issued specifically for parking. Shuttles are available in the Black Hills for through hikers on the Centennial Trail."
+    },
+    {
+      "title": "Wind Cave moves to cashless fee collection",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Payments for cave tours, campground fees, as well as Interagency Passes at Wind Cave National Park, will be by credit/ debit cards or digital payments only. Cash and check payments will no longer be accepted."
+    }
+  ],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": 15.0,
+    "conditions": "Mostly Sunny",
+    "wind": "16 to 29 mph",
+    "wind_direction": "NW",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:48.144030+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "generated_at": "2025-12-11T19:11:46.737819Z",
+  "park": {
+    "name": "Voyageurs National Park",
+    "code": "voya",
+    "state": "MN",
+    "latLong": "lat:48.48370609, long:-92.8382913"
+  },
+  "stats": {
+    "total_alerts": 0,
+    "total_roadevents": 0,
+    "road_closures": 0,
+    "avg_alert_severity": 0
+  },
+  "top_alerts": [],
+  "webcam_tags": [
+    "no_webcam_data"
+  ],
+  "weather": {
+    "temperature_c": -10.0,
+    "conditions": "Mostly Cloudy",
+    "wind": "0 mph",
+    "wind_direction": "",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T19:11:46.737826+00:00"
+}

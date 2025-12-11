@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-12-11T14:28:23.213481Z",
+  "park": {
+    "name": "Grand Canyon National Park",
+    "code": "grca",
+    "state": "AZ",
+    "latLong": "lat:36.0001165336, long:-112.121516363"
+  },
+  "stats": {
+    "total_alerts": 4,
+    "total_roadevents": 6,
+    "road_closures": 6,
+    "avg_alert_severity": 2.25
+  },
+  "top_alerts": [
+    {
+      "title": "Critical Backcountry Updates/Closures",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Visit the link for the inner canyon weather forecast, current closures, today's heat risk, and drinking water availability."
+    },
+    {
+      "title": "What's Closed and What's Open on South Rim",
+      "category": "Park Closure",
+      "severity_score": 3,
+      "short_description": "Visit this link for a list of the available visitor services in Grand Canyon Village and at Desert View."
+    },
+    {
+      "title": "Water Use Restrictions Are in Place as of October 31, 2025",
+      "category": "Caution",
+      "severity_score": 2,
+      "short_description": "Effective immediately, the South Rim will enter Stage 3 Water Restrictions. Camper Services at Mather Campground is closed; water spigots at Mather Campground are turned off; restrooms at Mather Campground remain open; Mather Campground RV Dump and Water Station remain open; Park"
+    },
+    {
+      "title": "Stage 2 Fire Restrictions are in effect as of October 31, 2025",
+      "category": "Information",
+      "severity_score": 1,
+      "short_description": "Effective immediately: Due to recent water restrictions which severely limit wildland and structural firefighting capabilities in-park, all fires, including campfires, warming fires, and charcoal barbecues, are prohibited. Outdoor smoking is prohibited except in an enclosed vehic"
+    }
+  ],
+  "webcam_tags": [
+    "low_activity"
+  ],
+  "weather": {
+    "temperature_c": 16.666666666666668,
+    "conditions": "Sunny",
+    "wind": "6 mph",
+    "wind_direction": "NE",
+    "source": "nws"
+  },
+  "fetched_at": "2025-12-11T14:28:23.213492+00:00"
+}
